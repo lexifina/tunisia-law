@@ -1,0 +1,8 @@
+# Loi n° 97-45 du 30 juin 1997, portant approbation d'une convention de crédit conclue le 26 mai 1997 entre la République Tunisienne et la caisse française de développement et relative au financement du programme d'investissement communal durant le 9ème plan de développement (1997-2001) (1). Au nom du peuple, La chambre des députés ayant adoptée, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est approuvée la convention annexée à la présente loi, conclue à Tunis le 26 mai 1997, entre la République Tunisienne et la caisse française de développement, et relative à l'octroi à l'Etat tunisien d'un prêt d'un montant de deux cent millions (200.000.000) de francs français pour la contribution au financement du programme d'investissement communal durant le 9ème plan de développement (1997-2001). La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 30 juin 1997. Zine El Abidine Ben Ali _________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 24 juin 1997.
+
+- Publication : JORT n° 53 du 04/07/1997, p. 1203
+- Signature : 1997-06-30
+- Entrée en vigueur retenue : 1997-07-09 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 2, 3, 4) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
