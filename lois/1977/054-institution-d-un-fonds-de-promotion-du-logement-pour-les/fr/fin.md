@@ -1,0 +1,13 @@
+La présente loi sera publiée au Journal Officiel
+
+de la République Tunisienne et exécutée comme toi
+
+de l'Etat.
+
+
+
+Fait à Skanès, le 3 août 1977
+
+Le Président de la République Tunisienne
+
+Habib BOURGUIBA
