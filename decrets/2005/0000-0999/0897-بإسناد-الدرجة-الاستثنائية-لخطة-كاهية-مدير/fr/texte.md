@@ -1,0 +1,2 @@
+Par décret n° 2005-897 du 22 mars 2005.
+Est accordée à Monsieur Abdelhamid Sakli, professeur principal de l'enseignement secondaire, chargé des fonctions de sous-directeur des activités culturelles et sportives à la direction des activités culturelles, sociales et sportives au ministère de l'éducation et de la formation, la classe exceptionnelle à l'emploi de sous-directeur d'administration centrale.
