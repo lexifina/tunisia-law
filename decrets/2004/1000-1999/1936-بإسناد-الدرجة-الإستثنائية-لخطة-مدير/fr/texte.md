@@ -1,0 +1,2 @@
+Par décret n° 2004-1936 du 14 août 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Adel Ben Yakhlef, conseiller des services publics, chargé des fonctions de chef de l'unité de la production pédagogique et de formation des formateurs au centre de la formation et d'appui à la décentralisation au ministère de l'intérieur et du développement local, avec rang et avantages de directeur d'administration centrale.
