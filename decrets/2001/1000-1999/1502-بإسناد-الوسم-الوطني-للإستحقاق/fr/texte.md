@@ -1,0 +1,89 @@
+Par décret n° 2001-1502 du 22 juin 2001.
+L'ordre national du mérite au titre du domaine culturel est décerné aux personnes dont les noms suivent :
+Grand Cordon :
+- Jaâfar Majed
+Grand Officier :
+- Abdelhafidh Bouraoui
+- Jilani Bel Hadj Yahia
+- Mouna Noureddine
+- Jalel Ben Abdallah
+Commandeur :
+- Hassen Memmi
+- Mounir Bouchnagui
+- Tijani Haddad
+- Slaheddine El Amri
+- Salah El Hajja
+- Férid Boughdir
+- Hammadi Sahli
+- Latifa Arfaoui
+- Amina Srarfi
+Officier :
+- Mohamed Raouf Yaiche
+- Boubaker Ben Fradj
+- Mohamed Sahbi Chtioui
+- Ahmed Bahaeddine Attia
+- Mohsen Boulehia
+- Kamel Omrane
+- Mohamed Ridha Belghith
+- Abderrahmane El Ayadi
+- Mohamed Salah Bettaieb
+- Béchir Salmi
+- Abouzaiane Saâdi
+Chevalier :
+- Boubaker Ghariani
+- Bouazza Ben Bouazza
+- Hassen El Mekki
+- Khemaies Arfaoui
+- Nabil Ben Zekri
+- Abdessattar Latrech
+- Amor Touil
+- Noureddine Achour
+- Hajer Jridi
+- Samia Zouari
+- Sami Ben Kraiem
+- Hajer Chraibi
+- Ezzeddine Besbès
+- Ahmed Medini
+- Anouar Melliti
+- Ahmed Mediani
+- Ramzi Mlouki
+- Mohsen Bouberbala
+- Moncef Letaief
+- Habib Chaâri
+- Chihab Gharbi
+- Slah Mosbah
+- Saloua Mohamed
+- Néjiba Ben Ameur
+- Mohamed Driss (musicien à radio Sfax)
+- Moncef Chatti
+- Ezzeddine Labidi
+- Béchir Mechregui
+- Taoufik Besbes
+- Kaouthar Bardi
+- Oussama Farhat
+- Monia Béjaoui
+- Jamila Mejri
+- Hassen Daldoul
+- Habib Mahnouch
+- Slim Mahfoudh
+- Zakaria Zeguelli
+- Mustapha Okbi
+- Ahmed Hadheq El Orf
+- Jane Mrad (chercheuse américaine)
+- Mahmoud Ben Mahmoud
+- Hichem Bouguemra
+- Corpora (artiste peintre italien)
+- Alia Hamrouni
+- Wahid Hentati
+- Mabrouk Hamrouni
+- Mokhtar Ben Zakkour
+- Olfa Youssef
+- Mohamed Necer Bettaieb
+- Hassen Zeguelli
+- Taieb Belhaj Ahmed
+- Hassen Ben Hassen
+- Ahmed Bellassoued
+- Mohamed Ben Ahmed El Barraq
+- Slim Ben Cheikh
+- Hayet Errais
+- Hayet Kasmi Meddeb
