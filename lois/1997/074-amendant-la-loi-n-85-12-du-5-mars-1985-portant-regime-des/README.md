@@ -1,0 +1,8 @@
+# Loi n° 97-74 du 18 novembre 1997, amendant la loi n° 85-12 du 5 mars 1985 portant régime des pensions civiles et militaires de retraite et des survivants dans le secteur public (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique - Il est ajouté à l'article 42 de la loi n° 85-12 du 5 mars 1985, portant régime des pensions civiles et militaies de retraite et des survivants dans le secteur public. un alinéa 3, comme suit : Article 42, alinéa 3 (nouveau) : L'allocation de vieillesse est reversible au profit du conjoint survivant et des orphelins, selon les conditions et modalités applicables en matière des pensions, prévues aux articles 43 à 48 de la présente loi. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 18 novembre 1997. Zine El Abidine Ben Ali _________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 11 novembre 1997 . _________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 11 novembre 1997 . N° 93 Journal Officiel de la République Tunisienne — 21 novembre 1997 Page 2081
+
+- Publication : JORT n° 93 du 21/11/1997, p. 2080
+- Signature : 1997-11-18
+- Entrée en vigueur retenue : 1997-11-26 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 3, 4, 5) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
