@@ -1,0 +1,8 @@
+# Loi n° 98-64 du 6 juillet 1998 portant approbation d'un accord de prêt conclu le 28 mai 1998, entre la République Tunisienne et la banque africaine de développement pour la contribution au financement du projet d'aménagement des routes du réseau classé d'Etat (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est approuvé l'accord annexé à la présente loi, conclu à Abidjan le 28 mai 1998, entre la République Tunisienne et la banque africaine du développement et relatif à l'octroi à l'Etat tunisien d'un prêt d'un montant de cinq cent quarante trois millions (543.000.000) de francs français pour la contribution au financement du projet d'aménagement des routes du réseau classé d'Etat. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 6 juillet 1998. Zine El Abidine Ben Ali ____________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 30 juin 1998. ____________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 30 juin 1998.
+
+- Publication : JORT n° 55 du 10/07/1998, p. 1506
+- Signature : 1998-07-06
+- Entrée en vigueur retenue : 1998-07-15 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 1) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
