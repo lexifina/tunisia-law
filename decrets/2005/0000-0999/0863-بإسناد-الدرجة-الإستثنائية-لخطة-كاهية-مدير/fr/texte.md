@@ -1,0 +1,2 @@
+Par décret n° 2005-863 du 17 mars 2005.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est attribuée à Madame Fatma Dhemaied Barbouche, ingénieur principal, sous-directeur du domaine public routier à la direction de l'exploitation et de l'entretien routier, relevant de la direction générale des ponts et chaussées au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
