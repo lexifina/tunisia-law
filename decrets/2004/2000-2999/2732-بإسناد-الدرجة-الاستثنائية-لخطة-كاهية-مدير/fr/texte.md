@@ -1,0 +1,2 @@
+Par décret n° 2004-2732 du 28 décembre 2004.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale, est accordée à Monsieur Mohamed Helmi Moelhi, ingénieur principal chargé des fonctions de chef de bureau des réparations et de la maintenance au secrétariat générale du ministère de l'intérieur et du développement local avec rang et avantages de sous-directeur d'administration centrale.
