@@ -1,0 +1,2 @@
+Par décret n° 2004-2680 du 13 décembre 2004.
+Est accordé, à Monsieur Mohamed Lamine, professeur principal hors classe de l'enseignement chargé des fonctions de directeur des enseignants des écoles préparatoires et des lycées secondaires à la direction générale du deuxième cycle de l'enseignement de base et de l'enseignement secondaire au ministère de l'éducation et de la formation, la classe exceptionnelle à l'emploi de directeur d'administration centrale.
