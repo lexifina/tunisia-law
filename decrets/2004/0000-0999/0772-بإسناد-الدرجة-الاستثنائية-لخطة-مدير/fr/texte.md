@@ -1,0 +1,2 @@
+Par décret n° 2004-772 du 22 mars 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Adel Ben Yakhlef, conseiller des services publics, chargé des fonctions de chef de l'unité du perfectionnement, du recyclage et des stages au centre national de perfectionnement et de recyclage des cadres régionaux et municipaux au ministère de l'intérieur et du développement local, avec rang et prérogatives de directeur d'administration centrale.
