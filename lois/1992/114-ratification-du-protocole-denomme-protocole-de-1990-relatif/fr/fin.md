@@ -1,0 +1,17 @@
+La présente loi sera publiée au Journal Officiel de la
+
+République Tunisienne et exécutée comme loi de l'Etat.
+
+
+
+Tunis, le 30 novembre 1992,
+
+Zine El Abidine Ben Ali
+
+
+
+(l) Travaux préparatoires :
+
+Discussion et adoption par la chambre des députés dans sa séance du 24
+
+novembre 1992.
