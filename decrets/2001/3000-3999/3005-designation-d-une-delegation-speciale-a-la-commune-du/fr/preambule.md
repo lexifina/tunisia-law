@@ -1,0 +1,13 @@
+Décret n° 2001-3005 du 31 décembre 2001, relatif à la désignation d'une délégation spéciale à la commune du Graiba du gouvernorat de Sfax.
+
+Le Président de la République,
+
+Sur proposition du ministre de l'intérieur,
+
+Vu la loi organique des communes promulguée par la loi n° 75-33 du 14 mai 1975, ensemble les textes qui l'ont modifiée ou complétée et notamment la loi organique n° 85-43 du 25 avril 1985, la loi organique n° 91-24 du 30 avril 1991 et la loi organique n° 95-68 du 24 juillet 1995 et en particulier son article 13 (nouveau),
+
+Vu la loi n° 69-25 du 8 avril 1969, portant promulgation du code électoral, ensemble les textes qui l'ont modifié ou complété et notamment son article 134 (nouveau),
+
+Vu le décret n° 2001-2754 du 26 novembre 2001, portant création de la commune du Graiba du gouvernorat de Sfax.
+
+Décrète :
