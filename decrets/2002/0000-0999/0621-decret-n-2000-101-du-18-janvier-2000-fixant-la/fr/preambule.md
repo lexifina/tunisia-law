@@ -1,0 +1,17 @@
+Décret n° 2002-621 du 19 mars 2002, modifiant le décret n° 2000-101 du 18 janvier 2000, fixant la classification des semences et plants, leur production et multiplication, les normes générales de leur stockage, emballage et étiquetage, le contrôle de leur qualité et état sanitaire et leur commercialisation.
+
+Le Président de la République,
+
+Sur proposition du ministre de l'agriculture,
+
+Vu la loi n° 99-42 du 10 mai 1999, relative aux semences, plants et obtentions végétales, telle que modifiée par la loi n° 2000-66 du 3 juillet 2000,
+
+Vu le décret n° 2000-101 du 18 janvier 2000, fixant la classification des semences et plants, leur production et multiplication, les normes générales de leur stockage, emballage et étiquetage, le contrôle de leur qualité et état sanitaire et leur commercialisation,
+
+Vu le décret n° 2001-419 du 13 février 2001, fixant les attributions du ministère de l'agriculture,
+
+Vu l'avis du ministre des finances,
+
+Vu l'avis du tribunal administratif.
+
+Décrète :
