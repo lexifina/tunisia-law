@@ -1,0 +1,8 @@
+# Loi n° 97-8 du 3 février 1997, portant ratification d'un échange de notes en date du 16 octobre 1996 entre le gouvernement de la République Tunisienne et le gouvernement du Japon relatif à l'octroi d'un prêt (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique - Sont ratifiés l'échange de notes entre le gouvernement de la République Tunisienne et le gouvernement du Japon et les documents y relatifs, en date du 16 octobre 1996, annexés à la présente loi, et portant sur un prêt d'un montant de dix sept milliards trois cent trente trois millions (17.333.000.000) de yens japonais accordé par le fonds de coopération économique d'Outre-Mer à l'Etat Tunisien pour la contribution au financement de quatre projets concernant le domaine agricole et l'assainissement. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 3 février 1997. Zine El Abidine Ben Ali _________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 28 janvier 1997.
+
+- Publication : JORT n° 11 du 07/02/1997, p. 172
+- Signature : 1997-02-03
+- Entrée en vigueur retenue : 1997-02-12 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 3, 4, 5) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
