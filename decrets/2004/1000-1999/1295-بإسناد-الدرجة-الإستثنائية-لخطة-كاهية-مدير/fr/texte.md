@@ -1,0 +1,2 @@
+Par décret n° 2004-1295 du 3 juin 2004.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à Madame Selma Sabri, administrateur conseiller, chargée des fonctions de sous-directeur des concours, des examens professionnels, de la formation et du recyclage à la direction générale des affaires administratives et financières au ministère de l'intérieur et du développement local.
