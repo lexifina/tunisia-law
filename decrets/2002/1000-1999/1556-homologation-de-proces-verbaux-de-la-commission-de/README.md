@@ -1,0 +1,11 @@
+# Décret n° 2002-1556 du 25 juin 2002, portant homologation de procès-verbaux de la commission de reconnaissance et de délimitation des terrains relevant du domaine privé de l'Etat du gouvernorat de Mahdia (délégations d'El Djem, Boumerdes, Mahdia et Sidi Alouane).
+
+أمر عدد 1556 لسنة 2002 مؤرخ في 25 جوان 2002 يتعلق بالمصادقة على التقارير الاختتامية للجنة استقصاء وتحديد الأراضي التابعة لملك الدولة الخاص بولاية المهدية (معتمديات الجم وبومرداس والمهدية وسيدي علوان).
+
+- Publication : JORT n° 55 du 05/07/2002, p. 1544-1545
+- Signature : 2002-06-25
+- Entrée en vigueur retenue : 2002-07-10 (law-93-64)
+- Ministère : وزارة أملاك الدولة والشؤون العقارية
+- Texte arabe (qui fait foi) : les fichiers de ce dossier ; traduction française publiée par l'IORT : `fr/`
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
