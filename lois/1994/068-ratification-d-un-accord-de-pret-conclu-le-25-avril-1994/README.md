@@ -1,0 +1,8 @@
+# Loi nº 94-68 du 20 juin 1994, portant ratification d'un accord de prêt conclu le 25 avril 1994 entre la République Tunisienne et le Fonds International de Développement Agricole, pour la contribution au financement du projet de développement agricole intégré de Kairouan (1). Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est ratifié l'accord annexé à la présente loi, conclu à Tunis le 25 avril 1994 entre la République Tunisienne et le Fonds International de Développement Agricole, et portant octroi à l'Etat tunisien d'un prêt en monnaies diverses, d'un montant équivalent à neuf millions (9.000.000) de droits de tirage spéciaux, pour la contribution au financement du projet de développement agricole intégré de Kairouan. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 20 juin 1994. Zine El Abidine Ben Ali ___________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 14 juin 1994.
+
+- Publication : JORT n° 49 du 24/06/1994, p. 1071
+- Signature : 1994-06-20
+- Entrée en vigueur retenue : 1994-06-29 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 2, 3, 4) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
