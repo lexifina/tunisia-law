@@ -1,0 +1,9 @@
+La présente loi sera publiée au Journal Officiel de la
+
+République Tunisienne est exécutée comme loi de l'Etat.
+
+
+
+Tunis, le ler février 1993.
+
+Zine El Abidine Ben Ali
