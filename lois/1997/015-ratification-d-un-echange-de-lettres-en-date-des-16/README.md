@@ -1,0 +1,8 @@
+# Loi n° 97-15 du 3 mars 1997, portant ratification d'un échange de lettres en date des 16 septembre et 3 octobre 1996 entre le gouvernement de la République Tunisienne et le gouvernement des Etats-Unis d'Amérique relatif à l'octroi d'un crédit à l'Etat tunisien (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est ratifié l'échange de lettres entre le gouvernement de la République Tunisienne et le gouvernement des Etats-Unis d'Amérique en date des 16 septembre 1996 et 3 octobre 1996, annexé à la présente loi, et relatif à l'octroi d'un prêt "GSM 102" jusqu'à concurrence d'un montant de dix millions (10.000.000) de dollars US, et d'un prêt "GSM 103" jusqu'à concurrence d'un montant de quarante millions (40.000.000) de dollars US à conclure pour le compte de l'Etat tunisien par la banque centrale de Tunisie avec des établissements financiers et ce, pour le financement des importations de produits agricoles américains. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 3 mars 1997. Zine El Abidine Ben Ali
+
+- Publication : JORT n° 19 du 07/03/1997, p. 0387
+- Signature : 1997-03-03
+- Entrée en vigueur retenue : 1997-03-12 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 2, 3, 4) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
