@@ -1,0 +1,8 @@
+# Loi n° 95-67 du 10 juillet 1995, portant approbation de l'octroi de la garantie de l'Etat au crédit financier et au crédit acheteur objets des conventions conclues le 8 mars 1995 entre la société tunisienne de l'électricité et du gaz et un groupe de banques étrangères (1). Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - sont approuvés les documents annexés à la présente loi, et portant octroi de la garantie de l'Etat au crédit financier et au crédit acheteur respectivement d'un montant de $US 25.566.332,83 et d'un montant de $US 144.875.886 accordés à la société tunisienne de l'électricité et du gaz en vertu des conventions annexées à la présente loi et conclues le 8 mars 1995 entre ladite société et un goupe de banques étrangères. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 10 juillet 1995. Zine El Abidine Ben Ali __________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 4 juillet 1995. Page 1502 Journal Officiel de la République Tunisienne — 14 juillet 1995 N° 56
+
+- Publication : JORT n° 56 du 14/07/1995, p. 1501
+- Signature : 1995-07-10
+- Entrée en vigueur retenue : 1995-07-19 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 4, 5, 6) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
