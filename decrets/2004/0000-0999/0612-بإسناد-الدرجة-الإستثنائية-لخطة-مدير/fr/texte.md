@@ -1,0 +1,2 @@
+Par décret n° 2004-612 du 9 mars 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Ammar Belmabrouk, professeur principal de l'enseignement secondaire, chargé des fonctions de directeur du personnel enseignant à la direction générale de l'enseignement supérieur au ministère de l'enseignement supérieur, de la recherche scientifique et de la technologie.
