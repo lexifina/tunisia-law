@@ -1,0 +1,2 @@
+Par décret n° 2004-2245 du 21 septembre 2004.
+Est accordée à Monsieur Ftouh Daoud, inspecteur général de l'éducation, chargé des fonctions de directeur de l'inspection du deuxième cycle de l'enseignement de base et de l'enseignement secondaire à l'inspection générale de l'éducation au ministère de l'éducation et de la formation, la classe exceptionnelle à l'emploi de directeur d'administration centrale.
