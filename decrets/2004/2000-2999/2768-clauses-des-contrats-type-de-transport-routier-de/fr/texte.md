@@ -1,0 +1,1 @@
+Décret n° 2004-2768 du 31 décembre 2004, fixant les clauses des contrats-type de transport routier de marchandises pour le compte d'autrui et de location des véhicules de transport routier de personnes et des véhicules de transport routier de marchandises
