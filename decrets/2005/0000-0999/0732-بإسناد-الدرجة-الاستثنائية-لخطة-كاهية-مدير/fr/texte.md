@@ -1,0 +1,2 @@
+Par décret n° 2005-732 du 8 mars 2005.
+Est accordée à Monsieur Nasreddine Dridi, inspecteur principal des écoles primaires, chargé des fonctions de sous-directeur des assistants pédagogiques à la direction de l'inspection du premier cycle de l'enseignement de base à l'inspection générale de l'éducation au ministère de l'éducation et de la formation, la classe exceptionnelle à l'emploi de sous-directeur d'administration centrale.
