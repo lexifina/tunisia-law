@@ -1,0 +1,2 @@
+Par décret n° 2004-1672 du 20 juillet 2004.
+Est accordée à Monsieur Houcine Souissi, professeur principal de l'enseignement secondaire chargé des fonctions de directeur de l'organisation administrative et de la vie scolaire des collèges et des lycées à la direction générale du deuxième cycle de l'enseignement de base et de l'enseignement secondaire au ministère de l'éducation et de la formation, la classe exceptionnelle à l'emploi de directeur d'administration centrale.
