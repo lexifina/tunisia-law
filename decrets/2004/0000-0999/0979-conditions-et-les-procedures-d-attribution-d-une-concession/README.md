@@ -1,0 +1,11 @@
+# Décret n° 2004-979 du 19 avril 2004, fixant les conditions et les procédures d'attribution d'une concession pour l'installation et l'exploitation d'un réseau public de transmission de données.
+
+أمر عدد 979 لسنة 2004 مؤرخ في 19 أفريل 2004 يتعلق بضبط شروط وإجراءات إسناد لزمة لإقامة واستغلال شبكة عمومية لتراسل المعطيات.
+
+- Publication : JORT n° 34 du 27/04/2004, p. 1172
+- Signature : 2004-04-19
+- Entrée en vigueur retenue : 2004-05-02 (law-93-64)
+- Ministère : وزارة تكنولوجيات الاتصال والنقل
+- Texte arabe (qui fait foi) : les fichiers de ce dossier ; traduction française publiée par l'IORT : `fr/`
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
