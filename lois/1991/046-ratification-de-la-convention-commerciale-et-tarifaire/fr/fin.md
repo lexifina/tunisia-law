@@ -1,0 +1,17 @@
+La présente loi sera publiée au Journal officiel de la République
+
+tunisienne et exécutée comme loi de l’Etat.
+
+
+
+Tunis, le 22 juillet 1991.
+
+ZINE EL ABIDINE BEN ALI
+
+
+
+(1) Travaux préparatoires :
+
+Discussions et adoption par la chambre des députés dans sa séance du t6
+
+juillet 1991.
