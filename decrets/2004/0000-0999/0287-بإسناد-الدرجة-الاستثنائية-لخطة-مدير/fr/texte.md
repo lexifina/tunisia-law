@@ -1,0 +1,2 @@
+Par décret n° 2004-287 du 10 février 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Moncef Tabka, administrateur conseiller, chargé des fonctions de chef de l'unité de la programmation, de la planification et de la tutelle au secrétariat général au ministère de l'intérieur et du développement local, avec rang et prérogatives de directeur d'administration centrale.
