@@ -1,0 +1,2 @@
+Par décret n° 2004-1596 du 9 juillet 2004.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à Madame Bornia Kahri épouse Messaoudi, inspecteur des services financiers, chargée des fonctions de sous-directeur des habilitations et du suivi à la direction des programmes, des habilitations et des études à la direction générale de l'enseignement supérieur au ministère de l'enseignement supérieur, de la recherche scientifique et de la technologie.
