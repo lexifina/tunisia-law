@@ -1,0 +1,8 @@
+# Loi n° 94-1 du 17 janvier 1994, autorisant l'adhésion de la République Tunisienne au protocole pour la répression des actes illicites de violence dans les aéroports servant à l'aviation civile internationale, complémentaire à la convention pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile (1). Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est autorisée l'adhésion de la République Tunisienne au protocole annexé à la présente loi, signé à Montréal le 24 février 1988, relatif à la répression des actes illicites de violence dans les aéroports servant à l'aviation civile internationale, et complémentaire à la convention pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile, conclue à Montréal le 23 septembre 1971. La présente loi sera publiée au Journal Officiel de la République et exécutée comme loi de l'Etat. Tunis, le 17 janvier 1994. Zine El Abidine Ben Ali __________ (1) Travaux préparatroires. Discussion et adoption par la chambre des députés dans sa séance du 11 janvier 1994.
+
+- Publication : JORT n° 6 du 21/01/1994, p. 100
+- Signature : 1994-01-17
+- Entrée en vigueur retenue : 1994-01-26 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 3, 4, 5) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
