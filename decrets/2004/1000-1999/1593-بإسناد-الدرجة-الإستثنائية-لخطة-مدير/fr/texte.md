@@ -1,0 +1,2 @@
+Par décret n° 2004-1593 du 7 juillet 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale, est accordée à Monsieur Rechid Ghrir, professeur de l'enseignement supérieur, chargé des fonctions de directeur de la recherche et de l'innovation technologique au ministère de l'enseignement supérieur, de la recherche scientifique et de la technologie (services de la recherche scientifique et de la technologie).
