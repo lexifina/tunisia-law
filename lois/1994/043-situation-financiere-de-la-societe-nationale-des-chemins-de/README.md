@@ -1,0 +1,8 @@
+# Loi n° 94-43 du 7 mars 1994, relative à la situation financière de la société Nationale des chemins de fer-tunisiens (1). Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Le Ministre des finances agissant pour le compte de l'Etat est autorisé à convertir en fonds de dotation de la Société Nationale des Chemins de Fer Tunisiens les échéances dues et impayées par cette Société jusqu'au 31 décembre 1992 au titre des prêts rétrocédés et des prêts de titre II du budget de l'Etat et ce, à concurrence de cent trente-quatre millions trois cent mille (134.300.000) dinars sur un total de cent trente-huit millions, huit cent trente-neuf mille, huit cent huit dinars, trois cent vingt-quatre millimes (138.839.808,324 dinars). La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 7 mars 1994. Zine El Abidine Ben Ali __________ (1) Travaux préparatroires. Discussion et adoption par la chambre des députés dans sa séance du 15 février 1994. 408 Journal Officiel de la République Tunisienne - 8 Mars 1994 N° 19
+
+- Publication : JORT n° 19 du 08/03/1994, p. 407
+- Signature : 1994-03-07
+- Entrée en vigueur retenue : 1994-03-13 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 6, 7, 8) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
