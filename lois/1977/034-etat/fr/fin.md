@@ -1,0 +1,17 @@
+La présente loi sera publiée au Journal Officiel de
+
+
+
+“ta République Tunisienne et exécutée comme loi de
+
+
+
+l'Etat.
+
+Fait au Palais de Carthage, le 25 mai 1977
+
+
+
+Le Président de la République Tunisienne
+
+Habib BOURGUIBA
