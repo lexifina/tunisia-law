@@ -1,0 +1,2 @@
+Par décret n° 2004-1514 du 1er juillet 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Mohamed Knani Guessouma, inspecteur général de l'éducation, chargé des fonctions de directeur de la lutte contre l'analphabétisme et de l'enseignement des adultes à la direction générale de la promotion sociale au ministère des affaires sociales et de la solidarité.
