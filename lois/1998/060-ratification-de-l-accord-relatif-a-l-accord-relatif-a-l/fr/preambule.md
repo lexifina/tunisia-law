@@ -1,0 +1,19 @@
+Loi n° 98-60 du 6 juillet 1998 portant ratification de
+
+l'accord relatif à l'accord relatif à l'encouragement et à
+
+la protection des investissements, conclu le 8 mars
+
+1998 entre le gouvernement de la République
+
+Tunisienne et le gouvernement de la République du
+
+Yémen (1).
+
+Au nom du peuple,
+
+La chambre des députés ayant adopté,
+
+Le Président de la République promulgue la loi dont la teneur
+
+suit :
