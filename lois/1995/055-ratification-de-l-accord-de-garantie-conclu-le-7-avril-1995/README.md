@@ -1,0 +1,8 @@
+# Loi n° 95-55 du 28 juin 1995, portant ratification de l'accord de garantie conclu le 7 avril 1995 entre le gouvernement de la République Tunisienne et la banque africaine de développement et relatif au prêt accordé à la banque de Tunisie et des Emirats d'investissement (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est ratifié l'accord de garantie annexé à la présente loi, conclu à Abidjan le 7 avril 1995, entre le gouvernement de la République Tunisienne et la banque africaine de développement et relatif au prêt d'un montant de vingt millions (20.000.000) d'unités de compte accordé par ladite banque à la banque de Tunisie et des Emirats d'investissement en vertu de l'accord annexé à la présente loi et conclu le 7 avril 1995 et ce, pour le financement de projets dans les secteurs des industries manufacturières et du tourisme. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 28 juin 1995. Zine El Abidine Ben Ali __________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 20 juin 1995.
+
+- Publication : JORT n° 53 du 04/07/1995, p. 1419
+- Signature : 1995-06-28
+- Entrée en vigueur retenue : 1995-07-09 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 2, 3, 4) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
