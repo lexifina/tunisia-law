@@ -1,0 +1,2 @@
+Par décret n° 2004-2252 du 21 septembre 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Mohamed Fadhel Ben Jemia, professeur principal de l'enseignement secondaire, chargé des fonctions de directeur des examens et des concours universitaires à la direction générale de l'enseignement supérieur au ministère de l'enseignement supérieur, de la recherche scientifique et de la technologie.
