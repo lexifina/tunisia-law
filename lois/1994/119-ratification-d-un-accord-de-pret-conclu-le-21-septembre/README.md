@@ -1,0 +1,8 @@
+# Loi nº 94-119 du 21 novembre 1994, portant ratification d'un accord de prêt conclu le 21 septembre 1994 entre la République Tunisienne et la banque internationale pour la reconstruction et le développement, pour la contribution au financement du projet d'eau potable et d'assainissement (1). Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est ratifié l'accord annexé à la présente loi, conclu à Washington le 21 septembre 1994 entre la République Tunisienne et la banque internationale pour la reconstruction et le développement, et portant octroi d'un prêt en monnaies diverses pour un montant équivalent à vingt neuf millions (29.000.000) de dollars US pour la contribution au financement du projet d'eau potable et d'assainissement. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 21 novembre 1994. Zine El Abidine Ben Ali ___________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 15 novembre 1994.
+
+- Publication : JORT n° 92 du 22/11/1994, p. 1883
+- Signature : 1994-11-21
+- Entrée en vigueur retenue : 1994-11-27 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 2, 3, 4) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
