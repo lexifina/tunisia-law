@@ -1,0 +1,8 @@
+# Loi n° 95-30 du 10 avril 1995, portant ratification d'un accord de prêt conclu le 14 février 1995 entre la République Tunisienne et la Banque Internationale pour la Reconstruction et le Développement pour la contribution au financement du projet de pistes agricoles (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est ratifié l'accord annexé à la présente loi, conclu à Washington le 14 février 1995 entre la République Tunisienne et la Banque Internationale pour la Reconstruction et le Développement, et portant octroi à l'Etat tunisien d'un prêt en monnaies diverses pour un montant équivalent à cinquante et un millions cinq cent mille (51.500.000) dollars U.S. pour la contribution au financement du projet de pistes agricoles. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 10 avril 1995. Zine El Abidine Ben Ali __________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 4 avril 1995.
+
+- Publication : JORT n° 31 du 18/04/1995, p. 0728
+- Signature : 1995-04-10
+- Entrée en vigueur retenue : 1995-04-23 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 3, 4, 5) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
