@@ -1,0 +1,11 @@
+La présente loi sera publiée au Journal Officiel de la Répu-
+
+blique Tunisienne et exécutée comme loi de l’Etat.
+
+
+
+‘ Fait au Palais de Carthage, le 9 mars 1974
+
+Le Président de la République Tunisionne :
+
+Haurnr BOURGUTBA
