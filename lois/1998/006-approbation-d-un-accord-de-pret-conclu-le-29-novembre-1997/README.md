@@ -1,0 +1,8 @@
+# Loi n° 98-6 du 10 février 1998, portant approbation d'un accord de prêt conclu le 29 novembre 1997, entre la République Tunisienne et le fonds d'Abou Dhabi pour le développement, pour la contribution au financement du projet de création d'un périmètre irrigué dans la zone du barrage de l'Oued Rmel (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est approuvé l'accord annexé à la présente loi, conclu à Abou Dhabi le 29 novembre 1997, entre le gouvernement de la République Tunisienne et le fonds d'abou Dhabi pour le développement et portant octroi à l'Etat Tunisien d'un prêt d'un montant de trente six millions sept cent trente mille (36.730.000) dirhams Emirats, pour la contribution au financement du projet de création d'un périmètre irrigué dans la zone du barrage de l'Oued Rmel. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis le 10 février 1998. Zine El Abidine Ben Ali ____________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 3 février 1998.
+
+- Publication : JORT n° 13 du 13/02/1998, p. 0323
+- Signature : 1998-02-10
+- Entrée en vigueur retenue : 1998-02-18 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 1) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
