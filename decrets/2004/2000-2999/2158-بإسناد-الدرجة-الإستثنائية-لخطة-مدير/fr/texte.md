@@ -1,0 +1,2 @@
+Par décret n° 2004-2158 du 14 septembre 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Mohamed Hosni, conseiller des services publics, est chargé des fonctions de chef de l'unité des études et des recherches au centre de formation et d'appui à la décentralisation au ministère de l'intérieur et du développement local, avec rang et avantages de directeur d'administration centrale.
