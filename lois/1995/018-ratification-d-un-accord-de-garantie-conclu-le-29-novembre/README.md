@@ -1,0 +1,8 @@
+# Loi n° 95-18 du 6 février 1995, portant ratification d'un accord de garantie, conclu le 29 novembre 1994, entre le gouvernement de la République tunisienne et la banque africaine de développement et relatif à un accord de prêt conclu le 29 novembre 1994 entre ladite banque et la banque tuniso-quatarie d'investissement (1). Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est ratifié l'accord de garantie annexé à la présente loi, conclu à Abidjan le 29 novembre 1994, entre le gouvernement de la République tunisienne et la banque africaine de développement et relatif à l'accord de prêt conclu le 29 novembre 1994 entre ladite banque et la banque tuniso-quatarie d'investissement d'un montant de vingt millions (20.000.000) d'unités de compte. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 6 février 1995. Zine El Abidine Ben Ali ___________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 31 janvier 1995.
+
+- Publication : JORT n° 12 du 10/02/1995, p. 0337
+- Signature : 1995-02-06
+- Entrée en vigueur retenue : 1995-02-15 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 4, 5, 6) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
