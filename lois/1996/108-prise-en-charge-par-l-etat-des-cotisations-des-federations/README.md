@@ -1,0 +1,8 @@
+# Loi n° 96-108 du 9 décembre 1996, relative à la prise en charge par l'Etat des cotisations des fédérations et des associations sportives aux régimes de la sécurité sociale et des cotisations au régime de réparation des préjudices résultant des accidents de travail et des maladies professionnelles. (1) Au nom du peuple, La chambre des députés ayant adopté, Le président de la République promulgue la loi dont la teneur suit : Article premier. - L'Etat prend en charge les cotisations des fédérations et associations sportives au régime légal de la sécurité sociale ainsi que les cotisations au régime de réparation des préjudices résultant des accidents de travail et des maladies professionnelles. Art. 2. - Les conditions d'application de la présente loi sont fixées par décret. Art. 3. - La présente loi prend effet à compter du 3 septembre 1996 et ce pour une durée de cinq ans. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 9 décembre 1996. Zine El Abidine Ben Ali _________ (1) Travaux préparatoires Discussion et adoption par la chambre des députés dans sa séance du 3 décembre 1996.
+
+- Publication : JORT n° 100 du 13/12/1996, p. 2471
+- Signature : 1996-12-09
+- Entrée en vigueur retenue : 1996-12-18 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 2, 3, 4) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
