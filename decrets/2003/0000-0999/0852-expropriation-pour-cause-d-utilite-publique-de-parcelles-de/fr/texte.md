@@ -1,0 +1,1 @@
+Décret n° 2003-852 du 14 avril 2003, portant expropriation, pour cause d’utilité publique, de parcelles de terre sises aux gouvernorats de Sousse, Monastir, Mahdia et Sfax, nécessaires à la construction de l'auto-route M'saken Sfax et ses annexes.
