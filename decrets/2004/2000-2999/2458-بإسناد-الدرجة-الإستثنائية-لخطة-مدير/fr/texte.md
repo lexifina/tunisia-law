@@ -1,0 +1,2 @@
+Par décret n° 2004-2458 du 25 octobre 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Ahmed Chouikh, administrateur général, chargé des fonctions de directeur de la conservation des ressources halieutiques à la direction générale de la pêche et de l'aquaculture au ministère de l'agriculture, de l'environnement et des ressources hydrauliques.
