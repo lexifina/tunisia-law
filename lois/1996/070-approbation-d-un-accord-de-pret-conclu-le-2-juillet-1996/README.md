@@ -1,0 +1,8 @@
+# Loi n° 96-70 du 29 juillet 1996, portant approbation d'un accord de prêt conclu le 2 juillet 1996, entre la République Tunisienne et la banque internationale pour la reconstruction et le développement et relatif au financement du deuxième projet de formation et d'emploi. (1) Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est approuvé l'accord annexé à la présente loi, conclu à Washington le 2 juillet 1996 entre la République Tunisienne et la banque internationale pour la reconstruction et le développement et portant octroi à l'Etat d'un prêt en monnaies diverses d'un montant équivalent à soixante millions (60.000.000) de dollars US pour la contribution au financement du deuxième projet de formation et d'emploi. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 29 juillet 1996. Zine El Abidine Ben Ali __________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 24 juillet 1996.
+
+- Publication : JORT n° 62 du 02/08/1996, p. 1637
+- Signature : 1996-07-29
+- Entrée en vigueur retenue : 1996-08-07 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 4, 5, 6) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
