@@ -1,0 +1,8 @@
+# Décret-Loi N° 79-2 du 22 août 1979, portant ro- tification de l'Accord de prêt et de don du 18 mai 1979, entre la République Tunisienne et les États-Unis d'Amérique pour le développe- ment rural de la Tunisie Centrale.
+
+- Publication : JORT n° 50 du 28/08/1979, p. 2259-2260
+- Signature : 1979-08-22
+- Entrée en vigueur retenue : 1979-08-28 (jort-publication)
+- Texte : édition française du JORT (`fr/`), lue par OCR (Tesseract 5.4 fra (best), 300 dpi, French JORT issue 1979-050, pages du PDF 2, 3, 4, 5) ; des erreurs de lecture sont possibles. Le texte arabe (qui fait foi) n'est pas lu : l'IORT ne le donne qu'en image.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » du numéro (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
