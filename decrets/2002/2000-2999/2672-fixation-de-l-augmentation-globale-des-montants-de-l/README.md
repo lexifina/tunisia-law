@@ -1,0 +1,11 @@
+# Décret n° 2002-2672 du 22 octobre 2002, portant fixation de l'augmentation globale des montants de l'indemnité de gestion et d'exécution durant la période 2002-2004 et octroi de la première tranche au profit des agents bénéficiaires de cette indemnité.
+
+أمر عدد 2672 لسنة 2002 مؤرخ في 22 أكتوبر 2002 يتعلق بضبط الزيادة الجملية في مقادير منحة التصرف والتنفيذ طيلة الفترة 2002 ـ 2004 وإسناد القسط الأول لفائدة الأعوان المنتفعين بهذه المنحة.
+
+- Publication : JORT n° 86 du 22/10/2002, p. 2454-2455
+- Signature : 2002-10-22
+- Entrée en vigueur retenue : 2002-10-27 (law-93-64)
+- Ministère : الوزارة الأولى
+- Texte arabe (qui fait foi) : les fichiers de ce dossier ; traduction française publiée par l'IORT : `fr/`
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
