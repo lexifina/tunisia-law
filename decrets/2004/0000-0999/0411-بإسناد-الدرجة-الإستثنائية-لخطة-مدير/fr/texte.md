@@ -1,0 +1,2 @@
+Par décret n° 2004-411 du 25 février 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Houcine Sghaier, administrateur général chargé des fonctions de chef de l'unité de la formation à la direction générale des collectivités publiques locales au ministère de l'intérieur et du développement local, avec rang et prérogatives de directeur d'administration centrale.
