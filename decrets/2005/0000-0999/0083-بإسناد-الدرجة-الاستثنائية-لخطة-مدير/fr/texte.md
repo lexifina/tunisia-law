@@ -1,0 +1,2 @@
+Par décret n° 2005-83 du 18 janvier 2005.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Mohamed El Hédi Touj, administrateur en chef, chargé des fonctions de chef de l'unité des statistiques et de l'informatique à la direction générale des collectivités publiques locales au ministère de l'intérieur et du développement local, avec rang et avantages de directeur d'administration centrale.
