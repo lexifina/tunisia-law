@@ -1,0 +1,3 @@
+Tunis, le 18 juin 1990.
+
+ZINE EL ABIDINE BEN ‘ALI
