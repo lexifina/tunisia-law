@@ -1,0 +1,2 @@
+Par décret n° 2002-2716 du 21 octobre 2002.
+Il est mis fin aux fonctions de Monsieur Mohamed Jemmali, maître assistant de l'enseignement supérieur, en qualité de sous-directeur des établissements de formation d'ingénieurs à la direction des études d'ingénieurs à la direction générale des études technologiques au ministère de l'enseignement supérieur, de la recherche scientifique et de la technologie.
