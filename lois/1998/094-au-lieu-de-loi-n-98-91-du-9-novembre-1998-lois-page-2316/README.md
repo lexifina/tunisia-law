@@ -1,0 +1,8 @@
+# Loi n° 98-94 du 9 novembre 1998. Au lieu de : Loi n° 98-91 du 9 novembre 1998. lois Page 2316 Journal Officiel de la République Tunisienne — 27 novembre 1998 N° 95 Loi n° 98-95 du 23 novembre 1998 complétant la loi n° 89-20 du 22 février 1989 relative à l'exploitation des carrières(1). Au nom du peuple, La chambre des députés ayant adoptée, Le Président de la République promulgue la loi dont la teneur suit : Article unique - L'article 6 de la loi n° 89-20 du 22 février 1989 relative à l'exploitation des carrières est complété par un paragraphe 4 dont la teneur suit : Article 6 (paragraphe 4) : L'autorité administrative compétente peut délivrer une autorisation aux personnes physiques ou morales de nationalité étrangère qui investiraient dans un domaine nécessitant l'utilisation de produits de carrières et ce sur demande du ministre chargé du suivi des projets d'investissement concernés. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 23 novembre 1998. Zine El Abidine Ben Ali ____________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 17 novembre 1998.
+
+- Publication : JORT n° 95 du 27/11/1998, p. 2225-2226
+- Signature : 1998-11-09
+- Entrée en vigueur retenue : 1998-12-02 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages ) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
