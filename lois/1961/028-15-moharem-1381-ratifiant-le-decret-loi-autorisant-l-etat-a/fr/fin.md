@@ -1,0 +1,21 @@
+La présente loi sera publiée au Journal Officiel de la
+
+République Tunisienne et exécutée comme loi de l’Etat.
+
+
+
+Fait à Tunis, le 28 juin 1961 (15 moharem 1381).
+
+Le Président de la République Tunisienne,
+
+Has BOURGUIBA.
+
+(1) Travaux préparatoires. (Proposition de loi).
+
+Discussion et adoption par l’Assemblée Nationile dans
+
+du 20 juin 1861 (7 moharem 1381).
+
+
+
+su séance
