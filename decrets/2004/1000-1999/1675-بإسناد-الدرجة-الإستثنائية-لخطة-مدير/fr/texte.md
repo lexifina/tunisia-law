@@ -1,0 +1,2 @@
+Par décret n° 2004-1675 du 20 juillet 2004.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale, est accordée à Madame Saloua Chtourou épouse Helali, administrateur, chargée des fonctions de directeur de l'orientation et de l'information universitaires à la direction générale des affaires estudiantines au ministère de l'enseignement supérieur, de la recherche scientifique et de la technologie.
