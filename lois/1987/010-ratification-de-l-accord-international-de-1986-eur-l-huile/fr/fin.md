@@ -1,0 +1,21 @@
+La présente loi sera publiée au Journal Officiel de la
+
+République tunisienne et exécutée comme loi de l’Etat.
+
+
+
+Fait au palais de Carthage, le 23 mars 1987
+
+Le Président de la République tunisienne
+
+HABIB BOURGUIBA
+
+
+
+(1) Travaux préparatoires :
+
+
+
+Discussion et adoption par la chambre des députés dans sa séance du
+
+17 mars 1987.
