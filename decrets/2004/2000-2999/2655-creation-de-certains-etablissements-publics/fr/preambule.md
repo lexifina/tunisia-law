@@ -1,0 +1,17 @@
+Décret n° 2004-2655 du 23 novembre 2004, portant création de certains établissements publics.
+
+Le Président de la République,
+
+Sur proposition du ministre de l'éducation et de la formation,
+
+Vu la constitution et notamment ses articles 34 et 35,
+
+Vu la loi d'orientation n° 2002-80 du 23 juillet 2002, relative à l'éducation et à l'enseignement scolaire,
+
+Vu le décret n° 2002-2950 du 11 novembre 2002, fixant les attributions du ministère de l'éducation et de la formation,
+
+Vu l'avis du ministre des finances,
+
+Vu l'avis du tribunal administratif.
+
+Décrète :
