@@ -1,0 +1,8 @@
+# Loi n° 96-51 du 1er juillet 1996, portant ratification de la constitution et de la convention de l'union internationale des télécommunications, de leurs annexes, du protocole facultatif concernant le règlement obligatoire des différends ainsi que des amendements auxdites constitution et convention (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Sont ratifiés la constitution et la convention de l'union internationale des télécommunications (UIT), leurs annexes et le protocole facultatif concernant le réglement obligatoire des différends relatifs à la constitution et à la convention de l'UIT et aux réglements administratifs, annexés à la présente loi, et signés à Genève (Suisse) le 22 décembre 1992, ainsi que les amendements à la constitution et à la convention de l'UIT et à l'annexe de la convention, annexés à la présente loi, et signés à Kyoto (Japon) le 14 octobre 1994. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 1er juillet 1996. Zine El Abidine Ben Ali __________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 25 juin 1996.
+
+- Publication : JORT n° 54 du 05/07/1996, p. 1359
+- Signature : 1996-07-01
+- Entrée en vigueur retenue : 1996-07-10 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 2, 3, 4) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
