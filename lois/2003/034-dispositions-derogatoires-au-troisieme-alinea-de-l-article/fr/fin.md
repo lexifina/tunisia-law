@@ -1,0 +1,9 @@
+Tunis, le 13 mai 2003.
+
+Zine El Abidine Ben Ali
+
+____________
+
+(1) Travaux préparatoires :
+
+Discussion et adoption par la chambre des députés dans sa séance du 6 mai 2003.
