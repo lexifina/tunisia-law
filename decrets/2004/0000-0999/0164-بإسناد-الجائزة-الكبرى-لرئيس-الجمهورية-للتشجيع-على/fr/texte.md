@@ -1,0 +1,5 @@
+Par décret n° 2004-164 du 20 janvier 2004.
+Le grand prix du Président de la République pour l'encouragement à l'utilisation rationnelle de l'énergie et à la promotion des énergies renouvelables est attribué pour l'année 2003 aux personnes suivantes :
+- le premier prix d'une valeur de 15.000 dinars : Monsieur Ali Kanzari, pour la société des systèmes d'énergie solaire, pour ses efforts en matière de promotion sur le plan national et international des énergies renouvelables et de l'utilisation rationnelle de l'énergie,
+- le deuxième prix d'une valeur de 10.000 dinars : Monsieur Ahmed Zghal, pour l'association de protection de la nature et de l'environnement de Sfax, pour ses travaux de sensibilisation et pour sa participation au développement du secteur des énergies renouvelables à l'échelle nationale,
+- le troisième prix d'une valeur de 5.000 dinars : Madame Aïcha El Amri, pour la jeune chambre économique de Gabès, pour son exploitation exemplaire de l'énergie solaire dans le secteur agricole.
