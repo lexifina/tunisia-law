@@ -1,0 +1,8 @@
+# Loi n° 97-21 du 22 mars 1997, modifiant la loi n° 89-70 du 28 juillet 1989 relative à l'enseignement supérieur et à la recherche scientifique (1). Au nom du peuple, La chambre des députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Les dispositions de l'article 12 de la loi n° 89-70 du 28 juillet 1989 relative à l'enseignement supérieur et à la recherche scientifique sont abrogées et remplacées comme suit : Article 12 (nouveau). - Il est créé un conseil dénommé conseil des universités chargé notamment de délibérer sur les questions relatives à la coordination entre les universités et au régime des études des différents diplômes universitaires. La composition et le fonctionnement du conseil des universités sont fixés par décret. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 22 mars 1997. Zine El Abidine Ben Ali _________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 11 mars 1997. N° 24 Journal Officiel de la République Tunisienne — 25 mars 1997 Page 493
+
+- Publication : JORT n° 24 du 25/03/1997, p. 0492
+- Signature : 1997-03-22
+- Entrée en vigueur retenue : 1997-03-30 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 3, 4, 5) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
