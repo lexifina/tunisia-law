@@ -1,0 +1,23 @@
+Loi n° 87-27 du 12 juin 1987 autorisant l’Etat à souscrire à
+
+l’augmentation du capital de la Société de promotion du Lac
+
+de Tunis. (1).
+
+
+
+Au nom du Peuple,
+
+
+
+Nous, Habib Bourguiba, Président de la République
+
+tunisienne;
+
+
+
+La chambre des députés ayant adopté;
+
+Promulguons la loi dont la teneur suit :
+
+
