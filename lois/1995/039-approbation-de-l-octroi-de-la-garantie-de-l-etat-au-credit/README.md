@@ -1,0 +1,8 @@
+# Loi n° 95-39 du 24 avril 1995, portant approbation de l'octroi de la garantie de l'Etat au crédit financier et au crédit acheteur objet des deux conventions conclues le 19 décembre 1994 entre la société tunisienne de l'air et un groupe de banques étrangères (1). Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Sont approuvés les deux documents annexés à la présente loi, et portant octroi de la garantie de l'Etat au crédit financier et au crédit acheteur respectivement d'un montant de six millions cinq cent cinquante cinq mille (6.555.000) dollars US et de trente sept millions cent quarante cinq mille (37.145.000) dollars US accordés à la société tunisienne de l'air en vertu des deux conventions annexées à la présente loi et conclues le 19 décembre 1994 entre ladite société et un groupe de banques étrangères pour le financement de l'acquisition d'un avion "Airbus A 320-200". La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 24 avril 1995. Zine El Abidine Ben Ali
+
+- Publication : JORT n° 35 du 02/05/1995, p. 0975
+- Signature : 1995-04-24
+- Entrée en vigueur retenue : 1995-05-07 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 2, 3, 4) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
