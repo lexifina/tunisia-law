@@ -1,0 +1,11 @@
+La présente loi sera publiée au Journal officiel de Ia République
+
+tunisienne et exécutée comme loi de l’Etat.
+
+Fait au palais de Carthage, le 9 mai 1986
+
+
+
+Le Président de la République tunisienne
+
+HABIB BOURGUIBA
