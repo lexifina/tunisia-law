@@ -1,0 +1,8 @@
+# Loi n° 95-15 du 6 février 1995, portant ratification d'un accord entre le gouvernement de la République Tunisienne et le gouvernement de la République de Corée, relatif aux services aériens réguliers entre et à travers leurs territoires respectifs (1). Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Est ratifié l'accord, annexé à la présente loi, conclu à Séoul le 24 novembre 1994, entre le gouvernement de la République Tunisienne et le gouvernement de la République de Corée, et relatif aux services réguliers entre et à travers leurs territoires respectifs. ___________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 31 janvier 1995. ___________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 31 janvier 1995. N° 12 Journal Officiel de la République Tunisienne — 10 février 1995 Page 337 La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 6 février 1995. Zine El Abidine Ben Ali
+
+- Publication : JORT n° 12 du 10/02/1995, p. 0336-0337
+- Signature : 1995-02-06
+- Entrée en vigueur retenue : 1995-02-15 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 3, 4, 5, 6) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
