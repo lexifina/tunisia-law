@@ -1,0 +1,2 @@
+Par décret n° 2005-467 du 24 février 2005.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à Madame Mouldia Abdellatif épouse Bouderbala, professeur principal de l'enseignement secondaire, chargée des fonctions de sous-directeur des projets à la direction des programmes de rénovation à la direction générale de la rénovation universitaire au ministère de l'enseignement supérieur.
