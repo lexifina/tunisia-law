@@ -1,0 +1,8 @@
+# Loi n° 95-37 du 24 avril 1995, portant prorogation de l'effet des dispositions transitoires légales afférentes à la mise à jour des titres fonciers. Au nom du peuple, La Chambre des Députés ayant adopté, Le Président de la République promulgue la loi dont la teneur suit : Article unique. - Sont prorogés pour une nouvelle période de trois ans, les délais prévus par les dispositions transitoires afférentes à la mise à jour des titres fonciers, cités aux articles 1 et 13 de la loi n° 92-39 du 27 avril 1992 portant mise à jour et dégel des titres fonciers, à l'article 2 de la loi n° 92-46 du 4 mai 1992 modifiant et complétant certains articles du code des droits réels, à l'article 2 de la loi n° 92-47 du 4 mai 1992 modifiant l'article 581 du code des obligations et des contrats, et à l'article 2 de la loi n° 92-48 du 4 mai 1992 modifiant l'article 204 du code du statut personnel. La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis, le 24 avril 1995. Zine El Abidine Ben Ali __________ (1) Travaux préparatoires : Discussion et adoption par la chambre des députés dans sa séance du 18 avril 1995. Page 798 Journal Officiel de la République Tunisienne — 25 avril 1995 N° 33
+
+- Publication : JORT n° 33 du 25/04/1995, p. 0797
+- Signature : 1995-04-24
+- Entrée en vigueur retenue : 1995-04-30 (law-93-64)
+- Texte : édition française du JORT (`fr/`), texte du PDF que l’IORT publie pour ce texte (pages 8, 9, 10) ; l’IORT n’en donne pas le texte HTML. Le texte arabe (qui fait foi) n’est pas repris.
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT, « Téléchargement PDF » (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
