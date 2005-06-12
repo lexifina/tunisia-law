@@ -1,0 +1,30 @@
+Par décret n° 2005-1658 du 31 mai 2005.
+La nationalité tunisienne est attribuée par voie de naturalisation à Mesdames et Messieurs :
+- Faten Bent Amor Ben Raies née à Constantine (Algérie) le 17-01-1967.
+- Amel Bent Chaâbane Kabouia née en Algérie le 20-06-1970.
+- Tarak Ben Messaoud Jhich né en Algérie le 10-09-1967.
+- Fairouz Bent Said Gueryene née à Skikda (Algérie) le 25-12-1966.
+- Mohamed Ben Ali Rahal né à Skikda (Algerie) le 22-01-1965.
+- Jamel Ben Said Malki né en Algérie le 07-08-1966.
+- Louey Ben Bechir Fares né à Tajoura (Lybie) le 21-05-1973.
+- Zied Ben Romdhane Fitouri né à Tripoli (Lybie) le 17-05-1971.
+- Safa Bent Mustapha Kamel Lotfi née à Rome le 03-11-1980.
+- Hédi René Miled Ben Jean - Denis Roger Louis Michau né en France le 14-09-1974.
+- Sonia Manuel Sanchez Mejri née à Rigensbourg (Allmagne) le 22-04-1980.
+- Mohsen Ben Mohamed Saâdia né à Tunis le 15-04-1942.
+- Hanafi Ben Ali Hindou né en Algérie le 10-01-1962.
+- Achour Ben Ahmed Kindi né à Lakhdharia (Algérie) le 20-06-1961.
+- Ridha Mohamed Ben Mustapha Aidoun né en Algérie Le 03-11-1952.
+- Mohamed Ben Ali Lachlah né à Tunis Le 06-06-1957.
+- Arbi Ben Abdessallem Allagui né à Sidi Bouzid le 05-04-1950.
+- Abdellatif Ben Ahmed Chatibi né au Maroc le 23-04-1965.
+- Youssef Ben Boubaker Ba né en Mauritanie le 27-09-1962.
+- Jedna Ben Sidi Moussa né en Mauritanie le 15-12-1965
+- Abdelaziz Ben Mustapha Salah né en Egypte le 23-08-1952.
+- Christiane fille de Henri Forestier née à Monpellier (France) le 07-12-1940.
+- Soued Bent Salah Souileh née à tripoli (Liban) le 12-01-1952.
+- Chadia Bent Mohamed Bihi née à Tunis le 26-11-1964.
+- Badra Bent Mohamed Bouzaiyani née en Algérie le 20-10-1954.
+- Mohamed Ben Brahim Kasba né à Tunis le 21-06-1954.
+- Saousen Bent Ali Hilali née au Caire (Egypte) le 29-04-1950.
+- Edeltraud Christine fille de Stefan Winkler née à Fieberbrunn (Autriche) le 20-02-1941.
