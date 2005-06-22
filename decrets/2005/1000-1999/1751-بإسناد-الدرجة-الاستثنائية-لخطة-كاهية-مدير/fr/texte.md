@@ -1,0 +1,2 @@
+Par décret n° 2005-1751 du 11 juin 2005.
+Est accordée à Madame Sahla Mouhli épouse Ouni, professeur principal de l’enseignement secondaire, chargée des fonctions de sous-directeur de la coopération maghrébine et arabe au bureau de la coopération internationale au cabinet du ministère de l’éducation et de la formation, la classe exceptionnelle à l’emploi de sous-directeur d’administration centrale.
