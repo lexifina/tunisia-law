@@ -1,0 +1,9 @@
+Tunis, le 18 juillet 2005.
+
+Zine El Abidine Ben Ali
+
+____________
+
+(1) Travaux préparatoires :
+
+Discussion et adoption par la chambre des députés dans sa séance du 12 juillet 2005.
