@@ -1,0 +1,2 @@
+Par décret n° 2005-2060 du 20 juillet 2005.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale, est accordée à Monsieur Slaheddine Bouzaiene, ingénieur général, chargé des fonctions de sous-directeur des réseaux de mesure à la direction des eaux de surface relevant de la direction générale des ressources en eau au ministère de l’agriculture et des ressources hydrauliques.
