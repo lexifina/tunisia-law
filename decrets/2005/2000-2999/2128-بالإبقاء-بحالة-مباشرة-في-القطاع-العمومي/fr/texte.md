@@ -1,0 +1,2 @@
+Par décret n° 2005-2128 du 27 juillet 2005.
+Monsieur Ezzeddine Rezgui, inspecteur principal des écoles primaires, chargé des fonctions de sous-directeur des inspecteurs et des conseillers pédagogiques à la direction de l’inspection du premier cycle de l’enseignement de base à l’inspection générale de l’éducation au ministère de l’éducation et de la formation, est maintenu en activité pour une période d’une année, à compter du 1er septembre 2005.
