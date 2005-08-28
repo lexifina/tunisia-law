@@ -1,0 +1,2 @@
+Par décret n° 2005-2235 du 12 août 2005.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est attribuée à Madame Sarra Zaâfrani épouse Zenzri, ingénieur en chef, sous-directeur de la programmation à la direction de la programmation et du suivi des projets relevant de la direction générale des ponts et chaussées au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
