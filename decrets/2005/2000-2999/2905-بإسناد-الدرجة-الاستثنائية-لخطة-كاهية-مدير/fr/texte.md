@@ -1,0 +1,2 @@
+Par décret n° 2005-2905 du 25 octobre 2005.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à madame Samira Smaoui épouse Allani, ingénieur en chef, chargée des fonctions de sous-directeur de la coopération internationale à l'institution de la recherche et de l'enseignement supérieur agricole relevant du ministère de l'agriculture et des ressources hydrauliques.
