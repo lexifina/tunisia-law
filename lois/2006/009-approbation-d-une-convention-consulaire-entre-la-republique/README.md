@@ -1,0 +1,10 @@
+# Loi n° 2006-9 du 23 février 2006, portant approbation d’une convention consulaire entre la République Tunisienne et la République du Yémen .
+
+قانون عدد 9 لسنة 2006 مؤرخ في 23 فيفري 2006 يتعلق بالموافقة على اتفاقية قنصلية بين الجمهورية التونسية والجمهورية اليمنية.
+
+- Publication : JORT n° 17 du 28/02/2006, p. 435
+- Signature : 2006-02-23
+- Entrée en vigueur retenue : 2006-03-05 (law-93-64)
+- Texte arabe (qui fait foi) : les fichiers de ce dossier ; traduction française publiée par l'IORT : `fr/`
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
