@@ -1,0 +1,1 @@
+Décret n° 2006-591 du 1er mars 2006, fixant le cadre général du régime des études et les conditions d’obtention des diplômes nationaux en éducation physique et en métiers du sport, délivrés par les instituts supérieurs relevant du ministère de la jeunesse, des sports et de l’éducation physique.
