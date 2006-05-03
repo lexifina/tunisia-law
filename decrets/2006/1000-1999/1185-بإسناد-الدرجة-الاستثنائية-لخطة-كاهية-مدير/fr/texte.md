@@ -1,0 +1,2 @@
+Par décret n° 2006-1185 du 20 avril 2006.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale, est accordée à Monsieur Kamel Kallel, administrateur conseiller, chargé des fonctions de sous-directeur de la productivité à la direction des salaires et de la productivité à la direction générale du travail au ministère des affaires sociales, de la solidarité et des Tunisiens à l’étranger.
