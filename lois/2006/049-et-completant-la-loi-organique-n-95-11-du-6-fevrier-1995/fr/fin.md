@@ -1,0 +1,11 @@
+Tunis, le 24 juillet 2006.
+
+Zine El Abidine Ben Ali
+
+____________
+
+(1) Travaux préparatoires :
+
+Discussion et adoption par la chambre des députés dans sa séance du 7 juillet 2006.
+
+Discussion et adoption par la chambre des conseillers dans sa séance du 20 juillet 2006.
