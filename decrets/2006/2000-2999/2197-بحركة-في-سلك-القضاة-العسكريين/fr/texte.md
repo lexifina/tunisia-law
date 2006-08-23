@@ -1,0 +1,23 @@
+Par décret n° 2006-2197 du 7 août 2006.
+Les magistrats militaires dont les noms suivent sont nommés aux fonctions et postes ci-après, et ce, à compter du 16 septembre 2006 :
+- le colonel Marouane Bouguerra, commissaire de gouvernement près du tribunal militaire permanent de Sfax, commissaire de gouvernement près du tribunal militaire permanent de Tunis.
+- le colonel Faouzia Behia, premier substitut du commissaire de gouvernement près du tribunal militaire permanent de Tunis, premier substitut du procureur général directeur de la justice militaire.
+- le colonel Abdelwaheb Layouni, commissaire de gouvernement près du tribunal militaire permanent du Kef, commissaire de gouvernement près du tribunal militaire permanent de Sfax.
+- le lieutenant colonel Mohamed Kharroubi, substitut du commissaire de gouvernement près du tribunal militaire permanent de Tunis, premier substitut du commissaire de gouvernement près du même tribunal.
+- le lieutenant colonel Alouane Bouker, juge unique près du tribunal militaire permanent de Tunis, commissaire de gouvernement près du tribunal militaire permanent du Kef.
+- le lieutenant colonel Raouf Bouchoucha, juge rapporteur près du tribunal militaire permanent de Tunis, substitut du procureur général directeur de la justice militaire.
+- le lieutenant colonel Amel Jouini ,juge rapporteur près du tribunal militaire permanent de Tunis, juge unique près du même tribunal.
+- le lieutenant colonel Mongi Bram, juge d’instruction près du tribunal militaire permanent du Kef, premier juge d’instruction près du tribunal militaire permanent de Tunis.
+- le commandant Mohamed Kneizia, juge unique près du tribunal militaire permanent du Kef, premier substitut du commissaire de gouvernement près du même tribunal.
+- le commandant Wahid Bounenni, premier juge d’instruction près du tribunal militaire permanent de Tunis, juge unique près du tribunal militaire permanent du Kef.
+- le commandant Noura Limam, juge rapporteur près du tribunal militaire permanent du Kef, juge rapporteur près du tribunal militaire permanent de Tunis.
+- le commandant Taoufik Layouni, juge d’instruction près du tribunal militaire permanent de Sfax, substitut du commissaire de gouvernement près du même tribunal.
+- le capitaine Faycel Ourabi, substitut du commissaire de gouvernement près du tribunal militaire permanent de Tunis, juge d’instruction près du même tribunal.
+- le capitaine Adel Boudabous, juge rapporteur près du tribunal militaire permanent de Tunis, substitut du commissaire de gouvernement près du même tribunal.
+- le capitaine Anis Kassis, substitut du commissaire de gouvernement près du tribunal militaire permanent de Sfax, substitut du commissaire de gouvernement près du tribunal militaire permanent de Tunis.
+- le capitaine Rafik Ben Brahim, juge rapporteur près du tribunal militaire permanent de Tunis, juge rapporteur près du tribunal militaire permanent du Kef.
+- le capitaine Mehdi Layouni, substitut du commissaire de gouvernement près du tribunal militaire permanent du Kef, juge d’instruction près du même tribunal.
+- le capitaine Ajmi Chiboub, substitut du commissaire de gouvernement près du tribunal militaire permanent de Sfax, juge rapporteur près du même tribunal.
+- le lieutenant Faouzi Ayari, juge rapporteur près du tribunal militaire permanent du Kef, substitut du commissaire de gouvernement près du même tribunal.
+- le lieutenant Anis Mechrgui, juge rapporteur près du tribunal militaire permanent de Sfax, substitut du commissaire de gouvernement près du même tribunal.
+- le lieutenant Kais Cherni, juge rapporteur près du tribunal militaire permanent de Tunis, juge rapporteur près du tribunal militaire permanent du Kef.
