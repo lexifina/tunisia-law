@@ -1,0 +1,2 @@
+Par décret n° 2006-3083 du 21 novembre 2006.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale est accordée à Madame Lilia Medalji épouse Saidi, administrateur des domaines de l’Etat et des affaires foncières, chargée des fonctions de sous-directeur des ventes des biens meubles à la direction générale de la gestion et des ventes au ministère des domaines de l’Etat et des affaires foncières.
