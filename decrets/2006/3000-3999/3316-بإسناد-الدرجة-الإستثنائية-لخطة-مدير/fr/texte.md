@@ -1,0 +1,2 @@
+Par décret n° 2006-3316 du 19 décembre 2006.
+La classe exceptionnelle à l’emploi de directeur d’administration centrale est accordée à Madame Rachida Ouertatani épouse Dhahri, professeur principal de l’enseignement secondaire, chargée des fonctions de directeur des nouvelles technologies et de l’enseignement ouvert à la direction générale de la rénovation universitaire au ministère de l’enseignement supérieur.
