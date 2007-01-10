@@ -1,0 +1,2 @@
+Par décret n° 2006-3372 du 28 décembre 2006.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale, est accordée à Madame Ilhem Bramli, épouse Guedouari, administrateur conseiller des domaines de l'Etat et des affaires foncières, chargée des fonctions de chef de service des dons, legs et successions vacantes ou en déshérence à la direction générale de l'acquisition et de la délimitation au ministère des domaines de l'Etat et des affaires foncières.
