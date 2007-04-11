@@ -1,0 +1,2 @@
+Par décret n° 2007-784 du 30 mars 2007.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Monsieur Habib Riahi, lieutenant, chef de service des études, de la programmation et de la construction à la direction des moyens généraux relavant de la direction générale des services communs au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
