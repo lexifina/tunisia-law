@@ -1,0 +1,5 @@
+Par décret n° 2007-1209 du 14 mai 2007.
+Le grand prix du Président de la République pour l’encouragement à l’utilisation rationnelle de l’énergie et à la promotion des énergies renouvelables pour l’année 2006 est attribué conformément aux dispositions du décret n° 2002-819 du 17 avril 2002 comme suit :
+- pour le premier prix dont la valeur est de 15000 dinars : il est attribué à monsieur Hédi Nakbi pour la briqueterie du centre Menzel Hayet en considération de ses efforts accomplis pour la contribution à l’effort national pour la maîtrise de l’énergie dans le secteur industriel,
+- pour le deuxième prix dont la valeur est de 10000 dinars : il est attribué à monsieur Moncef Bouslimi pour la Société «MRAB ENERGIE» en considération de ses efforts accomplis pour la contribution au programme national de l’utilisation rationnelle de l’énergie dans le domaine de l’éclairage extérieur,
+- pour le troisième prix dont la valeur est de 5 000 dinars : il est attribué à monsieur Hamadi Sayah en considération de ses efforts accomplis pour la contribution à l’effort national pour la maîtrise de l’énergie.
