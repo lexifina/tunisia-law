@@ -1,0 +1,2 @@
+Par décret n° 2007-1212 du 14 mai 2007.
+La classe exceptionnelle à l’emploi de chef de service d'administration centrale est attribuée à Monsieur Mohamed Errfaï, administrateur conseiller, chef de service de la documentation à la direction de la formation des cadres relevant de la direction générale de la planification, de la coopération et de la formation des cadres au ministère de l’équipement, de l’habitat et de l’aménagement du territoire.
