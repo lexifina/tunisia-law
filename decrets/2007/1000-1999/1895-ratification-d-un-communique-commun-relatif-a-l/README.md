@@ -1,0 +1,11 @@
+# Décret n° 2007-1895 du 23 juillet 2007, portant ratification d’un communiqué commun relatif à l’établissement des relations diplomatiques entre la République Tunisienne et la République de Panama.
+
+أمر عدد 1895 لسنة 2007 مؤرخ في 23 جويلية 2007 يتعلق بالمصادقة على بيان مشترك حول إقامة علاقات دبلوماسية بين الجمهورية التونسية وجمهورية باناما.
+
+- Publication : JORT n° 61 du 31/07/2007, p. 2659
+- Signature : 2007-07-23
+- Entrée en vigueur retenue : 2007-08-05 (law-93-64)
+- Ministère : وزارة الشؤون الخارجية
+- Texte arabe (qui fait foi) : les fichiers de ce dossier ; traduction française publiée par l'IORT : `fr/`
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
