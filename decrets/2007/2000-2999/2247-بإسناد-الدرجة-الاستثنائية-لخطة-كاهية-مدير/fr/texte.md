@@ -1,0 +1,2 @@
+Par décret n° 2007-2247 du 1er septembre 2007.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale est accordée à Madame Khaddouja Ouled Sghaier épouse Essaidi, inspecteur central du travail, chargée des fonctions de sous-directeur du règlement des conflits dans le secteur privé à la direction de la conciliation à la direction générale de l’inspection du travail au ministère des affaires sociales, de la solidarité et des Tunisiens à l’étranger.
