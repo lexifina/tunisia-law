@@ -1,0 +1,2 @@
+Par décret n° 2007-2248 du 1er septembre 2007.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale est accordée à Madame Ferdaous Ben Ayed épouse Maâlaoui, administrateur, chargée des fonctions de sous-directeur des affaires financières à la direction des affaires administratives et financières à la direction générale des services communs au ministère des affaires sociales, de la solidarité et des Tunisiens à l’étranger.
