@@ -1,0 +1,2 @@
+Par décret n° 2007-2249 du 1er septembre 2007.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale est accordée à Madame Naima Jelassi épouse El Abed, administrateur du service social, chargée des fonctions de sous-directeur des associations à la direction de la solidarité et du développement social à la direction générale de la promotion sociale au ministère des affaires sociales, de la solidarité et des Tunisiens à l’étranger.
