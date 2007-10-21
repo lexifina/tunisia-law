@@ -1,0 +1,2 @@
+Par décret n° 2007-2453 du 5 octobre 2007.
+La classe exceptionnelle de l’emploi de directeur d’administration centrale est attribuée à Monsieur Mohamed Riadh Nakouri, administrateur en chef, directeur des marchés et des entreprises sous tutelle à la direction générale de la planification, de la coopération et de la formation des cadres, au ministère de l’équipement, de l’habitat et de l’aménagement du territoire.
