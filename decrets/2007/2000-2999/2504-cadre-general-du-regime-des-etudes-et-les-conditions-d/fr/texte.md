@@ -1,0 +1,1 @@
+Décret n° 2007-2504 du 9 octobre 2007, fixant le cadre général du régime des études et les conditions d’obtention du diplôme national du premier cycle en technologies des arts et du design et du diplôme national de designer.
