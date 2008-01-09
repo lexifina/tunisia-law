@@ -1,0 +1,2 @@
+Par décret n° 2007-4249 du 27 décembre 2007.
+La classe exceptionnelle à l’emploi de directeur général est accordée à Madame Souad Hamza, ingénieur général, chargée des fonctions de directeur général de l'organisation, des méthodes et de l'informatique au ministère des domaines de l'Etat et des affaires foncières et chargée de mission au cabinet du ministre des domaines de l'Etat et des affaires foncières.
