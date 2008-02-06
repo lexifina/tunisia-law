@@ -1,0 +1,2 @@
+Par décret n° 2008-214 du 28 janvier 2008.
+La classe exceptionnelle à l’emploi de chef de service d’administration centrale est accordée à Monsieur Habib El Melki, administrateur du service social, chargé des fonctions de chef de l’unité de l’action sociale à la division de la promotion sociale à la direction régionale des affaires sociales, de la solidarité et des Tunisiens à l’étranger de Siliana.
