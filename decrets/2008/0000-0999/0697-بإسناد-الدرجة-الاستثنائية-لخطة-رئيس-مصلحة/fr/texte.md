@@ -1,0 +1,2 @@
+Par décret n° 2008-697 du 13 mars 2008.
+La classe exceptionnelle à l’emploi de chef de service d’administration centrale est accordée à Madame Najet Dkhil épouse Kalai, administrateur du service social, chargée des fonctions de chef de service des études et des projets à la sous-direction de la promotion des familles nécessiteuses à la direction de la solidarité et du développement social à la direction générale de la promotion sociale au ministère des affaires sociales, de la solidarité et des Tunisiens à l’étranger.
