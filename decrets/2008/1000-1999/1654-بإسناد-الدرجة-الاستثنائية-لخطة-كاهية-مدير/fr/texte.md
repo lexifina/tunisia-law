@@ -1,0 +1,2 @@
+Par décret n° 2008-1654 du 24 avril 2008.
+La classe exceptionnelle à l’emploi de sous-directeur, est accordée à Monsieur Béchir Attia, administrateur conseiller, chargé des fonctions de chef de bureau de la production dans le domaine technique et de l’environnement au centre de formation et d’appui à la décentralisation au ministère de l’intérieur et du développement local, avec rang et avantages de sous-directeur d’administration centrale.
