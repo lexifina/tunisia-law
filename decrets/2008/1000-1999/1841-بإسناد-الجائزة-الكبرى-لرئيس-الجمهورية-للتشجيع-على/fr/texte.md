@@ -1,0 +1,5 @@
+Par décret n° 2008-1841 du 13 mai 2008.
+Le grand prix du Président de la République pour l’encouragement à l’utilisation rationnelle de l’énergie et à la promotion des énergies renouvelables pour l’année 2007 est attribué conformément aux dispositions du décret n° 2002-819 du 17 avril 2002 comme suit :
+- pour le premier prix dont la valeur est de 15000 dinars : il est attribué à Monsieur Mondher Toumi pour «la société de nutrition animale/groupe poulina» en considération des efforts accomplis pour le développement de l’utilisation de la cogénération dans le secteur industriel,
+- pour le deuxième prix dont la valeur est de 10000 dinars : il est attribué à Monsieur Abdelhak Khemiri pour le bureau d’étude «CAMI» en considération des efforts accomplis dans le domaine de l’assistance technique, la formation et les études d’efficacité énergétique dans le secteur tertiaire,
+- pour le troisième prix dont la valeur est de 5000 dinars: il est attribué à Monsieur Chokri Sassi pour «la société céramique industrie » en considération des efforts accomplis pour la contribution à l’effort national pour la maîtrise de l’énergie.
