@@ -1,0 +1,2 @@
+Par décret n° 2008-1896 du 16 mai 2008.
+La classe exceptionnelle à l’emploi de chef de service est accordée à Monsieur Bacem Zaghdoudi, administrateur conseiller, chargé des fonctions de chef de service de la gestion des fonctionnaires et des ouvriers de l’administration centrale et régionale à la direction générale des affaires administratives et financières au ministère de l’intérieur et du développement local.
