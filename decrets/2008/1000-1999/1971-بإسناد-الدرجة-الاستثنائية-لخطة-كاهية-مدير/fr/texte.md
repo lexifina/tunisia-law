@@ -1,0 +1,2 @@
+Par décret n° 2008-1971 du 21 mai 2008.
+La classe exceptionnelle à l’emploi de sous-directeur est accordée à Monsieur Khalifa Thabet, administrateur, chargé des fonctions de chef de bureau des affaires administratives et financières au centre de formation et d’appui à la décentralisation au ministère de l’intérieur et du développement local, avec rang et avantages de sous-directeur d’administration centrale.
