@@ -1,0 +1,2 @@
+Par décret n° 2008-2493 du 8 juillet 2008.
+La classe exceptionnelle à l’emploi de sous-directeur, est accordée à Monsieur Mohamed Jamel Rouissi, administrateur conseiller, chargé des fonctions de chef de bureau de direction des activités de formation et logistique au centre de formation et d’appui à la décentralisation au ministère de l’intérieur et du développement local avec rang et avantages de sous-directeur d’administration centrale.
