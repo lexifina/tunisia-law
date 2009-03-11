@@ -1,0 +1,2 @@
+Par décret n° 2009-642 du 26 février 2009.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale est attribuée à Madame Samia Gharbia épouse Mahjoub, administrateur, chargée des fonctions de sous-directeur des expropriations à la direction des opérations foncières relevant de la direction générale des affaires foncières, juridiques et du contentieux au ministère de l’équipement, de l’habitat et de l’aménagement du territoire.
