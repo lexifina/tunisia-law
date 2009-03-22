@@ -1,0 +1,2 @@
+Par décret n° 2009-675 du 11 mars 2009.
+Conformément aux dispositions de l’article 62 du décret n° 2008-2716 du 4 août 2008, la durée du premier mandat du docteur Fethi Guemira, professeur hospitalo¬-universitaire en médecine à la faculté de médecine de Tunis, chargé des fonctions de directeur de l’école supérieure des sciences et techniques de la santé de Tunis, est prorogée jusqu’au 30 juin 2008.
