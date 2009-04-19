@@ -1,0 +1,2 @@
+Par décret n° 2009-1020 du 8 avril 2009.
+La classe exceptionnelle à l’emploi de chef de service d’administration centrale est attribuée à Madame Monia Ben El Hadj Farhat, ingénieur principal, chargée des fonctions de chef service de la planification et des études à la sous-direction de la protection des villes contre les inondations à la direction de l’hydraulique urbaine au ministère de l’équipement, de l’habitat et de l’aménagement du territoire.
