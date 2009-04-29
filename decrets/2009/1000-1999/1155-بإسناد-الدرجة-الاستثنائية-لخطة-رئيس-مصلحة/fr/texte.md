@@ -1,0 +1,2 @@
+Par décret n° 2009-1155 du 15 avril 2009.
+La classe exceptionnelle à l’emploi de chef de service d’administration centrale est attribuée à Madame Sonia S’habou épouse Ghorbel, ingénieur en chef, chef de service de l’inventaire et de la programmation des besoins à la sous-direction des études et de la programmation des besoins à la direction de l’équipement à la direction générale des services communs au ministère de la santé publique.
