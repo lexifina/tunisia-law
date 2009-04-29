@@ -1,0 +1,2 @@
+Par décret n° 2009-1128 du 14 avril 2009.
+Madame Leila Jeddi, conseiller des services publics, est déchargée des fonctions de chef de subdivision des affaires du conseil régional et des conseils ruraux à la division du conseil régional au gouvernorat de Sidi Bouzid, avec rang et prérogatives de chef de service et bénéficie des indemnités et avantages accordés à ce dernier, à compter de 1er janvier 2009.
