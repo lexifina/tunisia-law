@@ -1,0 +1,2 @@
+Par décret n° 2009-1636 du 28 mai 2009.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale est accordée à Monsieur Imed Fadhel, ingénieur en chef, chargé des fonctions de sous-directeur de la prévention des risques, à la direction de l’environnement industriel, relevant de la direction générale de l’environnement et de la qualité de la vie, au ministère de l’environnement et du développement durable.
