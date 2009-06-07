@@ -1,0 +1,2 @@
+Par décret n° 2009-1637 du 28 mai 2009.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale est accordée à Monsieur Nabil Hamada, ingénieur en chef, chargé des fonctions de sous-directeur de l’écologie, à la direction de l’écologie et des milieux naturels, relevant de la direction générale de l’environnement et de la qualité de la vie, au ministère de l’environnement et du développement durable.
