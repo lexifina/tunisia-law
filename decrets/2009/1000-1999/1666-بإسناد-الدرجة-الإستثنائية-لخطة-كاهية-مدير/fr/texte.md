@@ -1,0 +1,2 @@
+Par décret n° 2009-1666 du 1er juin 2009.
+La classe exceptionnelle à l’emploi de sous-directeur d’administration centrale est accordée à Monsieur Ezzeddine Lahdiri, ingénieur en chef, chargé des fonctions de sous-directeur des parcs urbains et de l’esthétique des villes, à la direction de la qualité de la vie, relevant de la direction générale de l’environnement et de la qualité de la vie, au ministère de l’environnement et du développement durable.
