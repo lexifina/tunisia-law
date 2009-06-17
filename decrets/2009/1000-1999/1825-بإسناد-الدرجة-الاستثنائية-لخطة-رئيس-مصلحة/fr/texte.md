@@ -1,0 +1,2 @@
+Par décret n° 2009-1825 du 5 juin 2009.
+La classe exceptionnelle à l’emploi de chef de service d’administration centrale est accordée à Madame Dalinda Ezzeddine épouse Bahlouse, administrateur conseiller, chargée des fonctions de chef de service du budget de fonctionnement, de la comptabilité et des dépenses, à la direction des affaires administratives et financières, relevant de la direction générale des services communs, au ministère de l’environnement et du développement durable.
