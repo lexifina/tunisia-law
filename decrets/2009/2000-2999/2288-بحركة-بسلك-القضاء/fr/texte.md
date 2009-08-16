@@ -1,0 +1,391 @@
+Par décret n° 2009-2288 du 3 août 2009.
+Les Magistrats dont les noms suivent sont nommés aux postes ci-après:
+Troisième Grade
+A compter du 3 novembre 2008
+- Nabil Guizani, conseiller de chambre criminelle à la cour d’appel de Sousse, conseiller à la cour de cassation.
+- Mokhtar Missaoui, conseiller à la cour de cassation, conseiller de chambre criminelle à la cour d’appel de Sousse.
+A compter du 16 septembre 2009
+- Habib Ben Cheikh, conseiller à la cour de cassation, inspecteur au ministère de la justice et des droits de l’Homme.
+- Youssef Zaghdoudi, président du tribunal de première instance de la Manouba, président de chambre à la cour de cassation.
+- Mohamed Hédi Ben Cheikh Ahmed, inspecteur au ministère de la justice et des droits de l’Homme, président de chambre à la cour de cassation.
+- Habib Ben Aïssa, conseiller à la cour d’appel de Tunis, conseiller à la cour de cassation.
+- Habib Belhaj, substitut du procureur général près la cour d’appel de Tunis, conseiller à la cour de cassation.
+- Salem Barka, juge des enfants au tribunal de première instance de Tunis, conseiller à la cour de cassation.
+- Tarak Hannachi, vice-président du tribunal de première instance de Tunis2, conseiller à la cour de cassation.
+- Rafiâa Naouar, vice-président du tribunal de première instance de Bizerte, conseiller à la cour de cassation.
+- Ezzeddine Ghribi, vice-président du tribunal de première instance de Grombalia, conseiller à la cour de cassation.
+- Mourad Makhlouf, juge des enfants au tribunal de première instance de Bizerte, conseiller à la cour de cassation.
+- Hatem Ben Ajel, vice-président du tribunal immobilier, conseiller à la cour de cassation.
+- Wassila Tlili, conseiller à la cour d’appel de Tunis, conseiller à la cour de cassation.
+- Hédi Ayari, procureur de la république près le tribunal de première instance du Kef, conseiller à la cour de cassation.
+- Abdelkhalak Mastoura, substitut du procureur général près la cour d’appel de Bizerte, conseiller à la cour de cassation.
+- Mongi Chalghoum, juge de la famille au tribunal de première instance de Bizerte, conseiller à la cour de cassation.
+- Ridha Bouali, vice-premier président de la cour d’appel de Gabès, conseiller à la cour de cassation.
+- Mohamed Faouzi Masmoudi, président du tribunal cantonal de Sfax, conseiller à la cour de cassation.
+- Romdhana Rahali, vice-président du tribunal immobilier, conseiller à la cour de cassation.
+- Fadhl Essafi, conseiller à la cour d’appel de Tunis, avocat général à la cour de cassation.
+- Mabrouk Rached, juge d’instruction au tribunal de première instance de Bizerte, avocat général à la cour de cassation.
+- Khédija Farhati, conseiller à la cour d’appel de Tunis, avocat général à la cour de cassation.
+- Habib Saâda, premier juge d’instruction au tribunal de première instance de l’Ariana, avocat général à la cour de cassation.
+- Souad El Idli, conseiller de chambre criminelle à la cour d’appel de Tunis, avocat général à la cour de cassation.
+- Saloua Nahdi, juge de la famille au tribunal de première instance de Tunis2, avocat général à la cour de cassation.
+- Farhat Rajhi, procureur général près la cour d’appel de Bizerte, président de chambre criminelle à la cour d’appel de Tunis.
+- Mounir Ouardalitou, avocat général à la cour de cassation, président de chambre à la cour d’appel de Tunis.
+- Ali El Maraâoui, conseiller de chambre criminelle à la cour d’appel de Tunis, président de chambre à la dite cour.
+- Najoua Rézig, conseiller à la cour de cassation, président de chambre à la cour d’appel de Tunis.
+- Lakdhar Ouerghi, président du tribunal de première instance de Bizerte, président de chambre à la cour d’appel de Tunis.
+- Mahmoud Kaâbache, président de chambre criminelle au tribunal de première instance de Tunis, président de chambre à la cour d’appel de Tunis.
+- Mohamed Ali Chouikha, vice-président du tribunal de première instance de Tunis, président de chambre à la cour d’appel de Tunis.
+- Ali Hammami, vice-président du tribunal de première instance de Ben Arous, conseiller de chambre criminelle à la cour d’appel de Tunis.
+- Mejda Fehri, conseiller à la cour d’appel de Tunis, conseiller de chambre criminelle à la dite cour.
+- Mohamed Tahar Khantèche, conseiller à la cour d’appel de Tunis, conseiller de chambre criminelle à la dite cour.
+- Abdelmagid Bouslama, conseiller à la cour de cassation, conseiller de chambre criminelle à la cour d’appel de Tunis.
+- Abdelaziz Laffendi, procureur de la république près le tribunal de première instance de Bizerte, président de chambre criminelle au tribunal de première instance de Tunis.
+- Maher Krichène, procureur de la république près le tribunal de première instance de Jendouba, premier juge d’instruction au tribunal de première instance de Ben Arous.
+- Jamel Bazarbacha, premier juge d’instruction au tribunal de première instance de Sousse2, premier juge d’instruction du tribunal de première instance de l’Ariana.
+- Béchir Alaya, président de chambre à la cour d’appel de Tunis, président du tribunal de première instance de la Manouba.
+- Tarak Chkioua, président de chambre à la cour d’appel de Tunis, procureur de la république près le tribunal de première instance de la Manouba.
+- Mahmoud Tahar, avocat général à la cour de cassation, premier juge d’instruction au tribunal de première instance de la Manouba.
+- Mondher Chtioui, avocat général à la cour de cassation, président de chambre à la cour d’appel de Nabeul.
+- Hamadi Channoufi, juge d’instruction au tribunal de première instance de Grombalia, premier juge d’instruction au dit tribunal.
+- Noureddine Ben Romdhane, conseiller à la cour de cassation, président du tribunal de première instance de Zaghouan.
+- Salah Messaoud, procureur de la république près le tribunal de première instance de la Manouba, procureur général près la cour d’appel de Bizerte.
+- Adel Landoulsi, substitut du procureur général près la cour d’appel de Bizerte, premier substitut du procureur général près la dite cour.
+- Mohamed Hédi Daâloul, président du tribunal de première instance de Zaghouan, président du tribunal de première instance de Bizerte.
+- Faouzi Limam, premier substitut du procureur général près la cour d’appel de Bizerte, procureur de la république près le tribunal de première instance de Bizerte.
+- Riadh M’barek, vice-président du tribunal de première instance du Kef, procureur de la république près le dit tribunal.
+- Ridha Arouri, juge des enfants au tribunal de première instance de Siliana, premier juge d’instruction au tribunal de première instance du Kef.
+- Montassar Safta, vice-président du tribunal de première instance de Jendouba, procureur de la république près le dit tribunal.
+- Chokri Mejri, juge d’instruction au tribunal de première instance du Kef, premier juge d’instruction au tribunal de première instance de Jendouba.
+- Amor Chebbi, premier juge d’instruction au tribunal de première instance du Kef, premier juge d’instruction au tribunal de première instance de Kasserine.
+- Habib Missaoui, premier substitut du procureur général près la cour d’appel de Monastir, président de chambre criminelle à la cour d’appel de Sousse.
+- Lotfi Zid, conseiller de chambre criminelle à la cour d’appel de Gafsa, conseiller de chambre criminelle à la cour d’appel de Sousse.
+- Mohamed Nemri, conseiller de chambre criminelle à la cour d’appel de Medenine, conseiller de chambre criminelle à la cour d’appel de Sousse.
+- Boubaker Souguir, juge d’instruction au tribunal de première instance de Sousse, premier juge d’instruction au tribunal de première instance de Sousse2.
+- Moncef Belhaj Ali, juge des enfants au tribunal de première instance de Kairouan, premier juge d’instruction au dit tribunal.
+- Rafik Achour, premier substitut du procureur de la république près le tribunal de première instance de Sousse, premier substitut du procureur général près la cour d’appel de Monastir.
+- Néjia Rjiba, conseiller de chambre criminelle à la cour d’appel de Gabès, conseiller de chambre criminelle à la cour d’appel de Monastir.
+- Chokri Kammoun, conseiller à la cour d’appel de Sfax, premier juge d’instruction au tribunal de première instance de Mahdia.
+- Hafedh M’hiri, conseiller à la cour de cassation, président de chambre à la cour d’appel de Sfax.
+- Chedly Ouali, vice-président du tribunal de première instance de Sfax, vice-premier président de la cour d’appel de Gabès.
+- Mansour Ouannassi, premier substitut du procureur général près la cour d’appel de Gafsa, conseiller de chambre criminelle à la cour d’appel de Gabès.
+- Mansour Kallel, juge de la famille au tribunal de première instance de Tozeur, premier substitut du procureur général près la cour d’appel de Gafsa.
+- Ali Gharbi, conseiller à la cour d’appel du Kef, conseiller de chambre criminelle à la cour d’appel de Gafsa.
+- Mohamed Kamel El Hallab, procureur de la république près le tribunal de première instance de Sidi Bouzid, magistrat du troisième grade procureur de la république près le dit tribunal.
+- Mohamed Salah Amdouni, conseiller de chambre criminelle à la cour d’appel de Tunis, premier juge d’instruction au tribunal de première instance de Sidi Bouzid.
+- Houcine Bouebdellah, conseiller à la cour d’appel de Médenine, conseiller de chambre criminelle à la dite cour.
+A compter du 1er octobre 2009
+- Néjiba Ben Abdejlil, vice-président du tribunal de première instance de Monastir, conseiller à la cour de cassation.
+- Mohamed Ben Ismaïl, conseiller à la cour d’appel de Bizerte, conseiller de chambre criminelle à la cour d’appel de Sousse.
+- Chérifa Boukadida, conseiller de chambre criminelle à la cour d’appel de Sousse, vice-premier président de la cour d’appel de Monastir.
+- Ahmed Rézig, vice-premier président de la cour d’appel de Monastir, président du tribunal de première instance de Sfax.
+- Moncef Kchaou, président du tribunal de première instance de Sfax, premier président de la cour d’appel de Médenine.
+A compter du 1er novembre 2009
+- Lotfi Ben Moussa, substitut du procureur général près la cour d’appel de Tunis, conseiller à la cour de cassation.
+- Essia Ayari, vice-président du tribunal de première instance de Tunis, président de chambre à la cour d’appel de Tunis.
+A compter du 1er décembre 2009
+- Naïma Ayachi, président de chambre à la cour d’appel de Tunis, président de chambre à la cour de cassation.
+- Riadh El Gharbi, vice-président du tribunal de première instance de Tunis, président de chambre à la cour d’appel de Tunis.
+- Abdellatif Jemmali, conseiller à la cour d’appel de Tunis, conseiller de chambre criminelle à la dite cour.
+Deuxième Grade
+A compter du 3 novembre 2008
+- Mohamed El Baha Mtir, conseiller de chambre criminelle au tribunal de première instance de Médenine, conseiller de chambre criminelle au tribunal de première instance de Sfax.
+- Mohamed Khélifi, conseiller à la cour d’appel de Médenine, conseiller à la cour d’appel de Gafsa.
+- Imed M’hira, conseiller de chambre criminelle au tribunal de première instance de Sfax, conseiller de chambre criminelle au tribunal de première instance de Médenine.
+A compter du 16 septembre 2009
+- Nizar Najjar, juge chercheur au centre d’études juridiques et judiciaires, chef de groupe de travail au dit centre.
+- Jalloul Chalbi, juge chercheur au centre d’études juridiques et judiciaires, chef de groupe de travail au dit centre.
+Zakia Ben Brik, juge rapporteur au tribunal immobilier, vice-président du dit tribunal.
+- Riadh Jemal, conseiller à la cour d’appel de Médenine, vice-président du tribunal immobilier.
+- Sami Houimli, juge rapporteur au tribunal immobilier, vice-président du dit tribunal.
+- Samia El Abed, juge rapporteur au tribunal immobilier, vice-président du dit tribunal.
+- Abdallah Boudour, juge rapporteur au tribunal immobilier, vice-président du dit tribunal.
+- Anouar Koôli, juge rapporteur au tribunal immobilier, vice-président du dit tribunal.
+- Fatma Khémiri, juge rapporteur au tribunal immobilier, vice-président du dit tribunal.
+- Béchir Tayari, vice-président du tribunal de première instance de l’Ariana, conseiller à la cour d’appel de Tunis.
+- Imed Laouini, conseiller à la cour d’appel de Sfax, conseiller à la cour d’appel de Tunis.
+- Laïla Jemaïel, conseiller à la cour d’appel de Nabeul, conseiller à la cour d’appel de Tunis.
+- Mejda Riahi, juge de l’entreprise au tribunal de première instance du Kef, conseiller à la cour d’appel de Tunis.
+- Najoua El Gharbi, conseiller à la cour d’appel de Nabeul, conseiller à la cour d’appel de Tunis.
+- Faten Ben Lamine, conseiller à la cour d’appel de Nabeul, conseiller à la cour d’appel de Tunis.
+- Anis Boukthir, juge rapporteur au tribunal immobilier, conseiller à la cour d’appel de Tunis.
+- Riadh Boujah, vice-président du tribunal immobilier, conseiller à la cour d’appel de Tunis.
+- Mohamed Zouaoui, conseiller de chambre criminelle au tribunal de première instance de Bizerte, conseiller à la cour d’appel de Tunis.
+- Brahim Ghariani, conseiller à la cour d’appel de Sfax, substitut du procureur général près la cour d’appel de Tunis.
+- Fathi Yahiaoui, juge d’instruction au tribunal de première instance de Grombalia, substitut du procureur général près la cour d’appel de Tunis.
+- Lassaâd Chammakhi, conseiller de chambre criminelle au tribunal de première instance de Tunis, vice-président du dit tribunal.
+- Moëz Rassaâ, juge des enfants au tribunal de première instance du Kef, juge des enfants au tribunal de première instance de Tunis.
+- Chaâbane Abbès, juge au tribunal de première instance de Kairouan, conseiller de chambre criminelle au tribunal de première instance de Tunis.
+- Saïda El Gharbi, conseiller à la cour d’appel de Sousse, conseiller de chambre criminelle au tribunal de première instance de Tunis.
+- Chadia Hamdouni, conseiller à la cour d’appel de Gafsa, conseiller de chambre criminelle au tribunal de première instance de Tunis.
+- Zohra Sallami, conseiller à la cour d’appel de Bizerte, vice-président du tribunal de première instance de Tunis2.
+- Karim El Mahdi, conseiller à la cour d’appel de Tunis, juge de la famille au tribunal de première instance de Tunis 2.
+- Boubaker Jéridi, juge d’instruction au tribunal de première instance de la Manouba, vice-président du tribunal de première instance de Ben Arous.
+- Kaouthar Saâdi, conseiller à la cour d’appel de Bizerte, vice-président du tribunal de première instance de l’Ariana.
+- Mohamed Malki, juge d’instruction au tribunal de première instance de Ben Arous, premier substitut du procureur de la république près le tribunal de première instance de la Manouba.
+- Sabah Yahia, juge au tribunal de première instance de Tunis, conseiller à la cour d’appel de Nabeul.
+- Raja Khadhraoui, juge cantonal de Tunis, conseiller à la cour d’appel de Nabeul.
+- Moncef Zeghab, juge du registre du commerce au tribunal de première instance de Tunis2, conseiller à la cour d’appel de Nabeul.
+- Moncef Hamdi, substitut du procureur général près la cour d’appel de Sfax, substitut du procureur général près la cour d’appel de Nabeul.
+- Adel Belhedi, conseiller à la cour d’appel de Bizerte, vice-président du tribunal de première instance de Grombalia.
+- Abdelaziz Dhibi, conseiller de chambre criminelle au tribunal de première instance de Tunis, juge d’instruction au tribunal de première instance de Grombalia.
+- Ali Abbès, juge cantonal de Tunis, conseiller de chambre criminelle au tribunal de première instance de Grombalia.
+- Slaheddine Ben Hmidène, conseiller de chambre criminelle au tribunal de première instance de Grombalia, juge d’instruction au tribunal de première instance de Zaghouan.
+- Soufiène El Ourabi, conseiller à la cour d’appel de Sfax, conseiller à la cour d’appel de Bizerte.
+- Rafik Haddad, conseiller à la cour d’appel de Sfax, conseiller à la cour d’appel de Bizerte.
+- Fadhila Bourguiba, juge de l’entreprise au tribunal de première instance de la Manouba, conseiller à la cour d’appel de Bizerte.
+- Hela Bajjar, juge au tribunal de première instance de Tunis, conseiller à la cour d’appel de Bizerte.
+- Brahim Ben Farah, juge cantonal de Tunis2 Ezzouhour, conseiller à la cour d’appel de Bizerte.
+- Malek Lamouchi Chebbi, juge unique au tribunal de première instance de Tunis, substitut du procureur général près la cour d’appel de Bizerte.
+- Mounir Bouazizi, substitut du procureur de la république près le tribunal de première instance de Tunis2, substitut du procureur général près la cour d’appel de Bizerte.
+- Mélika Mazzari, conseiller à la cour d’appel de Bizerte, vice-président du tribunal de première instance de Bizerte.
+- Mejda Ben Gharbia, conseiller de chambre criminelle au tribunal de première instance de Bizerte, juge des enfants au dit tribunal.
+- Zinouba Gara Bibene, conseiller à la cour d’appel de Bizerte, juge de la famille au tribunal de première instance de Bizerte.
+- Imed Boukhris, magistrat du deuxième grade au tribunal de première instance de Bizerte, juge d’instruction au dit tribunal.
+- Mongi Boularès, substitut du procureur général près la cour d’appel de Tunis, premier substitut du procureur de la république près le tribunal de première instance de Bizerte.
+- Hana Sahnoun, juge au tribunal de première instance de Tunis, conseiller de chambre criminelle au tribunal de première instance de Bizerte.
+- Faïçal Araâr, substitut du procureur de la république près le tribunal de première instance de l’Ariana, conseiller de chambre criminelle au tribunal de première instance de Bizerte.
+- Hassène Guizani, conseiller à la cour d’appel de Tunis, magistrat du deuxième grade au tribunal de première instance de Bizerte.
+- Adel Brahmi, conseiller de chambre criminelle au tribunal de première instance du Kef, conseiller à la cour d’appel du Kef.
+- Faouzi Alouini, vice-président du tribunal de première instance de Kasserine, conseiller à la cour d’appel du Kef.
+- Adel Zribi, magistrat du deuxième grade au tribunal de première instance de Kasserine, conseiller à la cour d’appel du Kef.
+- Alaya El Gatri, juge cantonal de Ghardimaou, substitut du procureur général près la cour d’appel du Kef.
+- Basma Hamada, magistrat du deuxième grade au tribunal de première instance du Kef, vice-président du dit tribunal.
+- Saïda El Guerchi, juge unique au tribunal de première instance du Kef, juge des enfants au dit tribunal.
+- Tahar Manaï, conseiller à la cour d’appel du Kef, juge d’instruction au tribunal de première instance du Kef.
+- Kamel El Ouerghi, substitut du procureur général près la cour d’appel du Kef, magistrat du deuxième grade au tribunal de première instance du Kef.
+- Raja Belhaj Ali, conseiller à la cour d’appel de Gabès, conseiller de chambre criminelle au tribunal de première instance du Kef.
+- Faïçal Dhib, juge cantonal de Tabarka, conseiller de chambre criminelle au tribunal de première instance du Kef.
+- Mounir Rahrah, juge cantonal de Siliana, juge de la famille au tribunal de première instance de Siliana.
+- Ezzeddine Abidi, conseiller de chambre criminelle au tribunal de première instance de Gafsa, juge des enfants au tribunal de première instance de Siliana.
+- Chokri Bessadek, conseiller à la cour d’appel du Kef, vice-président au tribunal de première instance de Jendouba.
+- Imed Khédhiri, substitut du procureur de la république près le tribunal de première instance de Kasserine, vice-président du dit tribunal.
+- Mokhtar Laâouej, conseiller de chambre criminelle au tribunal de première instance du Kef, magistrat du deuxième grade au tribunal de première instance de Kasserine.
+- Abdelkrim Sallami, conseiller à la cour d’appel de Medenine, conseiller à la cour d’appel de Sousse.
+- Fethi Mtiraoui, juge au tribunal de première instance de Mahdia, conseiller à la cour d’appel de Sousse.
+- Raouf Azouz, conseiller à la cour d’appel de Medenine, conseiller à la cour d’appel de Sousse.
+- Abdelhamid Dkhil, conseiller à la cour d’appel de Medenine, conseiller la cour d’appel de Sousse.
+- Moufida Mahjoub, juge cantonal de Sousse, substitut du procureur général près la cour d’appel de Sousse.
+- Nabil Gharsallah, juge au tribunal de première instance de la Manouba, substitut du procureur général près la cour d’appel de Sousse.
+- Mondher Ben Belgacem, substitut du procureur général près la cour d’appel de Sousse, juge d’instruction au tribunal de première instance de Sousse.
+- Mohamed Lotfi Nabli, substitut du procureur général près la cour d’appel de Sousse, premier substitut du procureur de la république près le tribunal de première instance de Sousse.
+- Khélil Bouhlel, conseiller à la cour d’appel de Sousse, juge des enfants au tribunal de première instance de Kairouan.
+- Khaled Afhamia, conseiller à la cour d’appel de Sfax, conseiller à la cour d’appel de Monastir.
+- Naoufel Khémakhem, conseiller à la cour d’appel de Monastir, vice-président du tribunal de première instance de Monastir.
+- Anis El Ouaer, juge cantonal de Msaken, premier substitut du procureur de la république près le tribunal de première instance de Monastir.
+- Slah Chihaoui, substitut du procureur de la république près le tribunal de première instance de Sousse, conseiller à la cour d’appel de Sfax.
+- Salem El Fetoui, vice-président du tribunal de première instance de Kébili, conseiller à la cour d’appel de Sfax.
+- Nizar El Fajjari, juge au tribunal de première instance de Sidi Bouzid, conseiller à la cour d’appel de Sfax.
+- Malek Belghith, juge cantonal d’El Jem, conseiller à la cour d’appel de Sfax.
+- Ameur Ben Ahmed, conseiller de chambre criminelle au tribunal de première instance de Gabès, conseiller à la cour d’appel de Sfax.
+- Jalel Farjaoui, juge au tribunal de première instance de Monastir, conseiller à la cour d’appel de Sfax.
+- Mosbah Naïli, juge au tribunal de première instance de Tozeur, conseiller à la cour d’appel de Sfax.
+- Néjib El Gharbi, substitut du procureur général près la cour d’appel de Médenine, substitut du procureur général près la cour d’appel de Sfax.
+- Rachid Radhouène, substitut du procureur de la république près le tribunal de première instance de Mahdia, substitut du procureur général près la cour d’appel de Sfax.
+- Soufiène El Borji, conseiller de chambre criminelle au tribunal de première instance de Sfax, vice-président du dit tribunal.
+- Mohieddine Jalel, conseiller à la cour d’appel de Gabès, juge de la famille au tribunal de première instance de Sfax.
+- Samia El Gtari, juge de l’entreprise au tribunal de première instance de Mahdia, conseiller de chambre criminelle au tribunal de première instance de Sfax.
+- Thameur Lajnef, substitut du procureur général près la cour d’appel de Gabès, président du tribunal cantonal de Sfax.
+- Mohamed Lounissi, juge de la famille au tribunal de première instance de Gabès, conseiller à la cour d’appel de Gabès.
+- Imène Charfi, juge du registre du commerce au tribunal de première instance de Sfax2, conseiller à la cour d’appel de Gabès.
+- Moëz El Gharbi, juge au tribunal de première instance de Jendouba, conseiller à la cour d’appel de Gabès.
+- Sadok Chérif, juge cantonal de Gabès, substitut du procureur général près la cour d’appel de Gabès.
+- Meftah Chéhidi, conseiller à la cour d’appel de Gabès, juge de la famille au tribunal de première instance de Gabès.
+- Habib Zammali, juge de la sécurité sociale au tribunal de première instance de Kébili, conseiller de chambre criminelle au tribunal de première instance de Gabès.
+- Azouz Ghézal, juge au tribunal de première instance de Monastir, conseiller de chambre criminelle au tribunal de première instance de Gabès.
+- Moncef El Mejri, juge au tribunal de première instance de Kairouan, conseiller de chambre criminelle au tribunal de première instance de Gabès.
+- Habib Ben Yahia, conseiller à la cour d’appel de Medenine, juge d’instruction au tribunal de première instance de Kébili.
+- Houcine Thabti, conseiller de chambre criminelle au tribunal de première instance de Gabès, vice-président du tribunal de première instance de Kébili.
+- Jamel Batita, substitut du procureur général près la cour d’appel de Sfax, juge des enfants au tribunal de première instance de Kébili.
+- Amor Dabbar Marzouki, juge unique au tribunal de première instance de Kébili, conseiller à la cour d’appel de Gafsa.
+- Mounir Hafsi, juge de la sécurité sociale au tribunal de première instance de Jendouba, conseiller à cour d’appel de Gafsa.
+- Abdesslem El Makki, substitut du procureur de la république près le tribunal de première instance de Gafsa, premier substitut du procureur de la république près le dit tribunal.
+- Brahim Ben Saâd, juge unique au tribunal de première instance de Sidi Bouzid, magistrat du deuxième grade au tribunal de première instance de Gafsa.
+- Mohamed Chakroun, juge cantonal de Jammel, conseiller de chambre criminelle au tribunal de première instance de Gafsa.
+- Kamel Boukthir, juge unique au tribunal de première instance de Monastir, conseiller de chambre criminelle au tribunal de première instance de Gafsa.
+- Amor Taïeb, juge cantonal de Gafsa, juge d’instruction au tribunal de première instance de Tozeur.
+- Chokri Bakhouche, magistrat du deuxième grade au tribunal de première instance de Gafsa, juge de la famille du tribunal de première instance de Tozeur.
+- Nizar Amrouni, conseiller de chambre criminelle au tribunal de première instance de Gafsa, premier substitut du procureur de la république près le tribunal de première instance de Zidi Bouzid.
+- El Kamel Ben Romdhane, juge cantonal de Ben Guerdane, conseiller à la cour d’appel de Medenine.
+- Sami El Hani, juge rapporteur au tribunal immobilier, conseiller à la cour d’appel de Medenine.
+- Anis Trad, conseiller à la cour d’appel de Gafsa, conseiller à la cour d’appel de Medenine.
+- Béchir Ennajah, conseiller à la cour d’appel de Sfax, conseiller à la cour d’appel de Médenine.
+- Mounir Ben Saâd, juge rapporteur au tribunal immobilier, conseiller à la cour d’appel de Médenine.
+- Mohamed Riadh Rabï, juge unique au tribunal de première instance de Tataouine, conseiller à la cour d’appel de Médenine.
+- Lotfi Zrelli, magistrat du deuxième grade au tribunal de première instance de Médenine, substitut du procureur général près la cour d’appel de Médenine.
+- Mahmoud Bouomrine, conseiller à la cour d’appel de Gafsa, substitut du procureur général près la cour d’appel de Médenine.
+- Chokri El Ebri, juge cantonal de Zarzis, premier substitut du procureur de la république près le tribunal de première instance de Médenine.
+- Abdelhamid Bahloul, conseiller de chambre criminelle au tribunal de première instance de Médenine, vice-président du dit tribunal.
+- Rachida Khammassi, conseiller de chambre criminelle au tribunal première instance de Tunis, conseiller de chambre criminelle au tribunal de première instance de Medenine.
+- Jamel Ben Jemaâ, juge cantonal de Médenine, magistrat du deuxième grade au tribunal de première instance de Médenine.
+A compter du 1er octobre 2009
+- Henda Abbès, juge au tribunal de première instance de la Manouba, conseiller à la cour d’appel de Bizerte.
+A compter du 1er novembre 2009
+- Brahim Harbaoui, conseiller de chambre criminelle au tribunal de première instance de Grombalia, substitut du procureur général près la cour d’appel de Tunis.
+- Abderrahmène Bouras, juge de la sécurité sociale au tribunal de première instance de Tunis, vice-président du dit tribunal.
+- Radhia Belhaj Salem, juge unique au tribunal de première instance de l’Ariana, conseiller de chambre criminelle au tribunal de première instance de Grombalia.
+A compter du 1er décembre 2009
+- Néjiba El Jebri, conseiller à la cour d’appel de Bizerte, conseiller à la cour d’appel de Tunis.
+- Fethi Ajbouni, juge du registre du commerce au tribunal de première instance de Zaghouan, substitut du procureur général près la cour d’appel de Tunis.
+- Habib Kamel El Bannani, vice-président du tribunal de première instance de Bizerte, vice-président du tribunal de première instance de Tunis.
+- Radhia El Montassar, juge cantonal de Tunis, conseiller à la cour d’appel de Bizerte.
+- Intissar El Messaâdi, substitut du procureur général près la cour d’appel de Tunis, vice-président du tribunal de première instance de Bizerte.
+Premier Grade
+A compter du 16 septembre 2009
+- Ichrak Bezzine, juge au tribunal de première instance de Ben Arous, juge chercheur au centre d’études juridiques et judicaires.
+- Salma Abida, juge au tribunal de première instance de l’Ariana, juge chercheur au centre d’études juridiques et judiciaires.
+- Samah Jammali, juge au tribunal immobilier, juge rapporteur au dit tribunal.
+- Souad Belazrak, juge au tribunal immobilier, juge rapporteur au dit tribunal.
+- Samir Hmaïed, juge au tribunal de première instance de Tunis, juge unique au dit tribunal.
+- Salem Balloumi, juge au tribunal de première instance de Tunis, juge du séquestre et de la liquidation au dit tribunal.
+- Yosra Hamdi, juge au tribunal de première instance de Tunis, juge du séquestre et de la liquidation au dit tribunal.
+- Mourad Boularès, substitut du procureur de la république près le tribunal de première instance de Bizerte, substitut du procureur de la république près le tribunal de première instance de Tunis.
+- Sonia Mahouachi, juge au tribunal de première instance de Monastir, juge au tribunal de première instance de Tunis.
+- Nour Chérif, juge au tribunal de première instance de Grombalia, juge au tribunal de première instance de Tunis.
+- Wejdene Bey, juge au tribunal de première instance de Grombalia, juge au tribunal de première instance de Tunis.
+- Wael Arfaoui, juge au tribunal de première instance de Zaghouan, juge au tribunal de première instance de Tunis.
+- Montassar Bellah Ben Fraj, juge au tribunal de première instance de Grombalia, juge au tribunal de première instance de Tunis.
+- Hassène Mezghanni, juge au tribunal de première instance de Grombalia, juge au tribunal de première instance de Tunis.
+- Souhaïla Ben Ahmed, juge au tribunal de première instance de Tunis, juge cantonal de Tunis.
+- Fethi Saâdi, juge cantonal de Makthar, juge cantonal de Tunis.
+- Naoufel El Batti, juge cantonal de Medjez El Bab, juge du registre du commerce au tribunal de première instance de Tunis 2.
+- Mohamed Wassef Jlaïel, juge au tribunal de première instance de Jendouba, substitut du procureur de la république près le tribunal de première instance de Tunis2.
+- Mohamed Abdelbaki Youssfi, juge au tribunal de première instance de la Manouba, substitut du procureur de la république près le tribunal de première instance de Tunis2.
+- Issam Yahiaoui, juge au tribunal de première instance de Tunis, juge cantonal de Tunis2 Ezzouhour.
+- Rabï Ackacha, juge au tribunal de première instance de Ben Arous, substitut du procureur de la république près le dit tribunal.
+- Walid Fatnassi, juge au tribunal de première instance de Grombalia, juge au tribunal de première instance de Ben Arous.
+- Imed Rezgui, juge au tribunal de première instance de l’Ariana, substitut du procureur de la république près le dit tribunal.
+- Salwa Slama, juge au tribunal de première instance de Tunis, juge du registre du commerce au tribunal de première instance de l’Ariana.
+- Sonia Jéridi, juge au tribunal de première instance de Grombalia, juge au tribunal de première instance de l’Ariana.
+- Ali Harrabi, juge au tribunal de première instance du Kef, juge au tribunal de première instance de l’Ariana.
+- Wael Ben Slimène, juge cantonal de Grombalia, juge de l’entreprise au tribunal de première instance de la Manouba.
+- Noureddine Jabnouni, juge au tribunal de première instance de Kébili, juge au tribunal de première instance de la Manouba.
+- Makram Makhlouf, juge au tribunal de première instance de Sfax, juge au tribunal de première instance de la Manouba.
+- Walid Meftah, juge au tribunal de première instance du Kef, juge au tribunal de première instance de la Manouba.
+- Sihem Essoussi, juge au tribunal de première instance de Sfax, juge au tribunal de première instance de la Manouba.
+- Kamel Safsafi, juge au tribunal de première instance de Grombalia, substitut du procureur de la république près le dit tribunal.
+- Amel Boughzala, juge au tribunal de première instance de Grombalia, juge du séquestre et de la liquidation au dit tribunal.
+- Anis Amari, juge au tribunal de première instance du Kef, juge au tribunal de première instance de Grombalia.
+- Karima Chlagou, juge au tribunal de première instance de Grombalia, juge cantonal de Grombalia.
+- Jamel Zemzmi, juge au tribunal de première instance de Gabès, juge de l’entreprise au tribunal de première instance de Zaghouan.
+- Wissem Ben Alij, juge au tribunal de première instance de Médenine, juge au tribunal de première instance de Zaghouan.
+- Aïcha Dkhil, juge au tribunal de première instance de Bizerte, juge du séquestre et de la liquidation au dit tribunal.
+- Walid Achbellah, juge au tribunal de première instance de Grombalia, juge au tribunal de première instance de Bizerte.
+- Inès Grami, juge au tribunal de première instance de Jendouba, juge au tribunal de première instance de Béjà.
+- Mahjoub Jebali, juge au tribunal de première instance de Béjà, juge cantonal de Médjez El Bab.
+- Adel Ben Larbi, juge au tribunal de première instance du Kef, juge unique au dit tribunal.
+- Abdelhkim Jaffali, juge cantonal de Sbiba, juge du registre du commerce au tribunal de première instance du Kef.
+- Zied Fridhi, juge au tribunal de première instance du Kef, juge de l’entreprise au dit tribunal.
+- Jamel Khachnaoui, juge au tribunal de première instance de Siliana, juge du registre du commerce au dit tribunal.
+- Ali Mnassri, juge du registre du commerce au tribunal de première instance de Siliana, juge cantonal de Siliana.
+- Kamel Guesmi, juge chargé de la fonction de juge de la sécurité sociale au tribunal de première instance de Siliana, juge cantonal du Krib.
+- Slah Saâsougui, juge au tribunal de première instance de Siliana, juge cantonal de Makthar.
+- Elhem Arfaoui, juge au tribunal de première instance de Jendouba, juge de la sécurité sociale au dit tribunal.
+- Lazhar Awamri, juge du registre du commerce au tribunal de première instance de l’Ariana, juge cantonal de Ghradimaou.
+- Taoufik Rzaïki, juge cantonal du Krib, juge cantonal de Tabarka.
+- Mohieddine M’hadhébi, juge unique au tribunal de première instance de Gafsa, substitut du procureur de la république près le tribunal de première instance de Kasserine.
+- Nidhal Ben Ali juge chargé de la fonction de substitut du procureur de la république près le tribunal de Kasserine, substitut du procureur de la république près le dit tribunal.
+- Néjib Ben Hammouda, juge au tribunal de première instance de l’Ariana, substitut du procureur de la république près le tribunal de Kasserine.
+- Kame S’mat, juge au tribunal de première instance de Kasserine, juge cantonal de Sbiba.
+- Mounira Krifa, substitut du procureur de la république près le tribunal de première instance de Kairouan, substitut du procureur de la république près le tribunal de première instance de Sousse.
+- Laïla Lakhal, juge au tribunal de première instance de Sousse, juge du séquestre et de la liquidation au dit tribunal.
+- Nizar Mejlissi, juge au tribunal de première instance de Monastir, juge cantonal de Msaken
+- Fadhila Khlifi, juge au tribunal de première instance de Sousse2, juge cantonal de Sousse2.
+- Mohamed Ataï, juge chargé de la fonction de substitut du procureur de la république près le tribunal de première instance Gafsa, substitut du procureur de la république près le tribunal de première instance de Kairouan.
+- Inès Maâli, juge du registre du commerce au tribunal de première instance de Mahdia, juge de la sécurité sociale au tribunal de première instance de Monastir.
+- Walid Souï, juge au tribunal de première instance de Monastir, juge unique au dit tribunal.
+- Haïthem Boubaker, juge au tribunal de première instance de Monastir, juge cantonal de Jammal.
+- Saïd Sfar, juge au tribunal de première instance de Monastir, juge de l’entreprise au tribunal de première instance de Mahdia.
+- Mohamed El Haddad, juge au tribunal de première instance de Mahdia, substitut du procureur de la république près le dit tribunal.
+- Saber Mahmoud, juge au tribunal de première instance de Mahdia, juge cantonal d’El Jem.
+- Hatem Ouerda, juge cantonal de Jbeniana, juge du séquestre et de la liquidation au tribunal de première instance de Sfax.
+- Jamel Boussoloaâ, juge au tribunal de première instance de Sfax, substitut du procureur de la république près le dit tribunal.
+- Noura Bouaouja, juge au tribunal de première instance de Sfax, substitut du procureur de la république près le dit tribunal.
+- Mohamed Ben Ltaëf, substitut du procureur de la république près le tribunal de première instance de Sfax, juge au dit tribunal.
+- Hatem Ben Jemaâ, substitut du procureur de la république près le tribunal de première instance de Sfax, juge au dit tribunal.
+- Youssef Rokbi, juge au tribunal de première instance de Sfax, juge cantonal de Jbenaiana.
+- Anissa Trichili, juge au tribunal de première instance de Sfax 2, juge du registre du commerce au dit tribunal.
+- Hajer Gouiaâ, juge au tribunal de première instance de Gabès, juge au tribunal de première instance de Sfax 2.
+- Mouldi Rabhi, substitut du procureur de la république près le tribunal de première instance de Gabès, juge de l’entreprise au dit tribunal.
+- Haïthem Yahiaoui, juge unique au tribunal de première instance de Medenine, juge cantonal de Gabès.
+- Mourad Magouri, juge au tribunal de première instance de Tataouine, juge de la sécurité sociale au tribunal de première instance de Kébili.
+- Kamel Bedhiaf, juge au tribunal de première instance de Gabès, juge unique au tribunal de première instance de Kébili.
+- Mhadheb Massaâdi, juge au tribunal de première instance de Souss2, juge au tribunal de première instance de Kébili.
+- Ali Trabelsi, juge au tribunal de première instance de Tozeur, juge unique au tribunal de première instance de Gafsa.
+- Kamel Kalthoum, juge cantonal de Gafsa, substitut du procureur de la république près le tribunal de première instance de Gafsa.
+- Choubeïla Zaâbani, juge au tribunal de première instance de Gafsa, juge du séquestre et de la liquidation au dit tribunal.
+- Soumaya Ben Malek, juge au tribunal de première instance de Sfax, juge au tribunal de première instance de Gafsa.
+- Mohamed Mongi Ghanmi, juge au tribunal de première instance de Gafsa, juge cantonal de Gafsa.
+- Imed Mastouri, juge de l’entreprise au tribunal de première instance de Gafsa, juge cantonal de Gafsa.
+- Taoufik Oun, juge au tribunal de première instance de Tozeur, juge de l’entreprise au dit tribunal.
+- Ameur Ellouz, juge au tribunal de première instance de Mahdia, juge au tribunal de première instance de Tozeur.
+- Mongi Mosbahi, juge au tribunal de première instance de Gabès, juge unique au tribunal de première instance de Sidi Bouzid.
+- Samia Jaziri, juge au tribunal de première instance de Medenine, juge unique au dit tribunal.
+- Mohamed Farhat Lanouar, substitut du procureur de la république près le tribunal de première instance de Tataouine, juge de l’entreprise au tribunal de première instance de Medenine.
+- Badï Hakim, juge au tribunal de première instance de l’Ariana, substitut du procureur de la république près le tribunal de première instance de Medenine.
+- Sami Bser, substitut du procureur de la république près le tribunal de première instance de Tunis, juge cantonal de Medenine.
+- Mohamed Bougarès, juge de l’entreprise au tribunal de première instance de Medenine, juge cantonal de Ben Guerdane.
+- Khaled Yamoun, substitut du procureur de la république près le tribunal de première instance de Medenine, juge cantonal de Zarzis.
+- Kamel Jatlaoui, juge au tribunal de première instance de Medenine, juge unique au tribunal de première instance de Tataouine.
+- Mohamed Ben Mahjoub, juge au tribunal de première instance de Sidi Bouzid, juge au tribunal de première instance de Tataouine.
+- Mosbah Jouili, juge au tribunal de première instance de Médenine, substitut du procureur de la république près le tribunal de première instance de Tataouine.
+A compter du 1er novembre 2009
+- Najoua El Guizani, juge au tribunal de première instance de Tunis, juge de la sécurité sociale au dit tribunal.
+- Sihem El Marzouki, juge au tribunal immobilier, juge au tribunal de première instance de Tunis.
+- Lassaâd El Béji, juge au tribunal de première instance de Tunis, juge unique au tribunal de première instance de l’Ariana.
+A compter du 1er décembre 2009
+- Raja Jaziri, juge au tribunal de première instance de Tunis, juge cantonal de Tunis.
+- Hala Ben Témime, juge au tribunal de première instance de Bizerte, juge au tribunal de première instance de Tunis.
+- Walid Ben Amara, juge au tribunal de première instance de Zaghouan, juge du registre du commerce au dit tribunal.
+Les auditeurs de justice
+Les auditeurs de justice titulaires du certificat de fin d’études de l’institut supérieur de la magistrature sont nommés aux postes ci-après à compter du 16 septembre 2009 :
+- Arbia Khammassi, juge au tribunal de première instance de Grombalia.
+- Malika Jamli, juge au tribunal de première instance de Monastir.
+- Salwa Aloui, juge au tribunal de première instance de Grombalia.
+- Ismahène Dallaï, juge au tribunal de première instance de Grombalia.
+- Houda Sassi, juge au tribunal de première instance de Grombalia.
+- Hanène Gueddas, juge au tribunal de première instance de Grombalia.
+- Wissal Dassi, juge au tribunal de première instance de Grombalia.
+- Ali Salmi, juge au tribunal de première instance de Sousse2.
+- Imène Maâouia, juge au tribunal de première instance de Grombalia.
+- Faten Derouiche, juge au tribunal de première instance de Grombalia.
+- Dorra Kéfi, juge au tribunal de première instance de Sousse 2.
+- Hela Bouraoui, juge au tribunal de première instance de Monastir.
+- Abdelkader Laâkili, juge au tribunal de première instance de Monastir.
+- Maryem Ellafi, juge au tribunal de première instance de Monastir.
+- Hajer Akkari, juge au tribunal de première instance de Siliana.
+- Mohamed Benhassen, juge au tribunal de première instance de Mahdia.
+- Rym El Hanchi, juge au tribunal de première instance de Monastir.
+- Amir Ennoumi, juge au tribunal de première instance de Monastir.
+- Ahlem Zouabi, juge au tribunal de première instance de Siliana.
+- Samah Sallami, juge au tribunal de première instance de Sfax.
+- Soufiène Belfajria, juge au tribunal de première instance de Sfax.
+- El Hédia Hamzaoui, juge au tribunal de première instance de Jendouba.
+- Wafa Ben Deïb, juge au tribunal de première instance de Mahdia.
+- Mohamed Anis Maâtoug, juge au tribunal de première instance de Mahdia.
+- Neïla Chebli, juge au tribunal de première instance de Jendouba.
+- Ali Abacha, juge au tribunal de première instance de Medenine.
+- Mohamed Barhoumi, juge au tribunal de première instance de Kairouan.
+- Asma Echbab, juge au tribunal immobilier.
+- Noureddine Saïdi, juge au tribunal de première instance du Kef.
+- Noura Dallaï, juge au tribunal de première instance de Mahdia.
+- Issam Khémiri, juge au tribunal de première instance de Jendouba.
+- Jihène H’maïed, juge au tribunal immobilier.
+- Samiha Chérif, juge au tribunal de première instance du Kef.
+- Abir M’hamdi, juge au tribunal de première instance de Mahdia.
+- Marouène Khélifa, juge au tribunal de première instance de Kairouan.
+- Saber Yahiaoui, juge au tribunal de première instance du Kef.
+- Manel Kahloun, juge au tribunal de première instance de Sfax.
+- Sami Baâzaoui, juge au tribunal de première instance de Sidi Bouzid.
+- Hayet Zbidi, juge au tribunal de première instance de Kasserine.
+- Tahar Mosbahi, juge au tribunal immobilier.
+- Mouna Jéridi, juge au tribunal de première instance du Kef.
+- Sihem El Yousfi, juge au tribunal de première instance de Gafsa.
+- Mehdi Machat, juge au tribunal immobilier.
+- Tarak Maknine, juge au tribunal immobilier.
+- Samiha Jémili, juge au tribunal immobilier.
+- Balkis Abdennadher, juge au tribunal immobilier.
+- Nesrine Soltani, juge au tribunal de première instance de Medenine.
+- Ayoub Daly, juge au tribunal de première instance de Gabès.
+- Lamia Mezni, juge au tribunal de première instance de Medenine.
+- Slim Khémiri, juge au tribunal de première instance de Médenine.
