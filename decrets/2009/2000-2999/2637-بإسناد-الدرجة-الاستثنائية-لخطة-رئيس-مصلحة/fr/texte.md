@@ -1,0 +1,2 @@
+Par décret n° 2009-2637 du 16 septembre 2009.
+La classe exceptionnelle à l’emploi de chef de service d’administration centrale est attribuée à madame Arbia Ben Amara, ingénieur en chef, chef de service des bâtiments, de l’équipement, du matériel et de la maintenance au centre d’imagerie par résonance magnétique de Tunis (établissement hospitalier de la catégorie «A» au ministère de la santé publique).
