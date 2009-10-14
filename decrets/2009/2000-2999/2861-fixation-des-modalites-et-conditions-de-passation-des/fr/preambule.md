@@ -1,0 +1,27 @@
+Décret n° 2009-2861 du 5 octobre 2009, portant fixation des modalités et conditions de passation des marches négociés de fournitures de biens et services avec les entreprises essaimées.
+
+Le Président de la République,
+
+Sur proposition du Premier ministre,
+
+Vu la loi n° 89-9 du 1er février 1989, relative aux participations, entreprises et établissements publics notamment les articles 18 à 22 et l’ensemble des textes qui l’ont modifiée ou complétée et notamment la loi n° 2006-36 du 12 juin 2006,
+
+Vu la loi n° 91-64 du 29 juillet 1991, relative à la concurrence et aux prix, ensemble des textes qui l’ont modifiée ou complétée, notamment la loi n° 2005-60 du 18 juillet 2005,
+
+Vu la loi n° 2005-56 du 18 juillet 2005, relative à l’essaimage des entreprises économiques,
+
+Vu la loi n° 2007-69 du 27 décembre 2007, relative à l’initiative économique,
+
+Vu le décret n° 69-400 du 7 novembre 1969, portant création du Premier ministère et fixant les attributions du Premier ministre,
+
+Vu le décret n° 2002-3158 du 17 décembre 2002, portant réglementation des marchés publics, tel que modifié par le décret n° 2003-1638 du 4 août 2003, le décret n° 2004-2551 du 2 novembre 2004, le décret n° 2006-2167 du 10 août 2006, le décret n° 2007-1329 du 4 juin 2007, le décret n° 2008-561 du 4 mars 2008, le décret n° 2008-2471 du 5 juillet 2008 et le décret n° 2008-3505 du 21 novembre 2008,
+
+Vu le décret n° 2008-562 du 4 mars 2008, portant fixation des modalités et conditions de passation des contrats de fournitures de biens et services avec les entreprises essaimées,
+
+Vu l’avis du ministre des finances,
+
+Vu l’avis du conseil de la concurrence,
+
+Vu l’avis du tribunal administratif.
+
+Décrète :
