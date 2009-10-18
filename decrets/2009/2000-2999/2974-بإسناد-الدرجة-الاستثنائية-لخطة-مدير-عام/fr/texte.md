@@ -1,0 +1,2 @@
+Par décret n° 2009-2974 du 5 octobre 2009.
+La classe exceptionnelle à l'emploi de directeur général d'administration centrale est attribuée à Monsieur Abid Tahar, conservateur général de bibliothèque et de documentation, chargé des fonctions de directeur général du centre national de formation et de recyclage des cadre de la jeunesse, des sports et de l'éducation physique au ministère de la jeunesse, des sports et de l'éducation physique.
