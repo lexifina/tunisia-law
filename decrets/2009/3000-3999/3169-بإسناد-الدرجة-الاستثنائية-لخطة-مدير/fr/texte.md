@@ -1,0 +1,2 @@
+Par décret n° 2009-3169 du 26 octobre 2009.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est attribuée à Madame Chahida Ben Fredj épouse Bouraoui, ingénieur en chef, directeur de la formation des cadres à la direction générale de la planification, de la coopération et de la formation des cadres au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
