@@ -1,0 +1,2 @@
+Par décret n° 2009-3231 du 30 octobre 2009.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale, est accordée à Monsieur Ismaïl El Gharbi, ingénieur général, chargé des fonctions de directeur des structures professionnelles à la direction générale du financement, des investissements et des organismes professionnels au ministère de l'agriculture et des ressources hydrauliques.
