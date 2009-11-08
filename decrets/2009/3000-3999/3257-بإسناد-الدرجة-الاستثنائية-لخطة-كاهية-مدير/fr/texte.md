@@ -1,0 +1,2 @@
+Par décret n° 2009-3257 du 30 octobre 2009.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale, est accordée à Monsieur Mohamed Fakhfakh, ingénieur général, chargé des fonctions de sous-directeur de l'eau potable en milieu rural à la direction de l'eau potable et de l'équipement rural relevant de la direction générale du génie rural et de l'exploitation des eaux au ministère de l'agriculture et des ressources hydrauliques.
