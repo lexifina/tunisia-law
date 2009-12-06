@@ -1,0 +1,2 @@
+Par décret n° 2009-3593 du 24 novembre 2009.
+La classe exceptionnelle à l’emploi de chef de service d’administration centrale est accordée à Madame Rezgui Douha épouse Djelassi, médecin inspecteur régional du travail, chargée des fonctions de chef de service du contrôle des soins donnés aux victimes des accidents du travail et des maladies professionnelles à la sous-direction de l’inspection médicale du travail à la direction de l’inspection médicale et de la sécurité au travail au ministère des affaires sociales, de la solidarité et des Tunisiens à l’étranger.
