@@ -1,0 +1,2 @@
+Par décret n° 2009-3617 du 2 décembre 2009.
+La classe exceptionnelle à l’emploi de directeur général d’administration centrale est accordée à Monsieur Abdellatif Ben Kilani, administrateur général, chargé des fonctions de chef de l’unité des affaires sociales, de la santé publique, de l’éducation, de la culture, de l’information, de la jeunesse, de l’équipement et des services à la chambre des conseillers.
