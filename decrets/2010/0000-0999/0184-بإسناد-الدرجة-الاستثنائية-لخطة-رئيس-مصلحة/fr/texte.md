@@ -1,0 +1,2 @@
+Par décret n° 2010-184 du 2 février 2010.
+La classe exceptionnelle à l'emploi de chef de service est attribuée à Monsieur Adel Menai, ingénieur en chef, chef de service du suivi et du contrôle des carrières et des unités de concassage et de criblage à la direction des carrières et des explosifs relevant de la direction générale des ponts et chaussées au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
