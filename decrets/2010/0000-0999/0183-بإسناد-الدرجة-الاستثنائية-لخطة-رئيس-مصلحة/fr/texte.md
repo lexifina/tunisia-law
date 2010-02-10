@@ -1,0 +1,2 @@
+Par décret n° 2010-183 du 2 février 2010.
+La classe exceptionnelle à l'emploi de chef de service est attribuée à Madame Nihel Guermit, ingénieur principal, chef de service des autorisations d'exploitation des carrières et des unités de concassage et de criblage à la direction des carrières et des explosifs relevant de la direction générale des ponts et chaussées au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
