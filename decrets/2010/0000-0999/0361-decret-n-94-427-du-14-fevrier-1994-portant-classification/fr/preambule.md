@@ -1,0 +1,21 @@
+Décret n° 2010-361 du 1er mars 2010, modifiant le décret n° 94-427 du 14 février 1994, portant classification des investissements et fixant les conditions et les modalités d’octroi des encouragements dans le secteur de l’agriculture et de la pêche.
+
+Le Président de la République,
+
+Sur proposition du ministre de l’agriculture, des ressources hydrauliques et de la pêche,
+
+Vu le code d’incitation aux investissements promulgué par la loi n° 93-120 du 27 décembre 1993, ensemble les textes qui l’ont modifié ou complété et notamment la loi n° 2009-71 du 21 décembre 2009,
+
+Vu le décret n° 94-427 du 14 février 1994, portant classification des investissements et fixant les conditions et les modalités d’octroi des encouragements dans le secteur de l’agriculture et de la pêche, ensemble les textes qui l’ont modifié ou complété et notamment le décret n° 2009-1274 du 20 avril 2009,
+
+Vu le décret n° 2001-419 du 13 février 2001, fixant les attributions du ministère de l’agriculture,
+
+Vu le décret n° 2001-420 du 13 février 2001, portant organisation du ministère de l’agriculture,
+
+Vu l’avis du ministre des finances,
+
+Vu l’avis du ministre du développement et de la coopération internationale,
+
+Vu l’avis du tribunal administratif.
+
+Décrète :
