@@ -1,0 +1,2 @@
+Par décret n° 2010-546 du 26 mars 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est accordée à Monsieur Zamouri Mohamed Ali, inspecteur central du travail, chargé des fonctions de chef de service des organisations professionnelles à la sous-direction de la promotion du dialogue social à la direction de la promotion du dialogue social à la direction générale de l'inspection du travail et de la conciliation au ministère des affaires sociales, de la solidarité et des Tunisiens à l'étranger.
