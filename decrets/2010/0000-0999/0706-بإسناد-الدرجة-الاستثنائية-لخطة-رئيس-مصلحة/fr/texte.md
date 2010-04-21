@@ -1,0 +1,2 @@
+Par décret n° 2010-706 du 13 avril 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Monsieur Farhat Arayedh, ingénieur des travaux, chef de service des moyens généraux, à la sous-direction des services communs au centre d'essais et des techniques de la construction relevant du ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
