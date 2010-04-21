@@ -1,0 +1,2 @@
+Par décret n° 2010-674 du 13 avril 2010.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à Monsieur Ezzeddine Jouini, administrateur conseiller, chargé des fonctions de sous-directeur des consultations et du contentieux, à la direction de la législation environnementale et des affaires juridiques, au ministère de l'environnement et du développement durable.
