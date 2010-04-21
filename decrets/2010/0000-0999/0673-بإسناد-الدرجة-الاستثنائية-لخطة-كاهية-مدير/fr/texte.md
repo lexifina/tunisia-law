@@ -1,0 +1,2 @@
+Par décret n° 2010-673 du 13 avril 2010.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à Madame Kaouthar Tlich épouse Aloui, conseiller des services publics, chargée des fonctions de sous-directeur de la législation, à la direction de la législation environnementale et des affaires juridiques, au ministère de l'environnement et du développement durable .
