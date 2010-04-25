@@ -1,0 +1,2 @@
+Par décret n° 2010-737 du 14 avril 2010.
+La classe exceptionnelle à l’emploi de directeur d’administration centrale est accordée à Monsieur Nejib Saâdi, ingénieur en chef, chargé des fonctions de directeur de l’aménagement et de la valorisation des ouvrages à la direction générale de l’aménagement et de la conservation des terres agricoles au ministère de l’agriculture, des ressources hydrauliques et de la pêche.
