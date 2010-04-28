@@ -1,0 +1,2 @@
+Par décret n° 2010-796 du 20 avril 2010.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est attribuée à Madame Dalenda Ben Hassen épouse Boussaffa, administrateur conseiller, directeur de la planification et de la prévision budgétaire à la direction générale de la planification, de la coopération et de la formation des cadres au ministère de l'équipement, de l 'habitat et de l'aménagement du territoire.
