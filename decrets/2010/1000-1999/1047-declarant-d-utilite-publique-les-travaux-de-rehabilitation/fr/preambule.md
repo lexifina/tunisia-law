@@ -1,0 +1,17 @@
+Décret n° 2010-1047 du 10 mai 2010, déclarant d'utilité publique les travaux de réhabilitation de la zone industrielle de Monastir.
+
+Le Président de la République,
+
+Sur proposition du ministre de l'industrie et de la technologie,
+
+Vu la loi n° 94-16 du 31 janvier 1994, relative à l'aménagement et à la maintenance des zones industrielles et notamment son article 11,
+
+Vu le décret n° 94-1635 du 1er août 1994, portant organisation des groupements de maintenance et de gestion dans les zones industrielles et mode de leur constitution et leur gestion,
+
+Vu le décret n° 94-2000 du 26 septembre 1994, portant statuts-types des groupements de maintenance et de gestion des zones industrielles,
+
+Vu l'avis du ministre de l'intérieur et du développement local, du ministre du développement et de la coopération internationale, du ministre des finances, du ministre de l'agriculture, des ressources hydrauliques et de la pêche, du ministre de l'équipement, de l'habitat et de l'aménagement du territoire et du ministre de l'environnement et du développement durable,
+
+Vu l'avis du tribunal administratif.
+
+Décrète :
