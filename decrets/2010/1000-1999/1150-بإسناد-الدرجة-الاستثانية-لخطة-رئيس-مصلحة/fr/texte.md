@@ -1,0 +1,2 @@
+Par décret n° 2010-1150 du 21 mai 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Monsieur Amir Ghorbel, conseiller des services publics, chargé des fonctions de chef service des publications à la direction générale de la planification, de la coopération et de la formation des cadres au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
