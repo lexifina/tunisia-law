@@ -1,0 +1,2 @@
+Par décret n° 2010-1147 du 20 mai 2010.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est attribuée à Monsieur Hatem Ichaouia, conseiller des services publics, sous-directeur de la formation des cadres à la direction générale de la planification, de la coopération et de la formation des cadres au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
