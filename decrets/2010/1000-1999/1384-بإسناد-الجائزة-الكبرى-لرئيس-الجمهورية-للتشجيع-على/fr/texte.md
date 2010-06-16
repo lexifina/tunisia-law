@@ -1,0 +1,5 @@
+Par décret n° 2010-1384 du 7 juin 2010.
+Le grand prix du Président de la République pour l'encouragement à l'utilisation rationnelle de l'énergie et à la promotion des énergies renouvelables pour l'année 2009 est attribué conformément aux dispositions du décret n° 2002-819 du 17 avril 2002 comme suit :
+- Pour le premier prix dont la valeur est de 15.000 dinars : il est attribué à Madame Cyrine Ben Ali épouse Mabrouk pour la société « PLANET IMMO » en considération des efforts accomplis dans le domaine de l'audit énergétique sur plan,
+- Pour le deuxième prix dont la valeur est de 10.000 dinars : il est attribué à Monsieur Amine Takia pour la « Briqueterie Kalaa Sghira » en considération des efforts accomplis pour la contribution à l'effort national pour la maîtrise de l'énergie dans le secteur industriel,
+- Pour le troisième prix dont la valeur est de 5.000 dinars : il est attribué à Monsieur Mohamed Ben Amor pour « le Groupe Abou Walid » en considération des efforts accomplis pour la contribution à l'effort national pour la maîtrise de l'énergie dans le secteur industriel.
