@@ -1,0 +1,2 @@
+Par décret n° 2010-1414 du 10 juin 2010.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est attribuée à Monsieur Bouguerra Habib, ingénieur principal, chargé des fonctions de sous-directeur du matériel à la direction des ressources humaines et du matériel à la direction générale des services communs au ministère de la jeunesse, des sports et de l'éducation physique.
