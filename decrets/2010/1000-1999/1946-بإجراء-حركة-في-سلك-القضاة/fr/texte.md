@@ -1,0 +1,473 @@
+Par décret n° 2010-1946 du 14 août 2010.
+Les magistrats dont les noms suivent sont nommés aux postes ci-après :
+Troisième grade
+A compter du 17 septembre 2009
+Monsieur Ridha Bouali, Conseiller à la Cour de Cassation, Président de Chambre d'appel au Tribunal Immobilier.
+A compter du 16 septembre 2010
+Mesdames et Messieurs :
+- Mohamed Salah Ben Hassine, Avocat Général Adjoint du Procureur Général Directeur des Services Judiciaires, Avocat Général Conseiller prés le Ministre de la Justice et des Droits de l'Homme.
+- Najah Mehadheb, Avocat Général des affaires Civiles, Avocat Général Adjoint du Procureur Général Directeur des Services Judiciaires.
+- Salah Bourgou, Avocat Général à la direction des Services Judiciaires, Avocat Général des affaires Civiles au ministère de la justice et des droits de l'Homme.
+- Ahmed El Hafi, Conseiller à la Cour de Cassation, Avocat Général à la direction des Services Judiciaires.
+- Lassaâd Chennoufi, Inspecteur adjoint au Ministère de la Justice et des Droits de l'Homme, Inspecteur au Ministère de la Justice et des Droits de l'Homme.
+- Imed Dèrouiche, Conseiller à la Cour de Cassation, Chef de Cellule au Centre des Etudes Juridiques et Judiciaires.
+- Jaleleddine Mahbouli, Premier président de la Cour d'Appel de Sfax, Président de Chambre à la Cour de Cassation.
+- Nbiha El Kéfi, Président de Chambre à la Cour d'Appel de Tunis, Président de Chambre à la Cour de Cassation.
+- Mohamed Ben Salem, Président de Chambre à la Cour d'Appel du Kef, Président de Chambre à la Cour de Cassation.
+- Abdellatif El Hanafi, Président de la Chambre Criminelle au Tribunal de 1ère Instance de Grombalia, président de chambre à la cour de cassation.
+- Taha Lamine Bargaoui, Inspecteur au Ministère de la Justice et des Droits de l'Homme, Président de Chambre à la Cour de Cassation.
+- Abdessalem Dammak, Conseiller à la Cour d'appel de Sfax, Conseiller à la Cour de Cassation.
+- Taoufik Jeridi, Conseiller à la Cour d'appel de Bizerte, Conseiller à la Cour de Cassation.
+- Rim Monia Bahri, Conseiller à la Cour d'appel de Monastir, Conseiller à la Cour de Cassation.
+- Moufida Chaouali, Conseiller à la Cour d'appel de Tunis, Conseiller à la Cour de Cassation.
+- Mohamed Salah Mahmoud, Conseiller à la Cour d'appel de Nabeul, Conseiller à la Cour de Cassation.
+- Najla Baklouti, Conseiller à la Cour d'appel de Sfax, Conseiller à la Cour de Cassation.
+- Rim Neffati, Vice Président au Tribunal de 1ère Instance de Tunis, Conseiller à la Cour de Cassation.
+- Saïda Chebili, Vice Président au Tribunal de 1ère Instance de Sousse 2, Conseiller à la Cour de Cassation.
+- Naji Souissi, Juge des enfants au Tribunal de 1ère Instance de Mahdia, Conseiller à la Cour de Cassation.
+- Adel Bousoffara, Substitut du procureur général prés la cour d'Appel de Tunis, Conseiller à la Cour de Cassation.
+- Aïda Zaghdoudi, Vice Président de Tribunal Immobilier, Conseiller à la Cour de Cassation.
+- Riadh El Mouhli, Vice Président de Tribunal Immobilier, Conseiller à la Cour de Cassation.
+- Wajdi Hedhili, Vice Président de Tribunal Immobilier, Conseiller à la Cour de Cassation.
+- Noura Soudani, Vice Président au Tribunal de 1ère Instance de Tunis, Conseiller à la Cour de Cassation.
+- Najoua Boulila, Vice Président au Tribunal de 1ère Instance de Tunis, Conseiller à la Cour de Cassation.
+- Saloua Ezzine, Juge de la Famille au Tribunal de 1ère Instance de Tunis, Conseiller à la Cour de Cassation.
+- Raoudha Oubich, Vice Président au Tribunal de 1ère Instance de Ben Arous, Conseiller à la Cour de Cassation.
+- Marouane Hattab, Juge d'instruction au Tribunal de 1ère instance de Sousse, Conseiller à la Cour de Cassation.
+- Mondher Ben Salah, Premier Substitut du procureur de la République prés le tribunal de 1ère instance de Tunis 2, Conseiller à la Cour de Cassation.
+- Hayet Basli, Vice Président au Tribunal de 1ère Instance de Bizerte, Conseiller à la Cour de Cassation.
+- Neïla Ben Abdallah, Juge des enfants au Tribunal de 1ère Instance de Sfax, Conseiller à la Cour de Cassation.
+- Sarra Ayari, Vice Président au Tribunal de 1ère Instance de Tunis, Avocat Général à la Cour de Cassation.
+- Neila Kardous, Vice Président au Tribunal de 1ère Instance de Manouba, Avocat Général à la Cour de Cassation.
+- Adel El Ghali, Substitut du procureur général prés la cour d'Appel de Sousse, Avocat Général à la Cour de Cassation.
+- Fathi Yahiaoui, Substitut du procureur général prés la cour d'Appel de Tunis, Avocat Général à la Cour de Cassation.
+- Moncef Bouzrara, Conseiller de la chambre Criminelle à la Cour d'appel de Nabeul, Avocat Général à la Cour de Cassation.
+- Monia Ben Ali, Premier Substitut du procureur de la République prés le tribunal de 1ère instance de Sousse 2, Avocat Général à la Cour de Cassation.
+- Brahim Mejri, Président de la chambre criminelle à la Cour d'Appel de Sousse, Président de la chambre criminelle à la Cour d'Appel de Tunis.
+- Samir El Béji, Vice Premier président de la Cour d'Appel de Nabeul, Président de Chambre à la Cour d'Appel de Tunis.
+- Mongia Jebali, Conseiller à la Cour de Cassation, Président de Chambre à la Cour d'Appel de Tunis.
+- Ezzidine Bouzrara, Avocat Général à la Cour de Cassation, Président de Chambre à la Cour d'Appel de Tunis.
+- Abdelmajid Ben Amara, Substitut du procureur général prés la cour d'Appel de Tunis, Conseiller de la chambre Criminelle à la Cour d'appel de Tunis.
+- Mokhtar Meddeb, Juge d'instruction au Tribunal de 1ère instance de Tunis, Conseiller de la chambre Criminelle à la Cour d'appel de Tunis.
+- Mounir Hambli, Vice Président au Tribunal de 1ère Instance de Tunis 2, Conseiller de la chambre Criminelle à la Cour d'appel de Tunis.
+- Mongi Gassem, Conseiller à la Cour d'appel de Tunis, Conseiller de la chambre Criminelle à la Cour d'appel de Tunis.
+- Faïçal Bejaoui, Substitut du procureur général prés la cour d'Appel de Tunis, Conseiller de la chambre Criminelle à la Cour d'appel de Tunis.
+- Jalel Chérif, Juge de la Famille au Tribunal de 1ère Instance de Zaghouan, Conseiller de la chambre Criminelle à la Cour d'appel de Tunis.
+- Mejid Chouchane, Premier Juge d'Instruction au Tribunal de 1ère Instance de Tunis, Président de la Chambre Criminelle au Tribunal de 1ère Instance de Tunis.
+- Mohamed Barchouchi, Président de Chambre à la Cour d'appel de Gafsa, Premier Juge d'Instruction au Tribunal de 1ère Instance de Tunis.
+- Mohamed Bennour, Président de Chambre à la Cour d'appel de Bizerte, Président de la Chambre Criminelle à la Cour d'Appel de Nabeul.
+- Mondher Chtioui, Président de Chambre à la Cour d'appel de Nabeul, Vice - Premier Président de la Cour d'Appel de Nabeul.
+- Souraya El Jazi, Conseiller à la Cour de Cassation, Président de Chambre à la Cour d'appel de Nabeul.
+- Wafa Besbes, Président de Chambre à la Cour d'appel de Sfax, Président de Chambre à la Cour d'appel de Nabeul.
+- Abdelbaki Ben Ayéd, Conseiller à la Cour de Cassation, Président de Chambre à la Cour d'appel de Nabeul.
+- Hayet Jenhaoui, Conseiller à la Cour d'appel de Tunis, Conseiller de la chambre Criminelle à la Cour d'appel de Nabeul.
+- Hassen Fethi Ben Salah, Conseiller à la Cour de Cassation, Président de la chambre Criminelle au Tribunal de 1ère Instance de Grombalia.
+- Boubaker Jeridi, Vice Président au Tribunal de 1ère Instance de Ben Arous, Premier Juge d'Instruction au Tribunal de 1ère Instance de Zaghouan.
+- Akram M'nakbi, Premier Juge d'Instruction au Tribunal de 1ère Instance de Bizerte, Président de Chambre à la Cour d'appel de Bizerte.
+- Thouraya Kabous, Conseiller à la Chambre Criminelle à la Cour d'appel de Tunis, Conseiller de la Chambre Criminelle à la Cour d'appel de Bizerte.
+- Mohsen Dhaouadi, Conseiller à la Cour de Cassation, Président de la Chambre Criminelle au Tribunal de 1ère Instance de Bizerte.
+- Mabrouk Rached, Avocat Général Prés la Cour de Cassation, Premier Juge d'Instruction au Tribunal de 1ère Instance de Bizerte.
+- Mohamed Nejib Gharbi, Conseiller de la Chambre Criminelle à la Cour d'appel de Bizerte, Premier Juge d'Instruction au Tribunal de 1ère Instance de Béja.
+- Belgacem Ben Saïd, Président de la Chambre Criminelle à la Cour d'Appel du Kef, Procureur Général près la Cour d'appel du Kef.
+- Taoufik Saïdi, Juge de Troisième Grade, Président de la Chambre Criminelle à la Cour d'Appel du Kef.
+- Abderrazak Ben M'na, Président de la Chambre Criminelle au Tribunal de 1ère Instance de Tunis, Président de Chambre à la Cour d'Appel du Kef.
+- Mohamed Nejib Ben Amara, Conseiller de la Chambre Criminelle à la Cour d'Appel du Kef, Président de Chambre à la Cour d'Appel du Kef.
+- Mounir Ferchichi, Premier Juge d'Instruction au Tribunal de 1ère Instance de Mednine, Président de Chambre à la Cour d'Appel du Kef.
+- Mohamed Attafi, Juge de Deuxième Grade au Tribunal de 1ère Instance de Béja, Conseiller de la Chambre Criminelle à la Cour d'Appel du Kef.
+- Mongi Ajari, Vice Président au Tribunal de 1ère Instance de Sousse, Premier Juge d'Instruction au Tribunal de 1ère Instance de Siliana.
+- Noureddine Ayèd, Président de Chambre à la Cour de Cassation, Procureur Général près la Cour d'appel de Sousse.
+- Khaled Rezem, Président de la Chambre Criminelle à la Cour d'Appel de Nabeul, Président de la Chambre Criminelle à la Cour d'Appel de Sousse.
+- Mokhtar Missaoui, Conseiller de la Chambre Criminelle à la Cour d'Appel de Sousse, Président de Chambre à la Cour d'Appel de Sousse.
+- Alya El Karoui, Conseiller de la Cour d'Appel de Sousse, Conseiller à la Chambre Criminelle à la Cour d'Appel de Sousse.
+- Hassen Mebarek, Procureur général à la Cour d'Appel du Kef, Procureur général à la Cour d'Appel de Monastir.
+- Neila M'dhaffar, Vice Premier Président de la Cour d'Appel de Sfax, Premier Président de la Cour d'Appel de Sfax.
+- Hafedh Mehiri, Président de Chambre à la Cour d'Appel de Sfax, Vice Premier Président de la Cour d'Appel de Sfax.
+- Mohamed Abid, Président de Chambre à la Cour d'Appel de Mednine, Président de Chambre à la Cour d'Appel de Sfax.
+- Ali Sallami, Avocat Général à la Cour de Cassation, Président de Chambre à la Cour d'Appel de Sfax.
+- Fraj Bizid, Conseiller à la Cour de Cassation, Président de Chambre à la Cour d'Appel de Sfax.
+- Rached Kaâbi, Juge des enfants au Tribunal de 1ère Instance de Monastir, Président de Chambre à la Cour d'Appel de Sfax.
+- Habib Elleuch, Président de Chambre à la Cour d'Appel de Gafsa, Président de la Chambre Criminelle à la Cour d'Appel de Gafsa.
+- Kamel Mustapha Allani, Conseiller à la Cour de Cassation, Président de Chambre à la Cour d'Appel de Gafsa.
+- Ahmed Mansour, Conseiller à la Cour de Cassation, Président de Chambre à la Cour d'Appel de Gafsa.
+- Abdelmajid Bouriga, Juge d'Instruction au Tribunal de 1ère Instance de Sousse 2, Président de la Chambre Criminelle de 1ère Instance de Gafsa.
+- Habib Gargouri, Président de la Chambre Criminelle de 1ère Instance de Gafsa, Premier Juge d'Instruction au Tribunal de 1ère Instance de Sidi Bouzid.
+- Mohamed Triki, Conseiller à la cour de Cassation, Président de Chambre à la Cour d'Appel de Mednine.
+- Hatem Ben Ajjel, Conseiller à la cour de Cassation, Premier Juge d'Instruction au Tribunal de 1ère Instance de Mednine.
+Deuxième grade
+A compter du 2 Novembre 2009
+Mesdames et Messieurs :
+- Raja Belhaj Ali, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance du Kef, Conseiller à la Cour d'Appel de Mednine.
+- Monsieur Sami Heni, Conseiller à la Cour d'Appel de Mednine, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance du Kef.
+A compter du 16 septembre 2010
+Mesdames et Messieurs :
+- Brahim Ben Ammar, Juge Cantonal de Hammam Lif, Inspecteur adjoint au Ministère de la Justice et des Droits de l'Homme.
+- Hatem Ben Ameur, Juge rapporteur au Tribunal Immobilier, Vice Président au Tribunal Immobilier.
+- Othman Mabrouki, Juge rapporteur au Tribunal Immobilier, Vice Président au Tribunal Immobilier.
+- Riadh Ben Halima, Juge rapporteur au Tribunal Immobilier, Vice Président au Tribunal Immobilier.
+- Naceur Aribi, Juge rapporteur au Tribunal Immobilier, Vice Président au Tribunal Immobilier.
+- Noureddine Ben Amor, Juge rapporteur au Tribunal Immobilier, Vice Président au Tribunal Immobilier.
+- Karim Marzouki, Juge rapporteur au Tribunal Immobilier, Vice Président au Tribunal Immobilier.
+- Kaouther Chérif, Juge rapporteur au Tribunal Immobilier, Juge de deuxième de garde au Tribunal Immobilier.
+- Nabil Abidi, Juge rapporteur au Tribunal Immobilier, Juge de deuxième de garde au Tribunal Immobilier.
+- Mabrouk Boudaya, Conseiller à la Cour d'Appel de Mednine, Conseiller à la Cour d'Appel de Tunis.
+- Thouraya Dahech, Conseiller à la Cour d'Appel de Nabeul, Conseiller à la Cour d'Appel de Tunis.
+- Radhia Montassar, Conseiller à la Cour d'Appel de Bizerte, Conseiller à la Cour d'Appel de Tunis.
+- Sihem Chahed, Conseiller à la Cour d'Appel de Nabeul, Conseiller à la Cour d'Appel de Tunis.
+- Najiba Zaïre, Conseiller à la Cour d'Appel de Bizerte, Conseiller à la Cour d'Appel de Tunis.
+- Faouzia Sliti, Conseiller à la Cour d'Appel de Bizerte, Conseiller à la Cour d'Appel de Tunis.
+- Raoudha Sammoudi, Juge Chercheur au centre des Etudes Juridiques et Judiciaires, Conseiller à la Cour d'Appel de Tunis.
+- Inès Maâtar, Juge de l'entreprise au Tribunal de 1ère Instance de Tunis, Conseiller à la Cour d'Appel de Tunis.
+- Nabil Belhassen, Juge Unique au Tribunal de 1ère Instance de Tunis, Conseiller à la Cour d'Appel de Tunis.
+- Slaheddine Khedhiri, Juge Cantonal de l'Ariana, Conseiller à la Cour d'Appel de Tunis.
+- Chafika Hajlaoui, Juge de l'entreprise au Tribunal de 1ère Instance de Ben Arous, Conseiller à la Cour d'Appel de Tunis.
+- Samia Ben Hammadi, Juge de la Sécurité Sociale au Tribunal de 1ère Instance de Ben Arous, Conseiller à la Cour d'Appel de Tunis.
+- Mohamed Yammen, Juge au Tribunal de 1ère Instance de Tunis 2, Conseiller à la Cour d'Appel de Tunis.
+- Amel Abbassi, Juge au Tribunal de 1ère Instance de Tunis, Conseiller à la Cour d'Appel de Tunis.
+- Ourida Gharbi, Juge Cantonal de Tunis, Conseiller à la Cour d'Appel de Tunis.
+- Samira Karmani, Juge Cantonal de Tunis, Conseiller à la Cour d'Appel de Tunis.
+- Nedra Ben Salem, Juge Cantonal de Tunis, Conseiller à la Cour d'Appel de Tunis.
+- Hassen Haj Abdallah, Juge Cantonal de Tébourba, Conseiller à la Cour d'Appel de Tunis.
+- Abderrazak Bahouri, Conseiller à la Cour d'Appel du Kef, Substitut du Procureur général prés la Cour d'Appel de Tunis.
+- Abderrahmen Ben Hadj Jalloul, Substitut du Procureur de la République prés le Tribunal de 1ère Instance de Tunis 2, Substitut du Procureur général prés la Cour d'Appel de Tunis.
+- Imed Ben Abdelmajid Rezgui, Juge des enfants au Tribunal de 1ère Instance de Jendouba, Substitut du Procureur général prés la Cour d'Appel de Tunis.
+- Abderrazak Hanini, Substitut du Procureur de la République prés le Tribunal de 1ère Instance de Manouba, Substitut du Procureur général prés la Cour d'Appel de Tunis.
+- Zouhaïer Hosni, Conseiller à la Cour d'Appel du Kef, Substitut du Procureur général prés la Cour d'Appel de Tunis.
+- Lotfi El Ouakaâ, Juge Cantonal de Béja, Substitut du Procureur général prés la Cour d'Appel de Tunis.
+- Imed Ben Taleb Ali, Juge Cantonal de Bardo, Substitut du Procureur général prés la Cour d'Appel de Tunis.
+- Sami Chaïeb, Juge Cantonal de Ben Arous, Substitut du Procureur général prés la Cour d'Appel de Tunis.
+- Abdelaziz Dhehibi, Juge d'instruction au Tribunal de 1ère Instance de Grombalia, Juge d'instruction au Tribunal de 1ère Instance de Tunis.
+- Sonia Dabbabi, Conseiller à la Cour d'Appel de Tunis, Juge de la famille au Tribunal de 1ère Instance de Tunis.
+- Ridha Oueslati, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance de Tunis, Vice Président au Tribunal de 1ère Instance de Tunis.
+- Karim Mehdi, Juge de la famille au Tribunal de 1ère Instance de Tunis 2, Vice Président au Tribunal de 1ère Instance de Tunis.
+- Meriem Baccouche, Conseiller à la Cour d'Appel de Tunis, Vice Président au Tribunal de 1ère Instance de Tunis.
+- Naceur Helali, Conseiller à la Cour d'Appel de Tunis, Vice Président au Tribunal de 1ère Instance de Tunis.
+- Lotfi Souissi, Juge Unique au Tribunal de 1ère Instance de Tunis 2, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance de Tunis.
+- Saloua Temimi, Juge au Tribunal de 1ère Instance de Tunis, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance de Tunis.
+- Moez Ben Fraj, Juge du registre du commerce au Tribunal de 1ère Instance de Tunis, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance de Tunis.
+- Amel Achour, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance de Grombalia, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance de Tunis.
+- Leila Ezzine, Conseiller à la Cour d'Appel de Tunis, Juge de la famille au Tribunal de 1ère Instance de Tunis 2.
+- Mohamed Salah Sebri, Substitut du Procureur général prés la Cour d'Appel de Tunis, Vice Président au Tribunal de 1ère Instance de Tunis 2.
+- Hédi Mechaâb, Substitut du Procureur général prés la Cour d'Appel de Tunis, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Tunis 2.
+- Rached Essebai, Substitut du Procureur général prés la Cour d'Appel de Tunis, Vice Président au Tribunal de 1ère Instance de Ben Arous.
+- Tahar Laâbidi, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance de Tunis, Vice Président au Tribunal de 1ère Instance de Ben Arous.
+- Yamina Ghanem, Conseiller à la Cour d'Appel de Tunis, Vice Président au Tribunal de 1ère Instance de Manouba.
+- Moez Boughezala, Conseiller à la Cour d'Appel de Sfax, Conseiller à la Cour d'Appel de Nabeul.
+- Adel Drissi, Conseiller à la Cour d'Appel de Tunis, Conseiller à la Cour d'Appel de Nabeul.
+- Moufida Meddaghi, Juge rapporteur au Tribunal Immobilier, Conseiller à la Cour d'Appel de Nabeul.
+- Latifa Hadhiri, Juge au Tribunal de 1ère Instance de Ben Arous, Conseiller à la Cour d'Appel de Nabeul.
+- Abdelkrim Maktouf, conseiller à la Cour d'Appel de Sfax, Conseiller à la Cour d'Appel de Nabeul.
+- Mohamed Laâfif Jaïdi, Juge Cantonal d'Ennfidha, Conseiller à la Cour d'Appel de Nabeul.
+- Fakher Baraket, Juge Cantonal de Menzel Bouzelfa, Conseiller à la Cour d'Appel de Nabeul.
+- Ali Bahri, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Grombalia, Conseiller de la Chambre Criminelle au Tribunal de 1ère Instance de Grombalia.
+- Chokri Tej, Conseiller à la Cour d'appel de Nabeul, Juge d'instruction au Tribunal de 1ère Instance de Grombalia.
+- Slaheddine Ben Hmidane, Juge d'instruction au Tribunal de 1ère Instance de Zaghouan, Juge de la famille au Tribunal de 1ère Instance de Zaghouan.
+- Nizar Echouk, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Tunis, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Zaghouan.
+- Salha Nahali, Conseiller à la Cour d'appel du Kef, Substitut du Procureur général prés la Cour d'Appel de Bizerte.
+- Issa Sassi, Conseiller à la Cour d'appel de Sfax, Conseiller à la Cour d'appel de Bizerte.
+- Fathi Ben Hassen, Conseiller à la Cour d'appel de Sfax, Conseiller à la Cour d'appel de Bizerte.
+- Sami Ben Houidi, Conseiller à la Cour d'appel du Kef, Conseiller à la Cour d'appel de Bizerte.
+- Mohsen Dali, Juge de deuxième grade au Tribunal de 1ère Instance de Kairouan, Conseiller à la Cour d'appel de Bizerte.
+- Nabiha Laâouini, Juge de l'entreprise au Tribunal de 1ère Instance de Bizerte, Conseiller à la Cour d'appel de Bizerte.
+- Ihtimem Ezzehiri, Conseiller à la Cour d'appel du Kef, Conseiller à la Cour d'appel de Bizerte.
+- Hassene Guizani, Juge de deuxième grade au Tribunal de 1ère Instance de Bizerte, Vice Président au Tribunal de 1ère Instance de Bizerte.
+- Anis Dhifallah, Conseiller à la Cour d'appel de Bizerte, Juge d'application des peines au Tribunal de 1ère Instance de Bizerte.
+- Adnane Matoussi, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Béja, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Béja.
+- Mokhtar Laâouej, Juge de deuxième grade au Tribunal de 1ère Instance de Kasserine, Juge d'application des peines au Tribunal de 1ère Instance de Béja.
+- Sami Chebbi, Conseiller à la Cour d'appel de Tunis, Conseiller à la Cour d'appel du Kef.
+- Hassen El Habib, Juge au Tribunal de 1ère Instance de Jendouba, Conseiller à la Cour d'appel du Kef.
+- Chedly Rahmani, Juge de la sécurité Sociale au Tribunal de 1ère Instance de Béja, Conseiller à la Cour d'appel du Kef.
+- Habib Torkhani, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Tunis, Conseiller à la Cour d'appel du Kef.
+- Abderrazak Alaoui, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Jendouba, Conseiller à la Cour d'appel du Kef.
+- Imed Bessassi, Juge Cantonal de Bou Salem, Conseiller à la Cour d'appel du Kef.
+- Kamel Béjaoui, Juge Cantonal de Nefza, Conseiller à la Cour d'appel du Kef.
+- Mounir Debichi, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Siliana, Juge d'instruction au Tribunal de 1ère Instance de Siliana.
+- Farouk Hfasni, Juge Cantonal de Tedjerouine, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Siliana.
+- Balgacem Kaâouen, Juge du registre de commerce au Tribunal de 1ère Instance de Jendouba, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Jendouba.
+- Mounir Hafsi, Conseiller à la Cour d'appel de Gafsa, Juge des enfants au Tribunal de 1ère Instance de Jendouba.
+- Mohamed Lassaâd Rabii, Juge Cantonal de Feriana, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Kasserine.
+- Brahim Hermassi, Juge de la sécurité sociale au Tribunal de 1ère Instance de Kasserine, Juge d'application des peines au Tribunal de 1ère Instance de Kasserine.
+- Mohamed Raouf Youssefi, Juge du registre de commerce au Tribunal de 1ère Instance de Sousse 2, Conseiller à la Cour d'appel de Sousse.
+- Sonia Foughali, Conseiller à la Cour d'appel de Nabeul, Conseiller à la Cour d'appel de Sousse.
+- Chokri Faouari, Coseiller à la Cour d'appel de Tunis, Conseiller à la Cour d'appel de Sousse.
+- Hosni Ghedira, Conseiller à la Chambre Criminelle au Tribunal de 1ère Instance de Sfax, Conseiller à la Cour d'appel de Sousse.
+- Mohamed Chakroun, Conseiller à la Chambre Criminelle au Tribunal de 1ère Instance de Gafsa, Conseiller à la Cour d'appel de Sousse.
+- Najoua Razgallah, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sousse2, Conseiller à la Cour d'appel de Sousse.
+- Hédi Khesib, Juge de la famille au Tribunal de 1ère Instance de Kairouan, Substitut du Procureur général prés la Cour d'Appel de Sousse.
+- Lotfi Bedoui, Vice Président au Tribunal de 1ère Instance de Kairouan, Vice Président au Tribunal de 1ère Instance de Sousse.
+- Ridha Baâzoui, Conseiller à la Cour d'appel de Sousse, Juge d'instruction au Tribunal de 1ère Instance de Sousse.
+- Fethi Ouni, Conseiller à la Cour d'appel de Sfax, Conseiller de la Cour Criminelle au Tribunal de 1ère Instance de Sousse.
+- Boutheïna Touil, Juge Cantonal de Sousse, Conseiller de la Cour Criminelle au Tribunal de 1ère Instance de Sousse.
+- Malika Bakir, Conseiller à la Cour d'appel de Sousse, Vice Président au Tribunal de 1ère Instance de Sousse 2.
+- Faiçal Marzouki, Conseiller à la Cour d'appel de Sousse, Juge d'instruction au Tribunal de 1ère Instance de Sousse 2.
+- Abidi Makhtoumi, Juge d'instruction au Tribunal de 1ère Instance de Siliana, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sousse2.
+- Ammar Aouissaoui, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Sousse, Vice Président au Tribunal de 1ère Instance de Kairouan.
+- Mourad Guemiza, Vice Président au Tribunal de 1ère Instance de Sidi Bouzid, Juge de la famille au Tribunal de 1ère Instance de Kairouan.
+- Mahmoud Hamila, Conseiller à la Cour d'appel de Sousse, Juge d'instruction au Tribunal de 1ère Instance de Kairouan.
+- Fadhel Chaher, Juge Cantonal de Sbikha, Juge d'application des peines au Tribunal de 1ère Instance de Kairouan.
+- Samia Guetari, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Sfax, Conseiller à la Cour d'appel de Monastir.
+- Salah Chouaièb, Vice Président de Tribunal Immobilier, Conseiller à la Cour d'appel de Monastir.
+- Hédi Kenani, Substitut du Procureur général prés la Cour d'Appel de Bizerte, Conseiller à la Cour d'appel de Monastir.
+- Jamel M'chita, Conseiller à la Cour d'appel de Sfax, Conseiller à la Cour d'appel de Monastir.
+- Faouzi Saïdi, Conseiller à la Cour d'appel de Monastir, Juge des enfants au Tribunal de 1ère Instance de Monastir.
+Mongi Salhi, Juge au Tribunal de 1ère Instance de Siliana, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Monastir.
+- Mondher Ennouri, Conseiller à la Cour d'appel de Monastir, juge des enfants au Tribunal de 1ère Instance de Mahdia.
+- Ridha Belhassen, Conseiller à la Cour d'appel de Gafsa, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Mahdia.
+- Sondess Abdmoulah, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Gabès, Conseiller à la Cour d'appel de Sfax.
+- Amir Mehiri, Conseiller à la Cour d'appel de Gabès, Conseiller à la Cour d'appel de Sfax.
+- Riadh Boujeh, Conseiller à la Cour d'appel de Tunis, Conseiller à la Cour d'appel de Sfax.
+- Mohamed Kallel, Substitut du Procureur général prés la Cour d'Appel de Mednine, Conseiller à la Cour d'appel de Sfax.
+- Moncef Hedfi, Juge de la sécurité sociale au Tribunal de 1ère Instance de Mahdia, Conseiller à la Cour d'appel de Sfax.
+- Lassaâd Bouaziz, Juge au Tribunal de 1ère Instance de Tunis, Conseiller à la Cour d'appel de Sfax.
+- Sofiane Zeghal, Juge du registre du Commerce au Tribunal de 1ère Instance de Sfax, Conseiller à la Cour d'appel de Sfax.
+- Hatem Ben Jemâa, Juge au Tribunal de 1ère Instance de Sfax, Conseiller à la Cour d'appel de Sfax.
+- Habib Bouaziz, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Mednine, Conseiller à la Cour d'appel de Sfax.
+- Baddiï Abbès, Juge Cantonal de Sakiet Ezzit, Conseiller à la Cour d'appel de Sfax.
+- Fadhel Ouni, Juge Cantonal de Ben Aoun, Conseiller à la Cour d'appel de Sfax.
+- Kamel Louati, Juge Cantonal de Sfax, Conseiller à la Cour d'appel de Sfax.
+- Mouna Fendri, Conseiller à la Cour d'appel de Sfax, Juge des enfants au Tribunal de 1ère Instance de Sfax.
+- Tarek Sayadi, Juge Cantonal de Souassi, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Sfax.
+- Mohamed Metiri, Juge Cantonal de Kairouan, Conseiller à la Cour Criminelle au Tribunal de 1ère Instance de Sfax.
+- Ammar Ben Sassi, Juge d'instruction au Tribunal de 1ère Instance de Gabès, Conseiller à la Cour d'appel de Gabès.
+- Nouri Menaja, Juge au Tribunal de 1ère Instance de Kairouan, Conseiller à la Cour d'appel de Gabès.
+- Hassoumi Zemouri, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Gabès, Substitut du Procureur général prés la Cour d'Appel de Gabès.
+- Youssef Melaouah, Vice Président au Tribunal de 1ère Instance de Tozeur, Premier Substitut du Procureur de la République près le Tribunal de 1ère Instance de Gabès.
+- Habib Ben Yahia, Juge d'Instruction au Tribunal de 1ère Instance de Kébili, Juge d'Instruction au Tribunal de 1ère Instance de Gabès.
+- Mosbah Naili, Conseiller à la Cour d'appel de Sfax, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Gabès.
+- Rachid Neji, Substitut du Procureur général prés la Cour d'Appel de Gabès, Juge d'Instruction au Tribunal de 1ère Instance de Kébili.
+- Hafidha Massoûd, Juge du registre du commerce au Tribunal de 1ère Instance de Gafsa, Conseiller à la Cour d'appel de Gafsa.
+- Ali Trabelsi, Juge unique au Tribunal de 1ère Instance de Gafsa, Conseiller à la Cour d'appel de Gafsa.
+- Imed Mastouri, Juge Cantonal de Gafsa, Conseiller à la Cour d'appel de Gafsa.
+- Kamel Kalthoum, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Gafsa, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Gafsa.
+- Jamel Ben Nasser, Juge Cantonal de Meknassi, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Gafsa.
+- Kalthoum Kennou, Juge d'instruction au Tribunal de 1ère Instance de Kairouan, Juge d'instruction au Tribunal de 1ère Instance de Tozeur.
+- Amor Ettaieb, Juge d'instruction au Tribunal de 1ère Instance de Tozeur, Vice Président au Tribunal de 1ère Instance de Tozeur.
+- Abdelhafidh Tayoubi, Conseiller de la chambre Criminelle au Tribunal de 1ère Instance de Gafsa, Vice Président au Tribunal de 1ère Instance de Sidi Bouzid.
+- Hédi Bahsis, Juge Cantonal de Moknine, Conseiller à la Cour d'appel de Mednine.
+- Abdelfattah Khorchani, Juge Cantonal de Tataouine, Substitut du Procureur général prés la Cour d'Appel de Mednine.
+A compter du 1er décembre 2010
+Mesdames et Messieurs :
+Hafsia Ardhaoui, Juge au Tribunal de 1ère Instance de Grombalia, Conseiller à la Cour d'appel de Bizerte.
+Premier grade
+A compter du 16 septembre 2010
+Mesdames et Messieurs :
+- Issam Yahiaoui, Juge Cantonal de Tunis 2 Ezzouhour, Juge Chercheur au Centre des Etudes Juridiques et Judiciaire.
+- Taha Chebbi, Juge au Tribunal de 1ère Instance de Manouba, Juge Chercheur au Centre des Etudes Juridiques et Judiciaire.
+- Afef Hammadi, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Om Kalthoum Akermi, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Mohamed Ali Ben Faleh, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Chaouki Zribi, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Yassine Gaza, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Yousra Aicha, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Wajdi Raies, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Jalel Soula, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Sonia Abene, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Arbia Wahabi, Juge au Tribunal Immobilier, Juge rapporteur au Tribunal Immobilier.
+- Karima Houidi, Juge au Tribunal de 1ère Instance de Tunis, Juge de l'entreprise au Tribunal de 1ère Instance de Tunis.
+- Mohamed Nasri, Juge au Tribunal de 1ère Instance de Tunis, Juge unique au Tribunal de 1ère Instance de Tunis.
+- Michkat Slama, Juge au Tribunal de 1ère Instance de Tunis, Juge du registre du commerce au Tribunal de 1ère Instance de Tunis.
+- Allala Rhouma, Juge de la sécurité sociale au Tribunal de 1ère Instance de Bizerte, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Tunis.
+- Seifalah Kammoun, Juge au Tribunal de 1ère Instance de Tunis, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Tunis.
+- Monia Naffouti, Juge au Tribunal de 1ère Instance de Zaghouan, Juge au Tribunal de 1ère Instance de Tunis.
+- Amara Ismail, Juge au Tribunal de 1ère Instance de Grombalia, Juge au Tribunal de 1ère Instance de Tunis.
+- Aouatef Ouannen, Juge au Tribunal de 1ère Instance de Bizerte, Juge au Tribunal de 1ère Instance de Tunis.
+- Hichem Ben Kasdallah, Juge au Tribunal de 1ère Instance de Kairouan, Juge au Tribunal de 1ère Instance de Tunis.
+- Brahim Bousleh, Juge au Tribunal de 1ère Instance de Tozeur, Juge au Tribunal de 1ère Instance de Tunis.
+- Walid Melki, Juge au Tribunal de 1ère Instance de Jendouba, Juge au Tribunal de 1ère Instance de Tunis.
+- Hakim Ben Soltan, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Tunis.
+- Dorra Benslama, Juge au Tribunal de 1ère Instance de Sousse, Juge au Tribunal de 1ère Instance de Tunis.
+- Mohamed Farhati, Juge au Tribunal de 1ère Instance de Gafsa, Juge au Tribunal de 1ère Instance de Tunis.
+-Sihem Sliti, Juge au Tribunal de 1ère Instance de Gabes, Juge au Tribunal de 1ère Instance de Tunis.
+- Leila Cheffi, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Tunis.
+- Ramzi Grira, Juge au Tribunal de 1ère Instance de Jendouba, Juge au Tribunal de 1ère Instance de Tunis.
+- Kaouther Zaiter, Juge au Tribunal de 1ère Instance de Tunis, Juge Cantonal de Tunis.
+- Asma Charkaoui, Juge au Tribunal de 1ère Instance de Tunis, Juge Cantonal de Tunis.
+- Rim Khaldi, Juge au Tribunal de 1ère Instance de Tunis, Juge Cantonal de Tunis.
+- Ichraf Chebil, Juge au Tribunal de 1ère Instance de Tunis, Juge Cantonal de Tunis.
+- Hatem Zoghlami, Juge au Tribunal de 1ère Instance de Tunis, Juge Cantonal de Bardo.
+- Tarek Aloui, Juge Unique au Tribunal de 1ère Instance de Jendouba, Juge Unique au Tribunal de 1ère Instance de Tunis 2.
+- Ouel Arfaoui, Juge au Tribunal de 1ère Instance de Tunis, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Tunis 2.
+- Afef Ardhaoui, Juge au Tribunal de 1ère Instance de Bizerte, Juge au Tribunal de 1ère Instance de Tunis 2.
+- Sinen Zbidi, Juge au Tribunal de 1ère Instance de Monastir, Juge au Tribunal de 1ère Instance de Tunis 2.
+- Mohamed Taha Ezzine, Juge au Tribunal de 1ère Instance de Ben Arous, Juge Cantonal de Tunis 2 Ezzouhour.
+- Basma Idoudi, Juge au Tribunal de 1ère Instance de Grombalia, Juge de l'entreprise au Tribunal de 1ère Instance de Ben Arous.
+- Ziad Dridi, Juge de l'entreprise au Tribunal de 1ère Instance de Ben Arous, Juge de la sécurité sociale au Tribunal de 1ère Instance de Ben Arous.
+- Faiza Bouzid, Juge au Tribunal de 1ère Instance de Ben Arous, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Ben Arous
+- Yousr Jaidi, Juge au Tribunal de 1ère Instance de Kasserine, Juge au Tribunal de 1ère Instance de Ben Arous.
+- Choubayla Zaâbani, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Gafsa, Juge au Tribunal de 1ère Instance de Ben Arous.
+- Hajer Jbeli, Juge au Tribunal de 1ère Instance de Kasserine, Juge au Tribunal de 1ère Instance de Ben Arous.
+- Moez Bouraoui, Juge au Tribunal de 1ère Instance de Jendouba, Juge au Tribunal de 1ère Instance de Ben Arous.
+- Essia Drissi, Juge au Tribunal de 1ère Instance de Mednine, Juge au Tribunal de 1ère Instance de Ben Arous.
+- Mohamed Ali Khelifi, Juge au Tribunal de 1ère Instance de Ben Arous, Juge Cantonal de Ben Arous.
+- Nader Guidara, Juge au Tribunal de 1ère Instance de Ben Arous, Juge Cantonal de Hammam Lif.
+- Aïcha Dekhil, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Bizerte, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Ariana.
+- Ibtissem Bouaoun, Juge au Tribunal de 1ère Instance de Béja, Juge au Tribunal de 1ère Instance de Ariana.
+- Hajer Akkari, Juge au Tribunal de 1ère Instance de Siliana, Juge au Tribunal de 1ère Instance d'Ariana.
+- Saber Horchani, Juge au Tribunal de 1ère Instance de Sidi Bouzid, Juge au Tribunal de 1ère Instance d'Ariana.
+- Fayçel Ben Ameur, Juge au Tribunal de 1ère Instance de Ariana, Juge Cantonal d'Ariana.
+- Sana Bahroun, Juge au Tribunal de 1ère Instance de Manouba, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Manouba.
+- Manel Zeibi, Juge au Tribunal de 1ère Instance de Grombalia, Juge au Tribunal de 1ère Instance de Manouba.
+- Ismail Ben Moussa, Juge au Tribunal de 1ère Instance de l’Ariana, Juge Cantonal de Tébourba.
+- Mohamed Chérif Zouaoui, Juge au Tribunal de 1ère Instance de l’Ariana, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Grombalia.
+- Ali Douiri, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Zaghouan, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Grombalia.
+- Mohamed Mansour, Juge Chargé de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Grombalia, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Grombalia.
+- Walid Dimassi, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Grombalia.
+- Mohamed Ben Mahjoub, Juge au Tribunal de 1ère Instance de Tataouin, Juge au Tribunal de 1ère Instance de Grombalia.
+- Sabrine Ben Attia, Juge au Tribunal de 1ère Instance de Tunis 2, Juge au Tribunal de 1ère Instance de Grombalia.
+- Faycel Hezzi, Juge au Tribunal de 1ère Instance de Bizerte, Juge au Tribunal de 1ère Instance de Grombalia.
+- Nizar Chaouachi, Juge au Tribunal de 1ère Instance de Grombalia, Juge Cantonal de Menzel Bouzelfa.
+- Ali Hamri, Juge au Tribunal de 1ère Instance de Zaghouan, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Zaghouan.
+- Nadia Trabelsi, Juge au Tribunal de 1ère Instance de Sfax 2, Juge au Tribunal de 1ère Instance de Zaghouan.
+- Anis Debech, Juge au Tribunal de 1ère Instance de Mahdia, Juge au Tribunal de 1ère Instance de Zaghouan.
+- Anis Amari, Juge au Tribunal de 1ère Instance de Grombalia, Juge Cantonal d'el Fahs.
+- Nidhal Ben Ali, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Kasserine, Juge de la Sécurité Sociale au Tribunal de 1ère Instance de Bizerte.
+- Radhia Ben Aissa, Juge au Tribunal de 1ère Instance de Bizerte, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Bizerte.
+- Walid Achballah, Juge au Tribunal de 1ère Instance de Bizerte, Juge de l'Entreprise au Tribunal de 1ère Instance de Bizerte.
+- Amira Kallel, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Bizerte.
+- Jihane Hammaied, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Bizerte.
+- Soumaya Ben Malek, Juge au Tribunal de 1ère Instance de Gafsa, Juge au Tribunal de 1ère Instance de Bizerte.
+- Imen Mansouri, Juge au Tribunal de 1ère Instance de Béja, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Béja.
+- Moez Bessaidi, Juge au Tribunal de 1ère Instance de Tozeur, Juge de la sécurité sociale au Tribunal de 1ère Instance de Béja.
+- Sonia Gharbi Foughali, Juge au Tribunal de 1ère Instance de Tozeur, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Béja.
+- Mohamed Trabelsi, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Zaghouan, Juge Cantonal de Béja.
+- Sami Sahbani, Juge au Tribunal Immobilier, Juge Cantonal de Néfza.
+- Amara Trabelsi, Juge au Tribunal de 1ère Instance de Sidi Bouzid, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance du Kef.
+- Sofiane Amri, Juge rapporteur au Tribunal Immobilier, Substitut du Procureur de la République près le Tribunal de 1ère Instance du Kef.
+- Mohamed Faouzi Daoudi, Juge au Tribunal de 1ère Instance du Kef, Juge Chargé de Substitut du Procureur de la République près le Tribunal de 1ère Instance du Kef.
+- Zied Mezni, Juge au Tribunal Immobilier, Juge Cantonal de Tedjerouine.
+- Ines Jelassi, Juge au Tribunal de 1ère Instance de Siliana, Juge de l'entreprise au Tribunal de 1ère Instance de Siliana.
+- Fatma Nsibi, Juge au Tribunal de 1ère Instance de Siliana, Juge de la sécurité sociale au Tribunal de 1ère Instance de Siliana.
+- Elyes Sellami, Juge au Tribunal de 1ère Instance de Kairouan, Juge du registre du commerce au Tribunal de 1ère Instance de Jendouba.
+- Insaf Zarrouk, Juge au Tribunal de 1ère Instance de Jendouba, Juge Unique au Tribunal de 1ère Instance de Jendouba.
+- Fadhila Khelifi, Juge Cantonal de Sousse 2, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Jendouba.
+- Issam Khemiri, Juge au Tribunal de 1ère Instance de Jendouba, Juge Chargé de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Jendouba.
+- Sami Zedini, Juge au Tribunal de 1ère Instance de Jendouba, Juge Cantonal de Bou Salem.
+- Amor Oueslati, Juge au Tribunal de 1ère Instance de Kasserine, Juge de l'entreprise au Tribunal de 1ère Instance de Kasserine.
+- Imed Nefzi, Juge au Tribunal de 1ère Instance de Kasserine, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Kasserine.
+- Fadhel Achouri, Juge au Tribunal de 1ère Instance de Kasserine, Juge de la sécurité sociale au Tribunal de 1ère Instance de Kasserine.
+- Hayet Znidi, Juge au Tribunal de 1ère Instance de Kasserine, Juge Chargé de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Kasserine.
+- Jamel Barhoumi, Juge au Tribunal de 1ère Instance de Gafsa, Juge au Tribunal de 1ère Instance de Kasserine.
+- Makram Ben Mna, Juge au Tribunal de 1ère Instance de Kasserine, Juge Cantonal de Feriana.
+- Noura Kessis, Juge au Tribunal de 1ère Instance de Monastir, Juge au Tribunal de 1ère Instance de Sousse.
+- Abdelmajid Smida, Juge au Tribunal de 1ère Instance de Sidi Bouzid, Juge au Tribunal de 1ère Instance de Sousse.
+- Souhir Hosni, Juge au Tribunal de 1ère Instance de Bizerte, Juge au Tribunal de 1ère Instance de Sousse.
+- Atef Mosbah, Juge au Tribunal de 1ère Instance de Gabès, Juge au Tribunal de 1ère Instance de Sousse.
+- Afef Lahouar, Juge au Tribunal de 1ère Instance de Sousse, Juge Cantonal de Sousse.
+- Kaouther Fekih Frej, Juge au Tribunal de 1ère Instance de Sousse, Juge du registre du commerce au Tribunal de 1ère Instance de Sousse 2.
+- Imen H'mida, Juge au Tribunal de 1ère Instance de Sousse, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sousse 2.
+- Saoussen Dorboz, Juge au Tribunal de 1ère Instance de Sousse, Juge Cantonal de Sousse 2.
+- Mohamed Mahjoub, Juge au Tribunal de 1ère Instance de Sousse, Juge Cantonal d'Ennfidha.
+- Khaled Khadhraoui, Juge au Tribunal de 1ère Instance de Kairouan, Juge de l'entreprise au Tribunal de 1ère Instance de Kairouan.
+- Brahim Chtioui, Juge au Tribunal de 1ère Instance de Kairouan, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Kairouan.
+- Taouifik Souidi, Juge au Tribunal de 1ère Instance de Gafsa, Juge au Tribunal de 1ère Instance de Kairouan.
+- Yousra Adhoum, Juge au Tribunal de 1ère Instance de Kairouan, Juge Cantonal de Kairouan.
+- Fethi Jaballah, Juge au Tribunal de 1ère Instance de Kairouan, Juge Cantonal de Sebikha.
+- Anissa Hamida, Juge au Tribunal de 1ère Instance de Monastir, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Monastir.
+- Mourad Souid, Juge au Tribunal de 1ère Instance de Mahdia, Juge de l'entreprise au Tribunal de 1ère Instance de Monastir.
+- Sabeh Brahem, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Monastir.
+- Souad Ben Halima, Juge au Tribunal de 1ère Instance de Gafsa, Juge au Tribunal de 1ère Instance de Monastir.
+- Foued Dhifette, Juge au Tribunal de 1ère Instance de Monastir, Juge Cantonal de Moknine.
+- Moez Trabelsi, Juge au Tribunal de 1ère Instance de Mahdia, Juge du registre du commerce au Tribunal de 1ère Instance de Mahdia.
+- Mohamed Seghaier, Juge au Tribunal de 1ère Instance de Monastir, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Mahdia.
+- Nadia Chedly, Juge de l'entreprise au Tribunal de 1ère Instance de Monastir, Juge de la sécurité sociale au Tribunal de 1ère Instance de Mahdia.
+- Samir Chaâbane, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Mahdia.
+- Ali Khlif, Juge au Tribunal de 1ère Instance de Sfax, Juge Cantonal de Souassi.
+- Mohamed Ben Letaief, Juge au Tribunal de 1ère Instance de Sfax, Juge du registre du commerce au Tribunal de 1ère Instance de Sfax.
+- Ilyes Zanbaâ, Juge Chargé des fonctions de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sfax, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sfax.
+- Khlifa Ardhaoui, Juge au Tribunal de 1ère Instance de Tozeur, Juge au Tribunal de 1ère Instance de Sfax.
+- Mohamed Kallel, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Sfax.
+- Lassaad Wali, Juge au Tribunal de 1ère Instance de Sfax, Juge Cantonal de Sfax.
+- Noumane Yacoubi, Juge au Tribunal de 1ère Instance de Sfax, Juge Cantonal de Sakiet Ezzit.
+- Majdi Kammoun, Juge Chargé des fonctions de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sfax 2, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sfax 2.
+- Noureddine Habbachi, Juge Chargé des fonctions de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sfax 2, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sfax 2.
+- Belgacem Chaieb, Juge au Tribunal de 1ère Instance de Sfax 2, Juge Cantonal de Sfax 2.
+- Mansour Chlendi, Juge au Tribunal de 1ère Instance de Gabès, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Gabès.
+- Mourad Ouederni, Juge au Tribunal de 1ère Instance de Mednine, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Gabès.
+- Habib Bouabidi, Juge au Tribunal de 1ère Instance de Kébili, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Kébili.
+- Abdelhakim M'barki, Juge Chargé des fonctions de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Kébili, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Kébili.
+- Mongi Telagh, Juge au Tribunal de 1ère Instance de Jendouba, Juge du registre du commerce au Tribunal de 1ère Instance de Gafsa.
+- Farouk Saadi, Juge au Tribunal de 1ère Instance du Kef, Juge de l'entreprise au Tribunal de 1ère Instance de Gafsa.
+- Othman Arous, Juge au Tribunal de 1ère Instance de Tozeur, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Gafsa.
+- Moez Ouerghi, Juge au Tribunal de 1ère Instance de Gafsa, Juge Chargé des fonctions de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Gafsa.
+- Habib Erribi, Juge au Tribunal de 1ère Instance de Sfax, Juge Unique au Tribunal de 1ère Instance de Gafsa.
+- Keireddine Kasmi, Juge au Tribunal de 1ère Instance de Kairouan, Juge Cantonal de Gafsa.
+- Amine Boujelbane, Juge au Tribunal de 1ère Instance de Tozeur, Juge Chargé des fonctions de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Tozeur.
+- Bouzekri Hamed, Juge au Tribunal de 1ère Instance de Sidi Bouzid, Juge Chargé des fonctions de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sidi Bouzid.
+- Hammadi Rahmani, Juge au Tribunal de 1ère Instance de Gafsa, Juge au Tribunal de 1ère Instance de Sidi Bouzid.
+- Adel Amri, Juge Cantonal d'El Fahs, Juge Cantonal de Ben Aoun.
+- Jabeur Ghenimi, Juge Chargé des fonctions de Substitut du Procureur de la République près le Tribunal de 1ère Instance de Sidi Bouzid, Juge Cantonal de Meknassi.
+- Rachid Bouajila, Juge au Tribunal de 1ère Instance de Mednine, Juge de Séquestre et de la liquidation au Tribunal de 1ère Instance de Mednine.
+- Mohamed Ben Ali Hamed, Juge au Tribunal de 1ère Instance de Monastir, Substitut du Procureur de la République près le Tribunal de 1ère Instance de Mednine.
+- Awatif Ouechtati, Juge au Tribunal Immobilier, Juge au Tribunal de 1ère Instance de Mednine.
+- Taoufik Bribech, Juge au Tribunal de 1ère Instance de Mednine, Juge Cantonal de Tataouine.
+Les Auditeurs de Justice
+Les auditeurs de justice titulaires du certificat de fin d'études de l'institut supérieur de la magistrature sont nommés aux postes ci-après à compter du 16 Septembre 2010 :
+- Amira Arouri, Juge au Tribunal Immobilier.
+- Ramzi Nouicer, Juge au Tribunal Immobilier.
+- Anes El Maraoui, Juge au Tribunal Immobilier.
+- Wafa Ben M'rad, Juge au Tribunal Immobilier.
+- Kaouthar Khelifi, Juge au Tribunal Immobilier.
+- Mohamed Moneem Oueslati, Juge au Tribunal Immobilier.
+- Inès El Hebachi, Juge au Tribunal Immobilier.
+- Ahlem Kachroudi, Juge au Tribunal Immobilier.
+- Afef Sokrani, Juge au Tribunal Immobilier.
+- Rafika Ayadi, Juge au Tribunal Immobilier.
+- Lamia Maghraoui, Juge au Tribunal Immobilier.
+- Saousen Khaznaji, Juge au Tribunal Immobilier.
+- Zina Thamri, Juge au Tribunal Immobilier.
+- Faten Abidi, Juge au Tribunal Immobilier.
+- Mounira El Ghazouani, Juge au Tribunal Immobilier.
+- Sameh Ghazouani, Juge au Tribunal Immobilier.
+- Nawel Riahi, Juge au Tribunal de 1ère Instance de Grombalia.
+-Yousra Abdennadher, Juge au Tribunal de 1ère Instance de Grombalia.
+- Hedia Elliali, Juge au Tribunal de 1ère Instance de Grombalia.
+- Mouna El Mehadhbi, Juge au Tribunal de 1ère Instance de Grombalia.
+- Sayed El Makhtoumi, Juge au Tribunal de 1ère Instance de Bizerte.
+- Tarek Hidri, Juge au Tribunal de 1ère Instance de Bizerte.
+- Latifa Tekkari, Juge au Tribunal de 1ère Instance de Bizerte.
+- Nizar Dridi, Juge au Tribunal de 1ère Instance de Béja.
+- Amira El Amri, Juge au Tribunal de 1ère Instance de Siliana.
+- Besma Echebbi, Juge au Tribunal de 1ère Instance de Siliana.
+- Hamadi Jouini, Juge au Tribunal de 1ère Instance de Siliana.
+- Olfa Ben Mahmoud Ayadi, Juge au Tribunal de 1ère Instance de Jendouba.
+- Aymen Chtiba, Juge au Tribunal de 1ère Instance de Jendouba.
+- Bechir El Bejaoui, Juge au Tribunal de 1ère Instance de Jendouba.
+- Raja Kalaii, Juge au Tribunal de 1ère Instance de Jendouba.
+- Chedli Chennouf, Juge au Tribunal de 1ère Instance de Jendouba.
+- Nadia Raddadi, Juge au Tribunal de 1ère Instance de Jendouba.
+- Kais Khamessi, Juge au Tribunal de 1ère Instance de Kasserine.
+- Jed Sassi, Juge au Tribunal de 1ère Instance de Kasserine.
+- Faten Chakroun, Juge au Tribunal de 1ère Instance de Kasserine.
+- Walid Namouchi, Juge au Tribunal de 1ère Instance de Kasserine.
+- Hatem Boumlouka, Juge au Tribunal de 1ère Instance de Kasserine.
+- Abdesslam Miled, Juge au Tribunal de 1ère Instance de Sousse.
+- Nessrine Boukhris, Juge au Tribunal de 1ère Instance de Sousse.
+- Imen Mliti, Juge au Tribunal de 1ère Instance de Kairouan.
+- Mounira Jabrane, Juge au Tribunal de 1ère Instance de Kairouan.
+- Omaya Chérif, Juge au Tribunal de 1ère Instance de Kairouan.
+- Ayda Mezoughi, Juge au Tribunal de 1ère Instance de Kairouan.
+- Najeh Hamdi, Juge au Tribunal de 1ère Instance de Kairouan.
+- Alya El Gharbi, Juge au Tribunal de 1ère Instance de Monastir.
+- Ghalia Bel Kahla, Juge au Tribunal de 1ère Instance de Monastir.
+- Nourchene Morsi, Juge au Tribunal de 1ère Instance de Monastir.
+- Sonia Bdira, Juge au Tribunal de 1ère Instance de Mahdia.
+- Rim Zribi, Juge au Tribunal de 1ère Instance de Sfax.
+- Rim Ben Chehida, Juge au Tribunal de 1ère Instance de Sfax.
+- Nour Houda Gandouz, Juge au Tribunal de 1ère Instance de Sfax.
+- Wided Boumaiza, Juge au Tribunal de 1ère Instance de Sfax.
+- Walid El Achtar, Juge au Tribunal de 1ère Instance de Sfax 2.
+- Youssef Tanfous, Juge au Tribunal de 1ère Instance de Sfax 2.
+- Mounir Arroum, Juge au Tribunal de 1ère Instance de Gabes.
+- Faten Bejaoui, Juge au Tribunal de 1ère Instance de Gafsa.
+- Arbia Bousselmi, Juge au Tribunal de 1ère Instance de Gafsa.
+- Najla Tamraoui, Juge au Tribunal de 1ère Instance de Gafsa.
+- Inès Khouja, Juge au Tribunal de 1ère Instance de Gafsa.
+- Mokhtar Farhoud, Juge au Tribunal de 1ère Instance de Tozeur.
+- Anis El Mouadeb, Juge au Tribunal de 1ère Instance de Tozeur.
+- Abdelmajid Ben Moussa, Juge au Tribunal de 1ère Instance de Tozeur.
+- Yassine Marzouk, Juge au Tribunal de 1ère Instance de Tozeur.
+- Chockri Trifi, Juge au Tribunal de 1ère Instance de Sidi Bouzid.
+- Kaouther El Massai, Juge au Tribunal de 1ère Instance de Sidi Bouzid.
+- Nidhal Tlili, Juge au Tribunal de 1ère Instance de Sidi Bouzid.
+- Dalila Khelifi, Juge au Tribunal de 1ère Instance de Mednine.
+- Olfa Akkari, Juge au Tribunal de 1ère Instance de Mednine.
+- Moez M'timet, Juge au Tribunal de 1ère Instance de Tataouine.
