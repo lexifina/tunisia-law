@@ -1,0 +1,2 @@
+Par décret n° 2010-2003 du 19 août 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale, est accordée à Madame Saïda Jammali épouse Souli, inspecteur central de la propriété foncière, chargée des fonctions de chef de service du suivi de l'exécution des jugements à la direction générale des études juridiques et du contentieux à la conservation de la propriété foncière.
