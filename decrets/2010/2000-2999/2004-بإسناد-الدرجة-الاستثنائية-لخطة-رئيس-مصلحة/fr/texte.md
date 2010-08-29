@@ -1,0 +1,2 @@
+Par décret n° 2010-2004 du 19 août 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale, est accordée à Madame Leïla Ben Abid épouse Dhaya, inspecteur de la propriété foncière, chargée des fonctions de chef de service des rapports adressés au chef du contentieux de l'Etat à la direction générale des études juridiques et du contentieux à la conservation de la propriété foncière.
