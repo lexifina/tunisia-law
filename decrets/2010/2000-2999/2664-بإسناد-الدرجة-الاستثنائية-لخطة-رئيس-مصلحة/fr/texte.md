@@ -1,0 +1,2 @@
+Par décret n° 2010-2664 du 15 octobre 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est accordée à Monsieur Ahmed Hafedh Gahbiche, conseiller de presse, chargé des fonctions de chef service de la réglementation à la sous-direction des recherches et de la réglementation à la direction des recherches et des études à la direction générale de l'information au ministère de la communication.
