@@ -1,0 +1,2 @@
+Par décret n° 2010-2665 du 15 octobre 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est accordée à Monsieur Ali Zriaa, conseiller de presse, chargé des fonctions de chef de service des publications nationales et étrangères à la sous-direction des analyses à la direction des actualités et des analyses à la direction générale de l'information au ministère de la communication.
