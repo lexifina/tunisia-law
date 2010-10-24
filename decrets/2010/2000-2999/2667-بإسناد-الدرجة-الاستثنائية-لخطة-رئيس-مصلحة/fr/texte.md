@@ -1,0 +1,2 @@
+Par décret n° 2010-2667 du 15 octobre 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est accordée à Madame Raja Saâdani épouse Rabti, conseiller de presse, chargée des fonctions de chef de service des recherches à la sous-direction des recherches et de la réglementation à la direction des recherches et des études à la direction générale de l'information au ministère de la communication.
