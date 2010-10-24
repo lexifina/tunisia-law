@@ -1,0 +1,2 @@
+Par décret n° 2010-2642 du 15 octobre 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Monsieur Jabeur Daâboub, ingénieur principal, chef de service de l'entomologie et de la lutte contre les vecteurs à la sous-direction de l'hygiène du milieu à la direction de l'hygiène du milieu et de la protection de l'environnement au ministère de la santé publique.
