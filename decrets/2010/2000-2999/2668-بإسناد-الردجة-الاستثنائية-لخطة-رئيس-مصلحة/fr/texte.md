@@ -1,0 +1,2 @@
+Par décret n° 2010-2668 du 15 octobre 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est accordée à Monsieur Abdelkerim ktari, conseiller de presse, chargé des fonctions de chef de service de la traduction consécutive et simultanée à la sous-direction de la traduction à la direction de la rédaction, de la traduction, de l'édition et de la diffusion au ministère de la communication.
