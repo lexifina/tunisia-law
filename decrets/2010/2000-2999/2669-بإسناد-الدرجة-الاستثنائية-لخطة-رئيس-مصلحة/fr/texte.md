@@ -1,0 +1,2 @@
+Par décret n° 2010-2669 du 15 octobre 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est accordée à Madame Rabiâa Salhi épouse Zeriat, conseiller de presse, chargée des fonctions de chef de service de la prospective à la sous-direction des études à la direction des recherches et des études à la direction générale de l'information au ministère de la communication.
