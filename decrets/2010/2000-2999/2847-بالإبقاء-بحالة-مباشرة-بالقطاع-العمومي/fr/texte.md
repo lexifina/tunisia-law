@@ -1,0 +1,2 @@
+Par décret n° 2010-2847 du 30 octobre 2010.
+Monsieur Fathi Gaaloul, technicien principal, est chargé des fonctions de chef de service du contrôle de la qualité des services et des relations avec les consommateurs à la direction de la qualité et de la protection du consommateur à la direction générale de la qualité, du commerce intérieur et des métiers et services au ministère du commerce et de l’artisanat.
