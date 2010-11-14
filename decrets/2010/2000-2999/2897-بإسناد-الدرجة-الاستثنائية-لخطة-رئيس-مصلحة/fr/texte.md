@@ -1,0 +1,2 @@
+Par décret n° 2010-2897 du 4 novembre 2010.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Monsieur Mohamed Riadh Kadri ingénieur principal, chef de service de la formation permanente à la direction de la formation des cadres relevant de la direction générale de la planification, de la coopération et de la formation des cadres au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
