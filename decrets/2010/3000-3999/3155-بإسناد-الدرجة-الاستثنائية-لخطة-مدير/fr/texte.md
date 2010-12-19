@@ -1,0 +1,2 @@
+Par décret n° 2010-3155 du 9 décembre 2010.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est attribuée à Monsieur Mohamed Zroud, ingénieur en chef, directeur de l'unité de gestion par objectifs pour la réalisation des deux projets de construction de l'école nationale des ingénieurs et du centre de recherche en microélectronique et nanotechnologie de Sousse, relevant de la direction générale des bâtiments civils au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
