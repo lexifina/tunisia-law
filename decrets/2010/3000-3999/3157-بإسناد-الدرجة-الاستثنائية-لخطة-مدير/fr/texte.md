@@ -1,0 +1,2 @@
+Par décret n° 2010-3157 du 9 décembre 2010.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est attribuée à Monsieur Habib Chaieb, architecte en chef, directeur de l'unité de gestion par objectifs pour la réalisation des deux projets de construction de la faculté des sciences économiques et de gestion de Sousse et l’école supérieure des sciences appliquées et de technologie à Hammam Sousse, relevant de la direction générale des bâtiments civils au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
