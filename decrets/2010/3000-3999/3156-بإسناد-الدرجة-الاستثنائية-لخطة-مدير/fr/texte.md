@@ -1,0 +1,2 @@
+Par décret n° 2010-3156 du 9 décembre 2010.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est attribuée à Monsieur Hédi Guezah, ingénieur en chef, directeur de l'unité de gestion par objectifs pour la réalisation des projets de construction de la faculté des sciences économiques et de gestion et l’institut des beaux arts de Nabeul et les campus universitaires de Zaghouan, Bizerte et Kélibia, relevant de la direction générale des bâtiments civils au ministère de l'équipement, de l'habitat et de l'aménagement du territoire.
