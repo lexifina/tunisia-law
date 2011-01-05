@@ -1,0 +1,2 @@
+Par décret n° 2010-3457 du 28 décembre 2010.
+La classe exceptionnelle à l’emploi de directeur d’administration centrale est attribuée à Monsieur M’hamed Trabelsi, ingénieur principal, directeur de l’unité de gestion par objectifs pour la réalisation du projet de construction du conseil d’Etat, relevant de la direction générale des bâtiments civils au ministère de l’équipement, de l’habitat et de l’aménagement du territoire.
