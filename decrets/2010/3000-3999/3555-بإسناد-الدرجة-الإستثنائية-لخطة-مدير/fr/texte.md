@@ -1,0 +1,2 @@
+Par décret n° 2010-3555 du 28 décembre 2010.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est attribuée à Monsieur Jilani Hammami, inspecteur général de jeunesse et d'enfance, chargé des fonctions de directeur des manifestations, de la communication et de l'échange des jeunes à la direction générale de la jeunesse au ministère de la jeunesse, des sports et de l'éducation physique.
