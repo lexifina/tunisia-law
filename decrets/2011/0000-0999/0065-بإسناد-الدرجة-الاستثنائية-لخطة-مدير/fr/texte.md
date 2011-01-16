@@ -1,0 +1,2 @@
+Par décret n° 2011-65 du 4 janvier 2011.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Mohamed Salah Guedouari, administrateur en chef des domaines de l'Etat et des affaires foncières, directeur de la délimitation des domaines de l'Etat, des enquêtes foncières et des études à la direction générale de l'acquisition et de la délimitation au ministère des domaines de l'Etat et des affaires foncières.
