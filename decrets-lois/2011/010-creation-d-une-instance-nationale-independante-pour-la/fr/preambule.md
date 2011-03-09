@@ -1,0 +1,17 @@
+Décret-loi n° 2011-10 du 2 mars 2011, portant création d'une instance nationale indépendante pour la réforme du secteur de l'information et de la communication.
+
+Le Président de la République par intérim,
+
+Sur proposition du Premier ministre,
+
+Vu les articles 28 et 57 de la constitution,
+
+Vu la loi organique n° 2004-48 du 14 juin 2004, portant organisation du travail de la chambre des députés et de la chambre des conseillers et fixant les relations entre les deux chambres, telle que modifiée par la loi organique n° 2006-32 du 22 mai 2006 et notamment son article 32,
+
+Vu le code de la comptabilité publique promulgué par la loi n° 73-81 du 31 décembre 1973, tel que modifié et complété par les textes subséquents,
+
+Vu la loi n° 2011-5 du 9 février 2011, habilitant le Président de la République par intérim à prendre des décrets-lois conformément à l'article 28 de la constitution,
+
+Vu le décret n° 69-400 du 7 novembre 1969, portant création d'un Premier ministère et fixant les attributions du Premier ministre.
+
+Prend le décret-loi dont la teneur suit :
