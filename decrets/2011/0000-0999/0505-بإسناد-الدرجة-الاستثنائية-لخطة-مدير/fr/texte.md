@@ -1,0 +1,2 @@
+Par décret n° 2011-505 du 11 mai 2011.
+La classe exceptionnelle à l'emploi de directeur est accordée à Madame Holla Bachtobji, ministre plénipotentiaire, chargée des fonctions de directeur pays d'Amérique à la direction générale des affaires politiques, économiques et de coopération pour les pays d'Amérique, l'Asie pacifique et les organisations régionales, américaines et asiatiques au ministère des affaires étrangères.
