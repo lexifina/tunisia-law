@@ -1,0 +1,2 @@
+Par décret n° 2011-978 du 15 juillet 2011.
+Il est accordé à Madame Naziha Chouchane épouse Cheniti, professeur principal hors classe de l’enseignement chargée des fonctions de sous-directeur de l’évaluation et des examens à la direction de l’évaluation, de la formation et du suivi pédagogique au commissariat régional de l’éducation à Sousse, un congé pour la création d’une entreprise pour une période d’une deuxième année, à compter du 7 septembre 2010.
