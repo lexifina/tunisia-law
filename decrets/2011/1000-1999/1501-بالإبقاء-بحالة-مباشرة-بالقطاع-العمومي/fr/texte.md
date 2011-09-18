@@ -1,0 +1,2 @@
+Par décret n° 2011-1501 du 5 septembre 2011.
+Monsieur Bouhlila Rajhi, conseiller des services publics, chargé des fonctions de mandataire chargé de directeur de comptabilité des dépôts et consignations et de la comptabilité générale à la trésorerie générale de Tunisie, chargé de mission au ministère des finances est maintenu en activité pour une période de sept mois, à compter du 1er février 2011.
