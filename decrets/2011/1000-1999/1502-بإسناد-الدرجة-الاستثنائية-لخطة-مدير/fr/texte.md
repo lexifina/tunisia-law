@@ -1,0 +1,2 @@
+Par décret n° 2011-1502 du 3 septembre 2011.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Monsieur Mohamed Tmar, professeur de l'enseignement supérieur, chargé des fonctions de directeur des instituts supérieurs des études technologiques à la direction générale des études technologiques au ministère de l'enseignement supérieur et de la recherche scientifique.
