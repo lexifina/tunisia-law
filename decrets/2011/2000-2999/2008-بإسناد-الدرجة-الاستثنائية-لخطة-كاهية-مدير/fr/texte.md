@@ -1,0 +1,2 @@
+Par décret n° 2011-2008 du 9 septembre 2011.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à Monsieur Mosbah Abaza, ingénieur en chef, chargé des fonctions de sous-directeur du suivi des processus, à la direction du suivi des processus et d'élaboration des outils relevant de la direction générale du développement durable, au ministère de l'agriculture et de l'environnement.
