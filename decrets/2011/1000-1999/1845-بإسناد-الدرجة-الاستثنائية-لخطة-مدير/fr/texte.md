@@ -1,0 +1,2 @@
+Par décret n° 2011-1845 du 13 septembre 2011.
+La classe exceptionnelle à l'emploi de directeur est accordée à Monsieur Tarek Ben Salem, conseiller des services publics, chargé des fonctions de directeur des relations avec l'Union Européenne et les organismes Européens et Méditerranéens à la direction générale des affaires politiques, économiques et de coopération pour l'Europe et l'Union européenne au ministère des affaires étrangères.
