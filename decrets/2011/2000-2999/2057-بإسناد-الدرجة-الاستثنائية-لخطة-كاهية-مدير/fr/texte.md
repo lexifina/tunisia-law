@@ -1,0 +1,2 @@
+Par décret n° 2011-2057 du 13 septembre 2011.
+Est accordée la classe exceptionnelle de sous-directeur d’administration centrale à Monsieur Yacine Chahed, inspecteur en chef des communications, sous-directeur des activités postales à la direction des technique postales à la direction générale des techniques des communications au ministère de l’industrie et de la technologie (secrétariat d’Etat de la technologie).
