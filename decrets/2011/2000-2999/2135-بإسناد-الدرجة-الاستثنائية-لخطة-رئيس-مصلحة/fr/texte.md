@@ -1,0 +1,2 @@
+Par décret n° 2011-2135 du 16 septembre 2011.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est accordée à Monsieur Lotfi Chamli, médecin inspecteur du travail, chargé des fonctions de chef de service de l'hygiène et du milieu du travail à la sous-direction du contrôle de l'hygiène et de la sécurité au travail à la direction de l'inspection médicale et de la sécurité au travail au ministère des affaires sociales.
