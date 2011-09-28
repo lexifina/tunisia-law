@@ -1,0 +1,2 @@
+Par décret n° 2011-2128 du 16 septembre 2011.
+La classe exceptionnelle à l'emploi de directeur est accordée à Monsieur Tarek Ben Hmida, ministre plénipotentiaire, chargé des fonctions de directeur des relations avec les pays membres de l'union européenne à la direction générale des affaires politiques, économiques et de coopération pour l'Europe et l'Union Européenne au ministère des affaires étrangères.
