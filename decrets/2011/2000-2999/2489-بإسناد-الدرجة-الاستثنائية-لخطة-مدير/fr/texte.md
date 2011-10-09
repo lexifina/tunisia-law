@@ -1,0 +1,2 @@
+Par décret n° 2011-2489 du 24 septembre 2011.
+La classe exceptionnelle à l'emploi d'un directeur d'administration centrale est accordée à Monsieur Abdelaziz Ben Abid, inspecteur général des affaires économiques, chargé des fonctions de directeur du développement et du suivi des programmes d'appui aux petites et moyennes entreprises à la direction générale de la promotion des petites et moyennes entreprises au ministère de l'industrie et de la technologie.
