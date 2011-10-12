@@ -1,0 +1,2 @@
+Par décret n° 2011-2746 du 24 septembre 2011.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est accordée Monsieur Sassi Mrabet, administrateur conseiller, chargé des fonctions de chef de service du budget d'investissement à la direction des affaires administratives et financière relevant de la direction générale des services communs au ministère de l'agriculture et de l'environnement.
