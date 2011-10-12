@@ -1,0 +1,2 @@
+Par décret n° 2011-2737 du 3 octobre 2011.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à Monsieur Mohamed Sghaier Ben Jeddou, ingénieur principal chargé des fonctions de sous-directeur de l'environnement urbain à la direction de la qualité de la vie relevant de la direction générale de l'environnement et de la qualité de la vie au ministère de l'agriculture et de l'environnement.
