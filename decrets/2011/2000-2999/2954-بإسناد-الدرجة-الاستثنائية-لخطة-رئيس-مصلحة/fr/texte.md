@@ -1,0 +1,2 @@
+Par décret n° 2011-2954 du 6 octobre 2011.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Monsieur Mohamed El Hédi Bouzid, ingénieur principal, chef de service des travaux neufs, de la maintenance et de l'entretien à la sous-direction des travaux et de l'entretien à la direction des bâtiments à la direction générale des services communs au ministère de la santé publique.
