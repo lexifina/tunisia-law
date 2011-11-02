@@ -1,0 +1,11 @@
+Décret n° 2011-3158 du 20 octobre 2011, portant ratification d'un accord entre le gouvernement de la République Tunisienne et le gouvernement de la République d'Indonésie pour la coopération dans le domaine de l'enseignement supérieur.
+
+Le Président de la République par intérim,
+
+Sur proposition du ministre des affaires étrangères,
+
+Vu le décret-loi n° 2011-14 du 23 mars 2011, portant organisation provisoire des pouvoirs publics,
+
+Vu l'accord entre le gouvernement de la République Tunisienne et le gouvernement de la République d'Indonésie pour, la coopération dans le domaine de l'enseignement supérieur, conclu à Tunis le 9 juin 2008.
+
+Décrète :
