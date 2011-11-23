@@ -1,0 +1,2 @@
+Par décret n° 2011-3721 du 2 novembre 2011.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Madame Bornia Kahri épouse Messaoudi, inspecteur central des services financiers, chargée des fonctions de directeur des programmes et des habilitations à la direction générale de l'enseignement supérieur au ministère de l'enseignement supérieur et de la recherche scientifique.
