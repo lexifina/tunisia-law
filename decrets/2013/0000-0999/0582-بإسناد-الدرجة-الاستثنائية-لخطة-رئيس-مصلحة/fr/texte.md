@@ -1,0 +1,2 @@
+Par décret n° 2013-582 du 22 janvier 2013.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Madame Amel Ben Azaiez épouse Boughanmi, administrateur de la santé publique, chef de service de l'informatique à la sous-direction de l'organisation et de l'informatique à la direction de l'organisation, des méthodes et de l'informatique à la direction générale des services communs au ministère de la santé.
