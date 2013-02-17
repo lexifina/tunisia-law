@@ -1,0 +1,2 @@
+Par décret n° 2013-850 du 29 janvier 2013.
+La classe exceptionnelle à l'emploi de directeur général d'administration centrale est accordée à Monsieur Noureddine Sfaxi, inspecteur général de la propriété foncière, chargé des fonctions de directeur du contrôle des travaux d'inscription et de rédaction à la conservation de la propriété foncière, avec rang et avantages de directeur général d'administration centrale.
