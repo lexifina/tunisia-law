@@ -1,0 +1,2 @@
+Par décret n° 2013-1003 du 8 février 2013.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est accordée à Madame Asma Tounsi épouse Cherif, administrateur, chargée des fonctions de sous-directeur des bourses, des prêts et des aides sociales à la direction des oeuvres universitaires et de l'action sociale à l'office des oeuvres universitaires pour le nord au ministère de l'enseignement supérieur et de la recherche scientifique.
