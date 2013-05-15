@@ -1,0 +1,29 @@
+Décret n° 2013-1473 du 6 mai 2013, portant augmentation de l'indemnité spécifique allouée au corps des enseignants technologues.
+
+Le chef du gouvernement,
+
+Sur proposition du ministre de l'enseignement supérieur et de la recherche scientifique,
+
+Vu la loi constituante n° 2011-6 du 16 décembre 2011, portant organisation provisoire des pouvoirs publics,
+
+Vu la loi n° 83-112 du 12 décembre 1983, portant statut général des personnels de l'Etat, des collectivités locales et des établissements publics à caractère administratif, ensemble les textes qui l'ont modifiée ou complétée et notamment le décret-loi n° 2011-89 du 23 septembre 2011,
+
+Vu le code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés promulgué par la loi n° 89-114 du 30 décembre 1989, ensemble les textes qui l'ont modifié ou complété et notamment la loi n° 2012-27 du 29 décembre 2012,
+
+Vu la loi n° 92-50 du 18 mai 1992, relative aux instituts supérieurs des études technologiques,
+
+Vu le décret n° 93-314 du 8 février 1993, portant statut particulier du corps des enseignants technologues, ensemble les textes qui l'ont modifié ou complété et notamment le décret n° 2012-1718 du 4 septembre 2012,
+
+Vu le décret n° 2001-2591 du 9 novembre 2001, fixant le régime de rémunération du corps des enseignants technologues, ensemble les textes qui l'ont modifié et notamment le décret n° 2011-3328 du 27 octobre 2011,
+
+Vu le décret n° 2009-911 du 4 avril 2009, fixant les montants de l'indemnité spécifique allouée au corps des enseignants technologues et modifiant le décret n° 2001-2591 du 9 novembre 2001, fixant le régime de rémunération du corps des enseignants technologues,
+
+Vu le décret n° 2013-1372 du 15 mars 2013, portant nomination des membres du gouvernement,
+
+Vu l'avis du ministre des finances,
+
+Vu l'avis du tribunal administratif,
+
+Vu la délibération du conseil des ministres et après information du Président de la République.
+
+Décrète :
