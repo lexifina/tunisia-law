@@ -1,0 +1,2 @@
+Par décret n° 2013-1738 du 14 mai 2013.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Monsieur Hédi Badri, administrateur conseiller de la santé publique, chef de service des corps des enseignants para-médical et techniciens supérieurs à la sous-direction du personnel para-médical à la direction des ressources humaines à la direction générale des services communs au ministère de la santé.
