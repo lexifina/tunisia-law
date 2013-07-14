@@ -1,0 +1,2 @@
+Par décret n° 2013-2783 du 21 juin 2013.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est attribuée à Madame Sarra Zaafrani épouse Zenzri, ingénieur général, directeur de l'unité de gestion par objectifs pour la réalisation des projets des auto-routes (l'auto-route Sfax - Gabès et l'auto-route Oued Ezzarga - Bou Salem) relevant de la direction générale des ponts et chaussées au ministère de l'équipement et de l'environnement (secteur de l'équipement).
