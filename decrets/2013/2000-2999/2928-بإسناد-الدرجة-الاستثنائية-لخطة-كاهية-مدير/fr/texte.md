@@ -1,0 +1,2 @@
+Par décret n° 2013-2928 du 10 juillet 2013.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est attribuée à Monsieur Hamza Dhahri, administrateur conseiller de la santé publique, sous-directeur de l'organisation et de l'informatique à la direction de l'organisation, des méthodes et de l'informatique à la direction générale des services communs au ministère de la santé.
