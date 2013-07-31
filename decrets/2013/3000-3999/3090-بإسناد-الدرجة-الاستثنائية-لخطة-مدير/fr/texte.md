@@ -1,0 +1,2 @@
+Par décret n° 2013-3090 du 15 juillet 2013.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale est accordée à Madame Meriam Hadj Belgacem épouse Allagui, administrateur conseiller, chargée des fonctions de directeur des affaires juridiques à la direction générale des affaires juridiques et du contentieux au ministère de l'enseignement supérieur et de la recherche scientifique.
