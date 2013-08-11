@@ -1,0 +1,2 @@
+Par décret n° 2013-3126 du 15 juillet 2013.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale est attribuée à Madame Wafa Hammami épouse Ghannay, administrateur de la santé publique, chef de service de la rémunération à la sous-direction de la formation, de l'action sociale et de la rémunération à la direction des ressources humaines à l'hôpital « Hédi Chaker » de Sfax.
