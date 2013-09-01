@@ -1,0 +1,2 @@
+Par décret n° 2013-3336 du 14 août 2013.
+La classe exceptionnelle à l'emploi de sous-directeur est accordée à Madame Ilham Bramli épouse Gadwari, administrateur en chef des domaines de l'Etat et des affaires foncières, sous-directeur du recensement du domaine public maritime et hydraulique à la direction générale du recensement des biens publics au ministère des domaines de l'Etat et des affaires foncières.
