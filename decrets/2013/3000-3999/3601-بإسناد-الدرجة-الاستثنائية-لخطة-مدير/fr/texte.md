@@ -1,0 +1,2 @@
+Par décret n° 2013-3601 du 26 août 2013.
+Est accordée la classe exceptionnelle à l’emploi de directeur d'administration centrale à Madame Saloua Dammak épouse Khairallah, inspecteur général des communications, inspecteur directeur des technologies de l'information et de la communication à l'inspection générale des technologies de l'information et de la communication au ministère des technologies de l'information et de la communication.
