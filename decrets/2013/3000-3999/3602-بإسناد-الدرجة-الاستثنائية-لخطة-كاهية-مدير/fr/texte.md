@@ -1,0 +1,2 @@
+Par décret n° 2013-3602 du 26 août 2013.
+Est accordée la classe exceptionnelle à l’emploi de sous- directeur d'administration centrale à Monsieur Moncef Kachti, inspecteur en chef des communications, inspecteur directeur adjoint des technologies de l'information et de la communication à l'inspection générale des technologies de l'information et de la communication au ministère des technologies de l'information et de la communication.
