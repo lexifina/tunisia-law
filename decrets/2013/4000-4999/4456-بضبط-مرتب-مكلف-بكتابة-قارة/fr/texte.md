@@ -1,0 +1,3 @@
+Par décret n° 2013-4456 du 10 octobre 2013.
+Monsieur Mohamed Sofiene Chaouachi, inspecteur en chef des services financiers, chargé du secrétariat permanent de la commission nationale de gestion d'avoirs et des biens objet de confiscation ou de récupération en faveur de l'Etat, perçoit un traitement mensuel égal au traitement d'un chef d'entreprise publique de catégorie exceptionnelle et jouit des mêmes avantages qui lui sont accordés.
+Le traitement mentionné dans le présent décret ne peut pas être cumulé avec tout autre traitement, salaire, pension ou autres indemnités publiques à l'exception de l'indemnité familiale.
