@@ -1,0 +1,2 @@
+Par décret n° 2013-4731 du 18 novembre 2013.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale, est attribuée à Monsieur Hedi Chébéli, ingénieur en chef, sous- directeur du milieu rural à la direction de la qualité de la vie, relevant de la direction générale de l'environnement et de la qualité de vie au ministère de l'équipement et de l'environnement (secteur de l'environnement).
