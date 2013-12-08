@@ -1,0 +1,2 @@
+Par décret n° 2013-4734 du 18 novembre 2013.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale, est attribuée à Madame Dhekra El Gharbi épouse Mézlini, ingénieur principal, chef de service des programmes et des instruments de la lutte contre la pollution industrielle, à la direction de l'environnement industriel relevant de la direction générale de l'environnement et de la qualité de vie au ministère de l'équipement et de l'environnement (secteur de l'environnement).
