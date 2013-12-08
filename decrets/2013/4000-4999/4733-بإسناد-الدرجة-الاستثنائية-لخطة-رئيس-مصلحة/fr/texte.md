@@ -1,0 +1,2 @@
+Par décret n° 2013-4733 du 18 novembre 2013.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale, est attribuée à Madame Hazar El Belli épouse Abdelkafi, ingénieur en chef, chef de service de la biodiversité et du développement du patrimoine génétique, à la direction de l'écologie et des milieux naturels relevant de la direction générale de l'environnement et de la qualité de vie au ministère de l'équipement et de l'environnement (secteur de l'environnement).
