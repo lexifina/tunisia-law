@@ -1,0 +1,2 @@
+Par décret n° 2013-4735 du 18 novembre 2013.
+La classe exceptionnelle à l'emploi de chef de service d'administration centrale, est attribuée à Madame Aouatef El Arbi épouse El Messei, ingénieur principal, chef de service du suivi des programmes d'assainissement, à la direction de la qualité de vie relevant de la direction générale de l'environnement et de la qualité de vie, au ministère de l'équipement et de l'environnement (secteur de l'environnement).
