@@ -1,0 +1,2 @@
+Par décret n° 2013-5133 du 12 décembre 2013.
+Une gratification exceptionnelle est attribuée sous forme d'une promotion d'un grade à Mademoiselle Hanene Abdellaoui, ingénieur principal à la direction générale de la synthèse et analyse des dépenses au comité général de l'administration du budget de l'Etat au ministère des finances, et ce, conformément à l'article 112 (quinquies) de la loi n° 83-112 du 12 décembre 1983.
