@@ -1,0 +1,2 @@
+Par décret n° 2014-76 du 15 janvier 2014.
+Monsieur Hamdaoui Ali, agent de constatation des services financiers à la manufacture des tabacs de Kairouan (ministère des finances), est maintenu en activité, à compter du 1er septembre 2013 jusqu'à la régularisation de sa situation administrative conformément aux dispositions du décret n° 2012-3256 du 13 décembre 2012, fixant les procédures de réintégration des agents publics ayant bénéficié de l'amnistie générale et de la régularisation de leurs situations administratives.
