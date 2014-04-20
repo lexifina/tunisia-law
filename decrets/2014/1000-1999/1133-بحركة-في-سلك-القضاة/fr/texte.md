@@ -1,0 +1,72 @@
+Par décret n° 2014-1133 du 7 avril 2014.
+Les magistrats dont les noms suivent sont nommés aux postes ci-après :
+Troisième grade
+*A compter du 11 février 2012 :
+- Fahima Ksontini conseiller à la cour de cassation avocat général à la cour de cassation,
+- Noura Hamdi avocat général à la cour de cassation conseiller à la cour de cassation.
+* A compter du 2 janvier 2014 :
+- Imed Darouiche juge de 3ème grade directeur général de l'institut supérieur de la magistrature,
+- Riadh Essid directeur général de l'institut supérieur de la magistrature directeur général du centre d'études juridiques et judiciaires,
+- Hdhili Manai directeur général du centre d'études juridiques et judiciaires président de chambre à la cour de cassation,
+- Hédi Guediri juge de 3ème grade avocat général directeur des affaires judiciaires,
+- Adel Jeridi président de chambre criminelle au tribunal de première instance de Tunis, président de chambre criminelle à la cour d'appel de Tunis,
+- Fatma Ben Dabouba juge de 3ème grade près la direction des services judiciaires avocat général à ladite direction,
+- Kamel Eddine Ben Hassan juge de 3ème grade près la direction des services judiciaires avocat général à ladite direction,
+- Fatma Zahra Abbès conseiller à la cour de cassation chef de cellule au centre d'études juridiques et judiciaires,
+- Hichem Lasaad avocat général à la cour de cassation président de chambre criminelle au tribunal de première instance de Tunis,
+- Mohsen Dhaouadi président de la chambre criminelle au tribunal de 1ère instance de Bizerte président de la chambre criminelle au tribunal de 1ère instance de Béja,
+- Habib Ben Issa président de la chambre criminelle au tribunal de 1ère instance de Béja président de la chambre criminelle au tribunal de 1ère instance de Bizerte,
+- Hédi Ben Abdallah juge de 3ème grade à la cour d'appel de Sousse président de la chambre criminelle au tribunal de 1ère instance de Kasserine,
+- Abdelbeki Krid juge de 3ème grade à la cour d'appel de Sousse président de chambre à la cour d'appel de Monastir,
+- Neila Abbassi juge de 3ème grade à la cour d'appel de Tunis conseiller à la cour de cassation,
+- Khaoula Gouider juge de 3ème grade à la cour d'appel de Tunis conseiller à la cour de cassation,
+- Samira Haouioui juge de 3ème grade à la cour d'appel de Tunis avocat général à la cour de cassation,
+- Mohamed Naceur Mejri juge au tribunal de 1ère instance de Médnine juge de 3ème grade à la cour d'appel de Tunis,
+- Habib Mosbahi juge de 3ème grade à la cour d'appel de Tunis juge de 3ème grade à la cour d'appel de Nabeul,
+- Mahdi Atig juge de 3ème grade au parquet à la cour d'appel de Sfax juge de 3ème grade à la cour d'appel de Sousse,
+- Mourad Turki juge de 3ème grade à la cour d'appel de Sfax juge de 3ème grade au parquet à la cour d'appel de Sfax,
+- Sondés Chtioui conseiller de chambre criminelle au tribunal de 1ère instance de Sfax, juge de 3ème grade à la cour d'appel de Tunis,
+- Mouna Snoussi conseiller à la cour d'appel de Monastir juge de 3ème grade à la cour d'appel de Nabeul,
+- Belgacem Ben Brahim juge de 3ème grade à la cour d'appel de Nabeul juge de 3ème grade à la cour d'appel de Monastir,
+- Sadok El Abed juge de 3ème grade à la cour d'appel de Nabeul juge de 3ème grade à la cour d'appel de Sousse.
+Deuxième grade
+* A compter du 2 janvier 2014 :
+- Méjda Riahi conseiller à la cour d'appel de Tunis vice président au tribunal de 1ère instance de l'Ariana,
+- Hassan Mekki Youssef conseiller de la chambre criminelle au tribunal de 1ère instance de Monastir vice président au tribunal de 1ère instance de Monastir,
+- Melek Lamouchi Chebbi conseiller à la cour d'appel de Monastir conseiller de la chambre criminelle au tribunal de 1ère instance de Monastir,
+- Khadija Mzoughi juge de 2ème grade au tribunal de 1ère instance de l'Ariana conseiller à la cour d'appel de Tunis,
+- Asma Charkaoui juge de 2ème grade au tribunal de 1ère instance de Tunis conseiller à la cour d'appel de Tunis,
+- Michket Slama juge de 2ème grade au tribunal de 1ère instance de Tunis conseiller à la cour d'appel de Tunis,
+- Kamel Jemaîi juge d'exécution des peines au tribunal de 1ère instance de Gabès juge d'instruction au tribunal de 1ère instance de Gabès,
+- Ali Rhaymia juge d'instruction au tribunal de 1ère instance de Gabès juge d'exécution des peines au tribunal de 1ère instance de Gabès,
+- Lotfi Athmouni conseiller à la cour d'appel de Médenine conseiller de la chambre criminelle au tribunal de 1ère instance de Kairouan,
+- Nizar Mejlissi conseiller de la chambre criminelle au tribunal de 1ère instance de Kairouan conseiller à la cour d'appel de Médenine.
+Premier grade
+*A compter du 2 janvier 2014 :
+- Inès Fatmi juge du registre de commerce au tribunal de 1ère instance de Ben Arous juge du registre de commerce au tribunal de 1ère instance de la Manouba,
+- Sonia Mahwachi juge du registre de commerce au tribunal de 1ère instance de la Manouba juge du registre de commerce au tribunal de 1ère instance de Ben Arous,
+- Wided Naccach juge de la sécurité sociale au tribunal de 1ère instance de Zaghouan juge du séquestre et de la liquidation au tribunal de 1ère instance de l'Ariana,
+- Mourad Ben Larbi Boulaarès substitut du procureur de la République près le tribunal de première instance de Siliana substitut du procureur de la République près le tribunal de première instance de la Manouba,
+- Sofien Yousfi juge du séquestre et de la liquidation au tribunal de 1ère instance de l'Ariana juge au tribunal de 1ère instance de Kairouan,
+- Wissal Déssi juge au tribunal de 1ère instance de Grombalia juge au tribunal de 1ère instance de Tunis,
+- Warda Chebbi juge au tribunal de 1ère instance de Zaghouan juge au tribunal de 1ère instance de Grombalia,
+- Hela Gheni juge au tribunal de 1ère instance de Zaghouan juge au tribunal de 1ère instance de Nabeul,
+- Imen Mliti juge au tribunal de 1ère instance de Kairouan juge au tribunal de 1ère instance de Ben Arous,
+- Ahmed Brahmi juge de la sécurité sociale au tribunal de 1ère instance de Sousse juge du registre de commerce au tribunal de 1ère instance de Sousse 2,
+- Ali Souibgui juge au tribunal de 1ère instance de Ben Arous juge au tribunal de 1ère instance de Kasserine,
+- Achraf Mejri juge au tribunal immobilier juge au tribunal de 1ère instance de Bizerte,
+- Dorsaf Tajini juge au tribunal de 1ère instance de Grombalia juge au tribunal immobilier,
+- Mohamed Ihab Hamrouni juge au tribunal immobilier juge au tribunal de 1ère instance de Grombalia,
+- Mounir Riahi juge au tribunal de 1ère instance de Grombalia juge au tribunal de 1ère instance de Sousse,
+- Sondès Dhambri juge au tribunal de 1ère instance de Sousse juge au tribunal de 1ère instance de Grombalia,
+- Raja Klaii juge au tribunal de 1ère instance de Tunis juge au tribunal de 1ère instance de Ben Arous,
+- Sabeur Yahyaoui juge au tribunal de 1ère instance de Ben Arous juge au tribunal de 1ère instance de Tunis,
+- Nizar Azizi juge au tribunal de 1ère instance de la Manouba juge au tribunal de 1ère instance de Béja,
+- Sabeur Ferchichi juge au tribunal de 1ère instance de Béja juge au tribunal de 1ère instance de la Manouba,
+- Olfa Ben Belaid juge au tribunal de 1ère instance de Béja juge au tribunal de 1ère instance de Mahdia,
+- Saida El-kar juge au tribunal de 1ère instance de Mahdia juge au tribunal de 1ère instance de Béja,
+- Slim Masmoudi juge au tribunal de 1ère instance de Mahdia juge au tribunal de 1ère instance de Sfax 2,
+- Nessima Souhail juge au tribunal de 1ère instance de Sfax 2 juge au tribunal de 1ère instance de Mahdia,
+- Abdelmajid Ben Moussa juge chargé des fonctions de substitut du procureur de la République près le tribunal de première instance de Tozeur juge au tribunal de 1ère instance de Ben Arous,
+- Soumaya Bent Najib Mhirsi juge au tribunal de 1ère instance de Kairouan juge au tribunal de 1ère instance de Sousse 2,
+- Moez Ghribi juge au tribunal de 1ère instance du Kef juge au tribunal de 1ère instance de l'Ariana.
