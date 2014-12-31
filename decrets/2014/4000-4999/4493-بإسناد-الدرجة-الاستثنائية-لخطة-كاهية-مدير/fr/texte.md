@@ -1,0 +1,2 @@
+Par décret n° 2014-4493 du 9 décembre 2014.
+La classe exceptionnelle à l'emploi de sous-directeur d'administration centrale est attribuée à Monsieur Mohamed Sami Koussaier, professeur principal d'éducation physique, chargé des fonctions de sous-directeur de la programmation et de la détection à la direction du sport d'élite à la direction générale du sport au ministère de la jeunesse, des sports, de la femme et de la famille.
