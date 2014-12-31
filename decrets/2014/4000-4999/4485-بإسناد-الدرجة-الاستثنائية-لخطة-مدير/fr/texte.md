@@ -1,0 +1,2 @@
+Par décret n° 2014-4485 du 9 décembre 2014.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale, est attribuée à Madame Naouel Boujnah épouse Laâdhari, gestionnaire en chef de documents et d'archives, chargée des fonctions de directeur de la gestion des documents et de la documentation à la direction générale des services communs au ministère de la jeunesse, des sports, de la femme et de la famille.
