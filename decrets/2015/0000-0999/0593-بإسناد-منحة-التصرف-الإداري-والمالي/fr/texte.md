@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2015-593 du 23 juin 2015.
+Conformément aux dispositions du décret n° 91-804 du 25 mai 1991, Monsieur Mohamed Dhrif, administrateur en chef de l'enseignement supérieur et de la recherche scientifique, directeur des affaires financières à la direction générale des services communs au ministère de l'enseignement supérieur et de la recherche scientifique bénéficie de l'indemnité de gestion administrative et financière.
