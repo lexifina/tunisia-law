@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2015-846 du 15 juillet 2015.
+La classe exceptionnelle à l'emploi de directeur d'administration centrale, est attribuée à Monsieur Ali Mohsen, professeur principal de l'enseignement secondaire, chargé des fonctions de directeur des bourses et des prêts à la direction générale des affaires estudiantines au ministère de l'enseignement supérieur et de la recherche scientifique.
