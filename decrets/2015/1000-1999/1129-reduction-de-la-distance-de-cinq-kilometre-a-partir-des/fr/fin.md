@@ -1,0 +1,13 @@
+Tunis, le 17 août 2015.
+
+Pour Contreseing
+
+Le ministre de l'équipement, de l’habitat et de l’aménagement du territoire
+
+Mohamed Salah Arfaoui
+
+Le ministre du commerce
+
+Ridha Lahouel Le Chef du Gouvernement
+
+Habib Essid
