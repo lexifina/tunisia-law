@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2016-48 du 12 janvier 2016.
+Sont abrogées les dispositions du décret gouvernemental n° 2015-¬1486 du 16 octobre 2015, relatif au maintien en activité de Monsieur Jameleddine Boudriga, professeur principal émérite, chargé des fonctions de directeur du cycle préparatoire et de l'enseignement secondaire au commissariat régional de l'éducation à Sousse, pour une période d'une année, à compter du 1er juillet 2015.
