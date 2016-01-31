@@ -1,0 +1,17 @@
+Tunis, le 26 janvier 2016.
+
+Pour Contreseing
+
+Le ministre des finances
+
+Slim Chaker
+
+Le ministre de l'éducation
+
+Neji Jalloul
+
+Le ministre de l'enseignement supérieur et de la recherche scientifique
+
+Chiheb Bouden Le Chef du Gouvernement
+
+Habib Essid
