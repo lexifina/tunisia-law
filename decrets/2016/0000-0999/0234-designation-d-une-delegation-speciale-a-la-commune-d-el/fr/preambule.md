@@ -1,0 +1,17 @@
+Décret gouvernemental n° 2016-234 du 11 janvier 2016, portant désignation d'une délégation spéciale à la commune d'El Faouar du gouvernorat de Kébili.
+
+Le chef du gouvernement,
+
+Sur proposition du ministre de l'intérieur,
+
+Vu la constitution,
+
+Vu la loi organique des communes promulguée par la loi n° 75-33 du 14 mai 1975, ensemble les textes qui l'ont modifiée ou complétée et notamment la loi organique n° 2008-57 du 4 août 2008 dans son article 12,
+
+Vu le décret gouvernemental n° 2015-1265 du 11 septembre 2015, portant création de la commune d'El Faouar,
+
+Vu le décret Présidentiel n° 2015-35 du 6 février 2015, portant nomination du chef du gouvernement et de ses membres,
+
+Après la délibération du conseil des ministres.
+
+Prend le décret gouvernemental dont la teneur suit :
