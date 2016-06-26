@@ -1,0 +1,9 @@
+Tunis, le 10 mai 2016.
+
+Pour Contreseing
+
+Le ministre des finances
+
+Slim Chaker Le Chef du Gouvernement
+
+Habib Essid
