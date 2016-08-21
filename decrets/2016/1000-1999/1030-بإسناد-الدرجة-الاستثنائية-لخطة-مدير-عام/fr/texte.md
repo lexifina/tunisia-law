@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2016-1030 du 4 août 2016.
+La classe exceptionnelle à l'emploi de directeur général d'administration centrale, est attribuée à Monsieur Ahmed Gharbi, professeur principal d'éducation physique, chargé des fonctions de commissaire régional de la jeunesse, des sports et de l'éducation physique de Béja au ministère de la jeunesse et des sports, à compter du 13 juillet 2016.
