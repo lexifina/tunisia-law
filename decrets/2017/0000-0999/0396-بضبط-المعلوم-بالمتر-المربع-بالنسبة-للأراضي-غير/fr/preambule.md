@@ -1,0 +1,25 @@
+¬Décret gouvernemental n° 2017-396 du 28 mars 2017, relatif à la détermination du montant de la taxe par mètre carré des terrains non bâtis.
+
+Le chef du gouvernement,
+
+Sur proposition du ministre des affaires locales et de l'environnement,
+
+Vu la constitution,
+
+Vu le code de la comptabilité publique promulgué par la loi n° 73-81 du 31 décembre 1973, tel que modifié ou complété par les textes subséquents et notamment la loi n° 2015-53 du 25 décembre 2015, portant loi de finances pour l'année 2016,
+
+Vu la loi organique des communes promulguée par la loi n° 75-33 du 14 mai 1975, telle que modifiée ou complétée par les textes subséquents et notamment la loi organique n° 2008-57 du 4 août 2008,
+
+Vu la loi n° 75-35 du 14 mai 1975, relative à la loi organique du budget des collectivités locales, telle que modifiée et complétée par les textes subséquents et notamment la loi organique n° 2007-65 du 18 décembre 2007,
+
+Vu la loi organique n° 89-11 du 4 février 1989, relative aux conseils régionaux, telle que complétée par la loi organique n° 93-119 du 27 décembre 1993,
+
+Vu le code de la fiscalité locale promulgué par la loi n° 97-11 du 3 février 1997, tel que modifié ou complété par les textes subséquents et notamment la loi n° 2015-53 du 25 décembre 2015, portant loi de finances pour l'année 2016 et notamment son article 33,
+
+Vu le décret n° 2007-1186 du 14 mai 2007, relatif à la détermination du montant de la taxe par mètre carré des terrains non bâtis,
+
+Vu le décret Présidentiel n° 2016-107 du 27 août 2016, portant nomination du chef du gouvernement et de ses membres,
+
+Vu l'avis du tribunal administratif.
+
+Prend le décret gouvernemental dont la teneur suit :
