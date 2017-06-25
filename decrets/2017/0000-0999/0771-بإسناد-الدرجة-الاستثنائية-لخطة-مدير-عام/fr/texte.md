@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2017-771 du 13 juin 2017.
+La classe exceptionnelle à l'emploi de directeur général d'administration centrale est attribuée à Monsieur Taoufik Ben Cheikh Ibrahim, inspecteur principal de l'éducation physique et des sports, chargé des fonctions de commissaire régional de la jeunesse, des sports et de l'éducation physique de Tunis au ministère des affaires de la jeunesse et du sport.
