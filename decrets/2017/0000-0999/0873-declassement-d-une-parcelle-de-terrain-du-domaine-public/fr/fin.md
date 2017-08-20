@@ -1,0 +1,13 @@
+Tunis, le 31 juillet 2017.
+
+Pour Contreseing
+
+Le ministre de l'équipement, de l’habitat et de l’aménagement du territoire
+
+Mohamed Salah Arfaoui
+
+Le ministre du transport
+
+Anis Ghedira Le Chef du Gouvernement
+
+Youssef Chahed
