@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2017-1204 du 30 octobre 2017.
+Le congé pour la création d'une entreprise dans une zone de développement régional accordé à Monsieur Hssairi Faicel, ingénieur principal au commissariat régional au développement agricole de Tozeur, au ministère de l'agriculture, des ressources hydrauliques et de la pêche, est renouvelé pour une deuxième année, à compter du 9 février 2017.
