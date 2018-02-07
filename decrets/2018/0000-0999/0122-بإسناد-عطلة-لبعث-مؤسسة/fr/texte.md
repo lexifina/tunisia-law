@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2018-122 du 31 janvier 2018.
+Le congé pour la création d'une entreprise octroyé à Monsieur Noureddine Achouri, ouvrier catégorie 5 au commissariat régional au développement agricole de Sidi Bouzid au ministère de l'agriculture, des ressources hydrauliques et de la pêche dans une zone d'encouragement de développement régional, est renouvelé pour une troisième année, à compter du 17 août 2017.
