@@ -1,0 +1,13 @@
+Tunis, le 13 avril 2018.
+
+Pour Contreseing
+
+Le ministre des finances Mouhamed Ridha Chalghoum
+
+La ministre des affaires
+
+de la jeunesse et du sport
+
+Majdouline Cherni Le Chef du Gouvernement
+
+Youssef Chahed
