@@ -1,0 +1,11 @@
+# Décret gouvernemental n° 2018-676 du 7 août 2018, portant fixation du nombre des membres du conseil national du dialogue social.
+
+أمر حكومي عدد 676 لسنة 2018 مؤرخ في 7 أوت 2018 يتعلق بضبط عدد أعضاء المجلس الوطني للحوار الاجتماعي.
+
+- Publication : JORT n° 64 du 10/08/2018, p. 2689-2690
+- Signature : 2018-08-07
+- Entrée en vigueur retenue : 2018-08-15 (law-93-64)
+- Ministère : وزارة الشؤون الاجتماعية
+- Texte arabe (qui fait foi) : les fichiers de ce dossier ; traduction française publiée par l'IORT : `fr/`
+- Source : Imprimerie Officielle de la République Tunisienne, recherche de textes du JORT (http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT)
+
