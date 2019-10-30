@@ -1,0 +1,45 @@
+Décret gouvernemental n° 2019-938 du 16 octobre 2019, modifiant et complétant le décret gouvernemental n° 2016-1164 du 10 août 2016, portant organisation du ministère du développement, de l’investissement et de la coopération internationale.
+
+Le chef du gouvernement,
+
+Sur proposition du ministre du développement, de l’investissement et de la coopération internationale,
+
+Vu la constitution,
+
+Vu la loi n° 83-112 du 12 décembre 1983, portant statut général des personnels de l’Etat, des collectivités publiques et des établissements publics à caractère administratif, ensemble les textes qui l’ont modifiée ou complétée,
+
+Vu la loi n° 2015-33 du 17 août 2015, portant fixation des emplois civils supérieurs conformément aux dispositions de l’article 92 de la constitution,
+
+Vu le décret n° 80-526 du 8 mai 1980, fixant le régime applicable aux chargés de mission auprès des cabinets ministériels, tel que modifié par le décret n° 2000-1182 du 22 mai 2000,
+
+Vu le décret n° 88-1981 du 13 décembre 1988, fixant les conditions et les procédures de gestion des archives courantes et archives intermédiaires, du tri et élimination des archives, du versement des archives et de la communication des archives publiques, tel que modifié par le décret n° 98-2548 du 28 décembre 1998,
+
+Vu le décret n° 92-1721 du 21 septembre 1992, fixant les attributions du ministère de la coopération internationale et de l’investissement extérieur,
+
+Vu le décret n° 93-1549 du 26 juillet 1993, portant création des bureaux des relations avec le citoyen, tel que modifié par le décret n° 93-2398 du 29 novembre 1993 et le décret n° 98-1152 du 25 mai 1998,
+
+Vu le décret n° 96-49 du 16 janvier 1996, fixant le contenu des plans de mise à niveau de l’administration et les modalités de leur élaboration, réalisation et suivi,
+
+Vu le décret n° 96-270 du 14 février 1996, fixant les attributions du ministère du développement économique, tel que modifié et complété par le décret n° 96-1225 du 1er juillet 1996,
+
+Vu le décret n° 2002-2198 du 7 octobre 2002, relatif aux modalités d’exercice de la tutelle sur les établissements publics n’ayant pas le caractère administratif, aux modalités d’approbation de leurs actes de gestion, aux modes et aux conditions de désignation des membres des conseils d’établissement et à la fixation des obligations mises à leur charge,
+
+Vu le décret n° 2002-3011 du 11 novembre 2002, portant rattachement des structures relevant des ex-ministères du développement économique et de la coopération internationale et de l'investissement extérieur au ministère de développement et de la coopération internationale,
+
+Vu le décret n° 2005-910 du 24 mars 2005, portant désignation de l’autorité de tutelle sur les établissements publics à caractère non administratif, et l’ensemble les textes qui l’ont modifié ou complété, notamment le décret n° 2010-3170 du 13 décembre 2010,
+
+Vu le décret n° 2006-1245 du 24 avril 2006, fixant le régime d’attribution et de retrait des emplois fonctionnels d’administration centrale,
+
+Vu le décret gouvernemental n° 2016-1164 du 10 août 2016, portant organisation du ministère du développement, de l’investissement et de la coopération internationale,
+
+Vu le décret Présidentiel n° 2016-107 du 27 août 2016 portant nomination du chef du gouvernement et de ses membres,
+
+Vu le décret Présidentiel n° 2018-125 du 14 novembre 2018, portant nomination de membres du gouvernement,
+
+Vu le décret gouvernemental n° 2017-394 du 29 mars 2017 portant création du cadre unifié pour l’évaluation et la gestion des investissements publics,
+
+Vu l'avis du tribunal administratif,
+
+Après la délibération du conseil des ministres.
+
+Prend le décret gouvernemental dont la teneur suit :
