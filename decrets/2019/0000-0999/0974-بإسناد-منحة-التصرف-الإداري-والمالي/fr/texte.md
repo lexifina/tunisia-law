@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2019-974 du 28 octobre 2019.
+L'indemnité de gestion administrative et financière est attribuée à Monsieur Montacer El Maleh, administrateur général de l'enseignement supérieur et de la recherche scientifique directeur des ressources humaines et de développement des compétences à la direction générale des affaires administratives, financières et des moyens généraux au ministère du transport.
