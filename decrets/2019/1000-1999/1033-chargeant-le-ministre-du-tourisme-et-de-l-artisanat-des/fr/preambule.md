@@ -1,0 +1,17 @@
+Décret gouvernemental n° 2019-1033 du 14 novembre 2019, chargeant le ministre du tourisme et de l’artisanat, des fonctions du ministre du transport par intérim.
+
+Le chef du gouvernement,
+
+Vu la constitution et notamment son article 90,
+
+Vu la loi organique n° 2014-16 du 26 mai 2014 relative aux élections et référendums, notamment son article 38,
+
+Vu le décret Présidentiel n° 2016-107 du 27 août 2016, portant nomination du chef du gouvernement et de ses membres,
+
+Vu le décret Présidentiel n° 2018-125 du 14 novembre2018, portant nomination de membres du gouvernement,
+
+Vu la décision de l’instance supérieure indépendante pour les élections n° 2019-30 du 8 novembre 2019, relatif à la proclamation des résultats définitifs des élections législatives pour l’année 2019,
+
+Après la délibération du conseil des ministres.
+
+Prend le décret gouvernemental dont la teneur suit :
