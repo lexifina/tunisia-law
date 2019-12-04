@@ -1,0 +1,2 @@
+Par décret gouvernemental n° 2019-1103 du 22 novembre 2019.
+Le congé pour la création d'une entreprise octroyé à Monsieur Hichem Rouabhia, ouvrier catégorie 4 au commissariat régional au développement agricole du Kef au ministère de l'agriculture, des ressources hydrauliques et de la pêche dans une zone d'encouragement de développement régional, est renouvelé pour une troisième année à compter du 19 juin 2019.
