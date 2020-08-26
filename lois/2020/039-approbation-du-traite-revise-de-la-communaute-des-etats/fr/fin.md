@@ -1,0 +1,11 @@
+Tunis, le 13 août 2020.
+
+Le Président de la République
+
+Kaïs Saïed
+
+____________
+
+(1) Travaux préparatoires :
+
+Discussion et adoption par l’Assemblée des représentants du peuple dans sa séance du 28 juillet 2020.
