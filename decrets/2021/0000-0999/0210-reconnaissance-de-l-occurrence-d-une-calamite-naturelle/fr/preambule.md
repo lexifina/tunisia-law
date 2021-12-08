@@ -1,0 +1,31 @@
+Décret Présidentiel n° 2021-210 du 29 novembre 2021, portant reconnaissance de l’occurrence d’une calamité naturelle concernée par l’intervention du fonds d’indemnisation des dommages agricoles dus aux calamités naturelles.
+
+Le Président de la République,
+
+Sur proposition du ministre de l’agriculture, des ressources hydrauliques et de la pêche maritime,
+
+Vu la Constitution,
+
+Vu le décret Présidentiel n° 2021-117 du 22 septembre 2021, relatif aux mesures exceptionnelles,
+
+Vu la loi n° 2017-66 du 18 décembre 2017, portant loi de finances pour l’année 2018, notamment son article 17,
+
+Vu le décret n° 2001-419 du 13 février 2001, fixant les attributions du ministère de l’agriculture,
+
+Vu le décret n° 2001-420 du 13 février 2001, portant organisation du ministère de l'agriculture, ensemble les textes qui l'ont modifié ou complété dont le dernier en date le décret gouvernemental n° 2018-503 du 31 mai 2018,
+
+Vu le décret gouvernemental n° 2018-821 du 9 octobre 2018, fixant les activités concernées par les interventions du Fonds d’indemnisation des dommages agricoles dus aux calamités naturelles ainsi que les modalités de son fonctionnement et les conditions de son intervention, notamment son article 13,
+
+Vu le décret gouvernemental n° 2018-822 du 9 octobre 2018, fixant la contribution des déclarants au Fonds d’indemnisation des dommages agricoles dus aux calamités naturelles et les critères, conditions et mécanismes d’indemnisation et les modalités de son calcul,
+
+Vu le décret Présidentiel n° 2021-137 du 11 octobre 2021, portant nomination de la Cheffe du Gouvernement,
+
+Vu le décret Présidentiel n° 2021-138 du 11 octobre 2021, portant nomination des membres du Gouvernement,
+
+Vu le procès-verbal de la Commission nationale des calamités naturelles du 23 juin 2021,
+
+Vu l'avis du Tribunal administratif,
+
+Après délibération du Conseil des ministres.
+
+Prend le décret Présidentiel dont la teneur suit :
