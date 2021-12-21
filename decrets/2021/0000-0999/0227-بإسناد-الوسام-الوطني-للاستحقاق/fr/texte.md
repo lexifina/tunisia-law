@@ -1,0 +1,36 @@
+Par décret Présidentiel n° 2021-227 du 14 décembre 2021.
+L'Ordre national du mérite dans le secteur du sport est attribué aux personnes ci-après désignées Mesdames et Messieurs:
+Grand Officier :
+- Raoua Tlili,
+- Mohamed Farhat Chida,
+- Salah Mejri.
+Officier :
+- Rouay Jebabli,
+- Ahmed Ben Mosleh,
+- Yassine Guenichi,
+- Nourhène Belhaj Salem,
+- Mokhtar Mohamed Ghayaza,
+- Amrou Bouallegue,
+- Achref Gannouni,
+- Mourad El Mabrouk,
+- Ahmed Addami,
+- Omar Abada,
+- Oussama Marnaoui,
+- Makrem Ben Romdhane,
+- Zied Chennoufi,
+- Michael Brandon Roll,
+- Radhouane Slimane,
+- Mehdi Ben Cheikh,
+- Salim Mbarki,
+- Ahmed Kadhi,
+- Khaled Ben Slimane,
+- Ismaïl Moalla,
+- Mohamed Ali Ben Othmen,
+- Ilyès Karamosli,
+- Wassim Ben Tara,
+- Hamza Nagga,
+- Saddem Hmissi,
+- Omar Agrebi,
+- Mohamed Ayache,
+- Yassine Kassis,
+- Ali Bangui.
