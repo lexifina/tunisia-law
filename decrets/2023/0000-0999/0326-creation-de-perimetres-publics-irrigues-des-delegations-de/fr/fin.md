@@ -1,0 +1,13 @@
+Tunis, le 3 mai 2023.
+
+Pour Contreseing
+
+La Cheffe du Gouvernement
+
+Najla Bouden Romdhane
+
+Le ministre de l’agriculture, des ressources hydrauliques et de la pêche maritime
+
+Abdelmonem Belaati Le Président de la République
+
+Kaïs Saïed
