@@ -1,0 +1,11 @@
+Tunis, le 4 janvier 2024.
+
+Le Président de la République
+
+Kaïs Saïed
+
+____________
+
+(1) Travaux préparatoires :
+
+Discussion et adoption par l’Assemblée des représentants du peuple dans sa séance du 26 décembre 2023.
