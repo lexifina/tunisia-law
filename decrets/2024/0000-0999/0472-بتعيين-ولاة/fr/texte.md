@@ -1,0 +1,26 @@
+Par décret n° 2024-472 du 8 septembre 2024.
+Madame et Messieurs dont les noms suivent sont nommés :
+- Imed Boukhris : Gouverneur de Tunis.
+- Walid Sendid : Gouverneur de l’Ariana.
+- Wissem Mraidi : Gouverneur de Ben Arous en remplacement de de Monsieur Ezzeddine Chelbi.
+- Mahmoud Chaieb : Gouverneur de la Manouba en remplacement de Monsieur Mohamed Cheikhrouhou.
+- Hana Chouchani : Gouverneure de Nabeul en remplacement de Madame Sabeh Malek.
+- Salem Ben Yacoub : Gouverneur de Bizerte en remplacement de Monsieur Samir Abdellaoui.
+- Karim Brenji : Gouverneur de Zaghouan en remplacement de Monsieur Mohamed Elleuch.
+- Ahmed Ben Kharrat : Gouverneur de Béja.
+- Hichem Hsoumi : Gouverneur de Jendouba en remplacement de Monsieur Samir Kouka.
+- Walid Kaâbia : Gouverneur du Kef.
+- Khaled Ouaari : Gouverneur de Siliana en remplacement de Monsieur Walid Abassi.
+- Dhaker Bargaoui : Gouverneur de Kairouan.
+- Sofiane Tanfouri : Gouverneur de Sousse en remplacement de Monsieur Nabil Ferjani.
+- Aissa Moussa : Gouverneur de Monastir.
+- Anis Laadhari : Gouverneur de Mahdia.
+- Mohamed Hajri : Gouverneur de Sfax.
+- Fayçal Bessaoudi : Gouverneur de Sidi Bouzid en remplacement de Monsieur Abdelhalim Hamdi.
+- Zied Trabelsi : Gouverneur de Kasserine en remplacement de Monsieur Ridha Rakbani.
+- Slim Frouja : Gouverneur de Gafsa en remplacement de Monsieur Nader Hamdouni.
+- Ridha Ncibi : Gouverneur de Gabès.
+- Chahine Zribi : Gouverneur de Tozeur en remplacement de Monsieur Aymen Béjaoui.
+- Moez Labidi : Gouverneur de Kébili en remplacement de Monsieur Mohamed Taib Khelifi.
+- Walid Taboubi : Gouverneur de Médenine en remplacement de Monsieur Said Ben Zayed.
+- Amir Gabsi : Gouverneur de Tataouine en remplacement de Monsieur Hafedh Fitouri.
