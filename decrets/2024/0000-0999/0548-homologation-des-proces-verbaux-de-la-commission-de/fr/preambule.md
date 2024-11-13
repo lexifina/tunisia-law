@@ -1,0 +1,25 @@
+Décret n° 2024-548 du 7 novembre 2024, portant homologation des procès-verbaux de la commission de reconnaissance et de délimitation des terrains relevant du domaine privé de l'Etat du gouvernorat de Sfax (délégations de Sfax Sud, Agareb, Sfax Ville et Sakiet Eddaïer).
+
+Le Président de la République,
+
+Vu la Constitution,
+
+Vu le décret Beylical du 18 juin 1918, relatif à la gestion et à l'aliénation du domaine privé immobilier de l'Etat et notamment ses articles 1er (paragraphe 2 de l'alinéa 2) et de 5 à 12,
+
+Vu le code des droits réels, tel que promulgué par loi n° 65-5 du 12 février 1965 et les textes ultérieurs le complétant et le modifiant,
+
+Vu la loi n° 92-44 du 4 mai 1992, portant transfert de certaines attributions des ministres des finances et de l'agriculture au ministre chargé des domaines de l'Etat et des affaires foncières,
+
+Vu le décret n° 90-999 du 11 juin 1990, fixant les attributions du ministère des domaines de l'Etat et les textes ultérieurs le complétant et le modifiant,
+
+Vu le décret n° 96-1494 du 2 septembre 1996, relatif à la délimitation des terrains relevant du domaine privé de l'Etat dans les délégations du gouvernorat de Sfax,
+
+Vu le décret n° 96-2039 du 23 octobre 1996, relatif au report de la date d'ouverture des opérations de reconnaissance et de délimitation des terrains relevant du domaine privé de l’Etat dans les délégations du gouvernorat de Sfax,
+
+Vu le décret n° 2024-451 du 7 août 2024, portant nomination du Chef du Gouvernement,
+
+Vu le décret n° 2024-465 du 25 août 2024, portant nomination des membres du Gouvernement,
+
+Vu les procès-verbaux relatifs aux travaux de la commission de reconnaissance et de délimitation des terrains relevant du domaine privé de l'Etat du gouvernorat de Sfax en date des 27 février et 4 mars 2024.
+
+Prend le décret dont la teneur suit :
