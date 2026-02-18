@@ -1,0 +1,11 @@
+Décret n° 2026-26 du 13 février 2026, portant ratification de l'accord relatif à la coopération et à l'assistance mutuelle en matière douanière entre la République Tunisienne et le Royaume d'Arabie Saoudite.
+
+Le Président de la République,
+
+Vu la Constitution,
+
+Vu le décret n° 84-1242 du 20 octobre 1984, fixant les attributions du ministère des affaires étrangères, notamment son article 6,
+
+Vu l'accord relatif à la coopération et à l'assistance mutuelle en matière douanière entre le Gouvernement de la République Tunisienne et le Gouvernement du Royaume d'Arabie Saoudite signé à Riyad, le 28 décembre 2025.
+
+Prend le décret dont la teneur suit :
