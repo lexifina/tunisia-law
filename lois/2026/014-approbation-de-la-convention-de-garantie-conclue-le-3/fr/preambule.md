@@ -1,0 +1,7 @@
+Loi n° 2026-14 du 20 juillet 2026, portant approbation de la convention de garantie conclue le 3 novembre 2025 entre la République tunisienne et la Banque internationale pour la reconstruction et le développement, relative au prêt accordé à la Société tunisienne de l’électricité et du gaz pour la contribution au financement du programme d’amélioration de la fiabilité, de l’efficacité et de la gouvernance énergétiques en Tunisie(1).
+
+Au nom du peuple,
+
+L’Assemblée des représentants du peuple ayant adopté,
+
+Le Président de la République promulgue la loi dont la teneur suit :
