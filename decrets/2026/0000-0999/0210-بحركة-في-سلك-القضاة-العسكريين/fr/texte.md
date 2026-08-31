@@ -1,0 +1,62 @@
+Par décret n° 2026-210 du 21 août 2026.
+Les magistrats militaires dont les noms suivent sont nommés aux postes ci-après à compter du 16 septembre 2026 :
+Troisième grade :
+-Le Colonel Major Magistrat Mohamed Triki, Procureur Général de la Cour d'Appel Militaire, Premier Substitut du Procureur Général Directeur de la Justice Militaire.
+- Le Colonel Major Magistrat Hatem Aouadi, Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis, Procureur Général de la Cour d'Appel Militaire.
+- Le Colonel Major Magistrat Khmais Elghali, Premier substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis, Procureur de la République près le même Tribunal.
+- Le Colonel Major Magistrat Sahbi Attia, Premier substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis, Juge de troisième grade à la cour d’appel Militaire.
+- Le Colonel Major Magistrat Anis Kassis, Substitut du Procureur Général Directeur de la Justice Militaire, Premier Substitut du Procureur Général Directeur de la Justice Militaire.
+- Le Colonel Major Magistrat Ajmi Chiboub, Premier Juge d'instruction près le Tribunal Militaire Permanent de Première Instance de Sfax, Premier substitut du Procureur de la République près le même Tribunal.
+- Le Colonel Magistrat Anis Mechergui, Premier Juge d'instruction près le Tribunal Militaire Permanent de Première Instance de Tunis, Premier substitut du Procureur de la République près le même Tribunal.
+- Le Colonel Magistrat Faouzi Ayari, Juge Unique près le Tribunal Militaire Permanent de Première Instance du Kef et Conseiller à la Chambre Militaire d'accusation près la Cour d'Appel du Kef, Conseiller à la Chambre Militaire de la Cour de Cassation.
+- Le Colonel Magistrat Mohamed Neji Bouzguenda, Premier Juge d'instruction près le Tribunal Militaire Permanent de Première Instance du Kef, Juge de troisième grade à la cour d’appel Militaire.
+- Le Colonel Magistrat Imen Fakhfekh, Juge Unique près le Tribunal Militaire Permanent de Première Instance de Tunis et Conseiller à la Chambre Militaire d'accusation près la Cour d'Appel de Tunis, Juge Unique près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Colonel Magistrat Slim Drira, Premier Juge d'instruction près le Tribunal Militaire Permanent de Sfax, Premier substitut du Procureur de la République près le même Tribunal.
+- Le Lieutenant Colonel Magistrat Amina Belaii, Premier Juge d'instruction près le Tribunal Militaire Permanent de Première Instance de Tunis, Juge Unique près le Tribunal Militaire Permanent de Première Instance du Kef et Conseiller à la Chambre Militaire d'accusation près la Cour d'Appel du Kef.
+- Le Lieutenant Colonel Nawel Hammami, Substitut du Procureur Général près la Cour d'Appel Militaire, Premier Juge d'instruction près le Tribunal Militaire Permanent de Première Instance de Tunis.
+Deuxième grade :
+- Le Commandant Magistrat Soumaya Chebbi, Substitut du Procureur Général près la Cour d'Appel Militaire, Conseiller à la Chambre Militaire d'accusation près la Cour d'Appel de Tunis.
+- Le Commandant Magistrat Ali Ghanem, Premier Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Sfax, Juge d'instruction près le même Tribunal.
+- Le Commandant Magistrat Marouan Chiha, Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis, Juge d'instruction près le même Tribunal.
+- Le Commandant Magistrat Houssem Elgabsi, Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis, Substitut du Procureur Général près la Cour d'Appel Militaire.
+- Le Commandant Magistrat Mohamed Salhi, Premier Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance du Kef, Juge d'instruction près le même Tribunal.
+- Le Commandant Magistrat Sonia Ben Njima, Premier Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Sfax, Juge d'instruction près le même Tribunal.
+- Le Commandant Magistrat Marwa Bahloul,Conseiller à la cour d’appel militaire, Conseiller à la Chambre Militaire d'accusation près la Cour d'Appel de Tunis.
+- Le Commandant Magistrat Wejdi Ben Mbarek, Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis, Substitut du Procureur Général près la Cour d'Appel Militaire.
+- Le Commandant Magistrat Ibtissem Amina, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis, Substitut du Procureur de la République près le même Tribunal.
+- Le Commandant Magistrat Rim Jerbi, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis, Conseiller à la cour d’appel militaire.
+- Le Commandant Magistrat Elarbi Elhaji, Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis, Substitut du Procureur Général près la Cour d'Appel Militaire.
+- Le Commandant Magistrat Lamia Barakati, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis, Conseiller à la cour d’appel militaire.
+- Le Commandant Magistrat Rahma Toumi, Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance du Kef, Premier substitut du Procureur de la République près le même Tribunal.
+Premier grade :
+- Le Capitaine Magistrat Ramzi Abidi, Juge près le Tribunal Militaire Permanent de Première Instance du Kef, Substitut du Procureur de la République près le même Tribunal.
+- Le Capitaine Magistrat Sana Braiek, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis, Substitut du Procureur de la République près le même Tribunal.
+- Le Capitaine Magistrat Khaoula Bellil, Juge près le Tribunal Militaire Permanent de Première Instance du Kef, Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Capitaine Magistrat Eyatallah Dridi, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis, Substitut du Procureur de la République près le même Tribunal.
+- Le Capitaine Magistrat Radhouane Triki, Juge près le Tribunal Militaire Permanent de Première Instance de Sfax, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Capitaine Magistrat Kouloud Ben Rouha, Juge près le Tribunal Militaire Permanent de Première Instance du Kef, Substitut du Procureur de la République près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Capitaine Magistrat Fahmi Khiari, Juge près le Tribunal Militaire Permanent de Première Instance de Sfax, Substitut du Procureur de la République près le même Tribunal.
+-Le Lieutenant Magistrat Oumaima Melliti, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+-Le Lieutenant Magistrat Asma Cherichi, Juge près le Tribunal Militaire Permanent de Première Instance du Kef.
+- Le Lieutenant Magistrat Ali Jaamii, Juge près le Tribunal Militaire Permanent de Première Instance de Sfax.
+- Le Lieutenant Magistrat Nesrine Sghaier Bougrine, Juge près le Tribunal Militaire Permanent de Première Instance de Sfax.
+- Le Lieutenant Magistrat Ameni Ben Saad, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Chaima Chara?bi, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Achraf Triki, Juge près le Tribunal Militaire Permanent de Première Instance de Sfax.
+- Le Lieutenant Magistrat Nourelhouda Belkasmi, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Mohamed Taher khenissi, Juge près le Tribunal Militaire Permanent de Première Instance du Kef.
+- Le Lieutenant Magistrat Youssef Kaabachi, Juge près le Tribunal Militaire Permanent de Première Instance du Kef.
+- Le Lieutenant Magistrat Ghada Arfaoui, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Rim Rejeb, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Siwar Dhwaya, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Jaweher Mejri, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Mohamed Fadhel Sellami, Juge près le Tribunal Militaire Permanent de Première Instance du Kef.
+- Le Lieutenant Magistrat Chaima Hermi, Juge près le Tribunal Militaire Permanent de Première Instance de Sfax.
+- Le Lieutenant Magistrat Haithem Arfaoui, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Manel Abdelmoula, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Fedia Chaouachi, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Hamza Bouzidi, Juge près le Tribunal Militaire Permanent de Première Instance de Sfax.
+- Le Lieutenant Magistrat Tasnim Dridi, Juge près le Tribunal Militaire Permanent de Première Instance de Sfax.
+- Le Lieutenant Magistrat Nawres Ben Salah, Juge près le Tribunal Militaire Permanent de Première Instance de Tunis.
+- Le Lieutenant Magistrat Rihab Bellila, Juge près le Tribunal Militaire Permanent de Première Instance du Kef.
+- Le Lieutenant Magistrat Wiem Hamdi, Juge près le Tribunal Militaire Permanent de Première Instance du Kef.
