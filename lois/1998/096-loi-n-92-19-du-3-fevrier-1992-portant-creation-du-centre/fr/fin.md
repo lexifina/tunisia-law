@@ -9,9 +9,3 @@ ____________
 (1) Travaux préparatoires :
 
 Discussion et adoption par la chambre des députés dans sa séance du 17 novembre 1998.
-
-RECTIFICATIF
-
-Rectificatif à la loi relative au régime de la communauté des biens entre époux (paru au JORT n° 91 du 13 novembre 1998).
-
-Lire :

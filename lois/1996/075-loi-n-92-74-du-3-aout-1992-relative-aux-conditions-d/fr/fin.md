@@ -13,5 +13,3 @@ __________
  Discussion et adoption par la chambre des députés dans sa séance du 24
 
 juillet 1996.
-
-Rectificatif au JORT n° 55 du 9 juillet 1996
