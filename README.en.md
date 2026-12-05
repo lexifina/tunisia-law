@@ -11,11 +11,11 @@ The law of Tunisia as a git history: one file per article, one commit per versio
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Tunisia's national law, which global-law reads at `tunisia/national/acts/`.
 
-**What is in it now:** the Constitution (that of 2022, and that of 1959 as last amended in 2008); the laws, decree-laws and decrees of the Journal Officiel de la République Tunisienne (JORT) as published, in Arabic with the French translation the Imprimerie Officielle (IORT) publishes beside it, one folder per text (`lois/<année>/`, `decrets-lois/<année>/`, `decrets/<année>/`), added year by year as they are fetched; and 30 codes in force in the IORT's consolidated French editions plus Loi n° 94-36 on literary and artistic property. [STRUCTURE.md](STRUCTURE.md) gives the layout and how each version is dated.
+**What is in it now:** the Constitution (that of 1959 as last amended in 2008, that of 2014, and that of 2022); the laws, decree-laws and decrees of the Journal Officiel de la République Tunisienne (JORT) as published, in Arabic with the French translation the Imprimerie Officielle (IORT) publishes beside it, or, for the texts the IORT has only as scans of the JORT (most before 2001), in French only, read by OCR from the French edition, one folder per text (`lois/<année>/`, `decrets-lois/<année>/`, `decrets/<année>/`), added year by year as they are fetched; and 30 codes in force in the IORT's consolidated French editions plus Loi n° 94-36 on literary and artistic property. [STRUCTURE.md](STRUCTURE.md) gives the layout and how each version is dated.
 
 Each act is a folder with one file per article: the codes are in `codes/<name>/` (`codes/code-du-travail/art-0112.md` is Article 112 of the Code du travail), Loi n° 94-36 in `lois/1994/036-propriete-litteraire-et-artistique/`. Until 11 November 2026 each code's folder was named by its id (`code-du-travail/`); [`data/paths.json`](data/paths.json) maps each id to its folder, and the version tags (`code-du-travail/2020-09-29`) keep the ids.
 
-The JORT texts and the Constitution are in Arabic, the authentic text, with the IORT's French translation in each folder's `fr/`. The codes are in French only, from the IORT's French editions. No English translation is part of this record.
+The JORT texts and the Constitution are in Arabic, the authentic text, with the IORT's French translation in each folder's `fr/`; a text read by OCR from a scan has only `fr/`, and its commit says so (`Text: ocr-tesseract-fra`). The codes are in French only, from the IORT's French editions. No English translation is part of this record.
 
 ## Questions as git commands
 
@@ -61,12 +61,12 @@ Each law, decree-law and decree of the JORT, and the Constitution, is credited t
 
 - `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before, compares it file by file with the corpus it was built from, and checks that every commit's trailers parse, with no merge commits and no commit dated in the future.
 - The same corpus always gives the same commit hashes; [`REPRODUCE.md`](REPRODUCE.md) gives the corpus's sha256, the builders' blob hashes and the decisions made by hand. It also records that, for the published build, that check had not yet been run and no second build had been compared.
-- Every text comes from a PDF's text layer; no OCR output is in the repository.
+- The codes come from PDFs' text layers and the JORT texts from the IORT's HTML; the JORT texts the IORT has only as scans are read by OCR (Tesseract 5.4, French), each labelled as such in its commit and README, with any page the OCR cannot read (a table printed sideways) replaced by a note.
 - [vulnerabilities/](vulnerabilities/README.en.md): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
-- **All of Tunisian law.** Texts the IORT has only as scans of the JORT issue (most texts before 1997) are not here; nor are orders (arrêtés), decrees naming a person (appointments, promotions), the Constitution of 2014, or case law. The codes are one consolidated version each, not rebuilt from their amending laws.
+- **All of Tunisian law.** The Arabic text of the texts the IORT has only as scans (most texts before 2001) is not here, only their French edition read by OCR; scanned texts the OCR could not find in the issue are left out. Nor are orders (arrêtés), decrees naming a person (appointments, promotions), or case law. The codes are one consolidated version each, not rebuilt from their amending laws.
 - **History.** Each act is one consolidated text: earlier wordings and the amending laws as separate versions are not here, nor Loi n° 94-36 as enacted in 1994.
 - **Later amendments.** Changes made after each code's edition was captured (2019 to 2021) are not applied.
 - **Headings and notes.** The promulgating law or decree printed before a code, the headings of books, titles, chapters and sections, the footnotes, and the editors' notes naming the law that added, amended or repealed an article are left out; an article printed only as repealed keeps that note as its text.
@@ -79,7 +79,7 @@ Each law, decree-law and decree of the JORT, and the Constitution, is credited t
 | [legislation.tn](http://www.legislation.tn/fr/recherche/codes-en-vigueur) (IORT) | National legal information portal: consolidated French editions of the codes in force | one consolidated text per code | 30 codes, read from the Internet Archive's captures of the portal's PDFs |
 | [legislation-securite.tn](https://legislation-securite.tn/) | Consolidated copy of the official text | one text | Loi n° 94-36 as amended by Loi n° 2009-33, retrieved 30 October 2026 |
 | [IORT](http://www.iort.gov.tn/) | Journal Officiel (JORT) | as published | JORT n° 38 of 12 May 2009 and n° 50 of 6 July 1993, for the Code de l'aéronautique civile's day |
-| [IORT, text search](http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT) | Journal Officiel (JORT): full text of each law, decree-law and decree, Arabic and French; the Constitution page | as published | HTML text only, no OCR; see [REPRODUCE.md](REPRODUCE.md) |
+| [IORT, text search](http://www.iort.gov.tn/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT) | Journal Officiel (JORT): full text of each law, decree-law and decree, Arabic and French; the French JORT issue as a PDF scan where there is no HTML text; the Constitution page | as published | HTML text; scans read by OCR (French); see [REPRODUCE.md](REPRODUCE.md) |
 
 ## Licence
 

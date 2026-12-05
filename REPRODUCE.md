@@ -3,8 +3,8 @@
 ## The JORT texts and the Constitution (from 26 November 2026)
 
 The laws (`lois/`), decree-laws (`decrets-lois/`), decrees (`decrets/`) and the Constitution (`constitution/`) are
-added by a runner kept in Lexifina's build scripts (`scripts/tunisia-law/runner/`: `tn_iort.py`, `tn_fetch.py`,
-`tn_const.py`, `tn_build.py`). Layout and dating rules are in [STRUCTURE.md](STRUCTURE.md).
+added by a runner kept in Lexifina's build scripts (`scripts/tnfleet/runner/`: `tn_iort.py`, `tn_fetch.py`,
+`tn_const.py`, `tn_ocr.py`, `tn_build.py`, `tn_rebuild.py`). Layout and dating rules are in [STRUCTURE.md](STRUCTURE.md).
 
 | Source | Address | What is taken |
 | --- | --- | --- |
@@ -15,9 +15,15 @@ How it runs: one HTTP request at a time, at least one second apart, raised step 
 without timeouts or errors, and halved with a pause on any timeout or 5xx. The host has no robots.txt and no terms page
 beyond its footer.
 
-- Text: the HTML text the IORT serves. No OCR: texts the IORT has only as page scans of the JORT issue (most texts
-  before 1997) are left out and counted in the fetch state. For each year of decrees before 1997 only the first
-  texts are opened; when they have no text the rest of the year is not opened.
+- Text: the HTML text the IORT serves (searched through its French interface). For a text it has only as a scan
+  (most texts before 2001), the record (number, dates, JORT issue and pages) and the PDF its "Téléchargement PDF"
+  gives, the French JORT issue or that text's pages, read locally by OCR (Tesseract 5.4, `fra`, tessdata_best,
+  300 dpi) and cut from the heading "Loi n° 85-112 du ..." to the signature; pages the OCR cannot read (tables
+  printed sideways) are replaced by a note. No Arabic OCR model is used, so the Arabic edition is not read. Texts
+  whose heading or closing formula is not found are left out and listed in the OCR state.
+- History: on 5 December 2026 the history was rebuilt in the order of the days the texts took effect
+  (`tn_rebuild.py`; the repository had no forks; the earlier history is kept under `refs/backup/`), and the 2014
+  Constitution added from the Internet Archive's copies of legislation.tn's article pages (March 2014).
 - Decrees that name a person (appointments, promotions, retirements, decorations) are individual measures, not
   rules, and are not fetched.
 - Article files: lines starting "الفصل N ـ" / "Article N -" with the next number in order; the preamble and the
@@ -25,8 +31,7 @@ beyond its footer.
   Constitution are moved to `constitution/README.md`.
 - Dates: see STRUCTURE.md. The deposit day of each JORT issue, which Law 93-64 counts from, is not on the IORT's
   page; the issue day is used, which gives the earliest day the text could take effect.
-- Not in the record: the Constitution of 27 January 2014 (not on the IORT's Constitution page); orders (قرارات) and
-  opinions; case law (the Court of Cassation's decision search answers 403).
+- Not in the record: orders (قرارات) and opinions; case law (the Court of Cassation's decision search answers 403).
 
 
 This file is written by the build on 2026-11-05, the day the source data was retrieved.

@@ -6,7 +6,7 @@ French translation beside it.
 
 | Folder | What it holds |
 | --- | --- |
-| `constitution/` | The Constitution: the 1959 text as last amended in 2008, then the 2022 text, as successive versions of the same files (`art-001.md`, ..., `preambule.md` with the visas and preamble, `fin.md` with the promulgation); the 2014 Constitution is not on the IORT's page and is not here |
+| `constitution/` | The Constitution: the 1959 text as last amended in 2008, the 2014 text (Arabic, from legislation.tn's article pages as the Internet Archive kept them in March 2014; the IORT's page does not have it), then the 2022 text, as successive versions of the same files (`art-001.md`, ..., `preambule.md` with the visas and preamble, `fin.md` with the promulgation) |
 | `codes/<code>/` | A code in the IORT's consolidated French edition, e.g. `codes/code-du-travail/` |
 | `lois/<année>/<NNN>-<objet>/` | A law (قانون, including organic and finance laws) as published in the JORT, by year and number, e.g. `lois/2008/019-enseignement-superieur/` |
 | `decrets-lois/<année>/<NNN>-<objet>/` | A decree-law (مرسوم), e.g. `decrets-lois/2011/115-liberte-de-la-presse-de-l-imprimerie-et-de-l-edition/` |
@@ -23,7 +23,7 @@ without accents, cut at 60 characters. No folder holds more than 1,000 entries.
 | `preambule.md` | The title, the visas and the enacting formula, up to the first article |
 | `fin.md` | The publication order, the place and date, the signature and the footnotes (travaux préparatoires) |
 | `texte.md` | The whole text, when it has no numbered articles |
-| `fr/...` | The same files for the French translation the IORT publishes with the text |
+| `fr/...` | The same files for the French translation the IORT publishes with the text. A text the IORT has only as a scan of the JORT is read by OCR (Tesseract 5.4, French) from the French issue and has only `fr/`; its README and its commit's `Text: ocr-tesseract-fra` trailer say so |
 | `README.md` | Title in both languages, JORT issue, page, dates and source |
 
 Articles are cut where a line starts "الفصل N ـ" / "Article N -" with the next number in order, so the articles an
