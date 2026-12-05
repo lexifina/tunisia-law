@@ -11,11 +11,11 @@ The law of Tunisia as a git history: one file per article, one commit per versio
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Tunisia's national law, which global-law reads at `tunisia/national/acts/`.
 
-**What is in it now:** the Constitution (that of 1959 as last amended in 2008, that of 2014, and that of 2022); the laws, decree-laws and decrees of the Journal Officiel de la République Tunisienne (JORT) as published, in Arabic with the French translation the Imprimerie Officielle (IORT) publishes beside it, or, for the texts the IORT has only as scans of the JORT (most before 2001), in French only, read by OCR from the French edition, one folder per text (`lois/<année>/`, `decrets-lois/<année>/`, `decrets/<année>/`), added year by year as they are fetched; and 30 codes in force in the IORT's consolidated French editions plus Loi n° 94-36 on literary and artistic property. [STRUCTURE.md](STRUCTURE.md) gives the layout and how each version is dated.
+**What is in it now:** the Constitution (that of 1959 as last amended in 2008, that of 2014, and that of 2022); the laws, decree-laws and decrees of the Journal Officiel de la République Tunisienne (JORT) as published, in Arabic with the French translation the Imprimerie Officielle (IORT) publishes beside it, or, for the texts the IORT gives only as a PDF of the JORT (most before 2001), in French only, read from the French edition (its text layer, or by OCR where it is a scan), one folder per text (`lois/<année>/`, `decrets-lois/<année>/`, `decrets/<année>/`), added year by year as they are fetched; and 30 codes in force in the IORT's consolidated French editions plus Loi n° 94-36 on literary and artistic property. [STRUCTURE.md](STRUCTURE.md) gives the layout and how each version is dated.
 
 Each act is a folder with one file per article: the codes are in `codes/<name>/` (`codes/code-du-travail/art-0112.md` is Article 112 of the Code du travail), Loi n° 94-36 in `lois/1994/036-propriete-litteraire-et-artistique/`. Until 11 November 2026 each code's folder was named by its id (`code-du-travail/`); [`data/paths.json`](data/paths.json) maps each id to its folder, and the version tags (`code-du-travail/2020-09-29`) keep the ids.
 
-The JORT texts and the Constitution are in Arabic, the authentic text, with the IORT's French translation in each folder's `fr/`; a text read by OCR from a scan has only `fr/`, and its commit says so (`Text: ocr-tesseract-fra`). The codes are in French only, from the IORT's French editions. No English translation is part of this record.
+The JORT texts and the Constitution are in Arabic, the authentic text, with the IORT's French translation in each folder's `fr/`; a text read from a JORT PDF has only `fr/`, and its commit says how (`Text: publisher-pdf-text` or `Text: ocr-tesseract-fra`). The codes are in French only, from the IORT's French editions. No English translation is part of this record.
 
 ## Questions as git commands
 
@@ -61,7 +61,7 @@ Each law, decree-law and decree of the JORT, and the Constitution, is credited t
 
 - `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before, compares it file by file with the corpus it was built from, and checks that every commit's trailers parse, with no merge commits and no commit dated in the future.
 - The same corpus always gives the same commit hashes; [`REPRODUCE.md`](REPRODUCE.md) gives the corpus's sha256, the builders' blob hashes and the decisions made by hand. It also records that, for the published build, that check had not yet been run and no second build had been compared.
-- The codes come from PDFs' text layers and the JORT texts from the IORT's HTML; the JORT texts the IORT has only as scans are read by OCR (Tesseract 5.4, French), each labelled as such in its commit and README, with any page the OCR cannot read (a table printed sideways) replaced by a note.
+- The codes come from PDFs' text layers and the JORT texts from the IORT's HTML; the JORT texts the IORT gives only as a PDF are read from its text layer or, where it is a scan, by OCR (Tesseract 5.4, French), each labelled as such in its commit and README, with any page the OCR cannot read (a table printed sideways) replaced by a note.
 - [vulnerabilities/](vulnerabilities/README.en.md): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show

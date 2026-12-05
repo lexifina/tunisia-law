@@ -17,8 +17,8 @@ beyond its footer.
 
 - Text: the HTML text the IORT serves (searched through its French interface). For a text it has only as a scan
   (most texts before 2001), the record (number, dates, JORT issue and pages) and the PDF its "Téléchargement PDF"
-  gives, the French JORT issue or that text's pages, read locally by OCR (Tesseract 5.4, `fra`, tessdata_best,
-  300 dpi) and cut from the heading "Loi n° 85-112 du ..." to the signature; pages the OCR cannot read (tables
+  gives, the French JORT issue or that text's pages, read from the PDF's text layer when it has one that reads as
+  French, else locally by OCR (Tesseract 5.4, `fra`, tessdata_best, 300 dpi), and cut from the heading "Loi n° 85-112 du ..." to the signature; pages the OCR cannot read (tables
   printed sideways) are replaced by a note. No Arabic OCR model is used, so the Arabic edition is not read. Texts
   whose heading or closing formula is not found are left out and listed in the OCR state.
 - History: on 5 December 2026 the history was rebuilt in the order of the days the texts took effect

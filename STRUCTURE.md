@@ -23,7 +23,7 @@ without accents, cut at 60 characters. No folder holds more than 1,000 entries.
 | `preambule.md` | The title, the visas and the enacting formula, up to the first article |
 | `fin.md` | The publication order, the place and date, the signature and the footnotes (travaux préparatoires) |
 | `texte.md` | The whole text, when it has no numbered articles |
-| `fr/...` | The same files for the French translation the IORT publishes with the text. A text the IORT has only as a scan of the JORT is read by OCR (Tesseract 5.4, French) from the French issue and has only `fr/`; its README and its commit's `Text: ocr-tesseract-fra` trailer say so |
+| `fr/...` | The same files for the French translation the IORT publishes with the text. A text the IORT gives only as a PDF of the JORT is read from the French issue, from the PDF's text layer or, where it is a scan, by OCR (Tesseract 5.4, French), and has only `fr/`; its README and its commit's `Text:` trailer (`publisher-pdf-text` or `ocr-tesseract-fra`) say which |
 | `README.md` | Title in both languages, JORT issue, page, dates and source |
 
 Articles are cut where a line starts "الفصل N ـ" / "Article N -" with the next number in order, so the articles an
