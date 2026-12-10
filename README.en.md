@@ -85,7 +85,7 @@ Each law, decree-law and decree of the JORT, and the Constitution, is credited t
 
 See [`LICENSE`](LICENSE). Official legislative texts and their official translations are outside copyright in Tunisia (Loi n° 94-36, article premier, as amended by Loi n° 2009-33); the IORT marks its editions "Tous droits réservés", but the texts in them are official texts. Lexifina's arrangement of the history, its commit messages, tables and tools are dedicated to the public domain under CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 

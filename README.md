@@ -85,7 +85,7 @@ Chaque loi, décret-loi et décret du JORT, et la Constitution, est l’auteur d
 
 Voir [`LICENSE`](LICENSE). Les textes législatifs officiels et leurs traductions officielles sont exclus du droit d’auteur en Tunisie (Loi n° 94-36, article premier, telle que modifiée par la Loi n° 2009-33) ; l’IORT appose sur ses éditions la mention « Tous droits réservés », mais les textes qu’elles contiennent sont des textes officiels. L’organisation de l’historique par Lexifina, ses messages de commit, ses tableaux et ses outils sont versés dans le domaine public sous CC0 1.0.
 
-Aucun modèle d’IA n’a rédigé, traduit ni corrigé de texte juridique, et aucun ne s’exécute lors de la construction ; les scripts ont été écrits par Claude Code (voir [`REPRODUCE.md`](REPRODUCE.md)).
+Aucun modèle d’IA n’a rédigé, traduit ni corrigé de texte juridique, et aucun ne s’exécute lors de la construction ; les scripts ont été écrits par an AI model (voir [`REPRODUCE.md`](REPRODUCE.md)).
 
 Ceci est une traduction de la version anglaise ([README.en.md](README.en.md)) ; en cas de divergence, la version anglaise fait foi.
 
