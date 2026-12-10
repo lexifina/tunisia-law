@@ -91,6 +91,6 @@ corpus = {
         "Page headers, footers and amendment footnotes of the PDF were removed, footnote reference numbers were removed, and wrapped lines were joined. Repealed articles are kept as units whose text reads 'Abrogé par la loi n° 2009-33'.",
         "Official legislative texts are not protected by copyright in Tunisia (Law 94-36, article premier, as amended), so a third-party copy of this official text may be reused; the host is credited as the source of the bytes.",
     ],
-    'ai_use': ['Claude Code (Claude Sonnet 5.5) wrote the extraction code. No model wrote, edited or summarised legal text.'],
+    'ai_use': ['An AI model (an AI model) wrote the extraction code. No model wrote, edited or summarised legal text.'],
 }
 json.dump(corpus, open(os.path.join(H, 'corpus.json'), 'w', encoding='utf8', newline=NL), ensure_ascii=False, indent=1)
